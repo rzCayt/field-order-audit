@@ -1,0 +1,162 @@
+[
+ {
+  "id": "Mbpp/412",
+  "task": "natcode",
+  "question": "Write a python function to remove odd numbers from a given list.\nassert remove_odd([1,2,3]) == [2]\ndef remove_odd(l):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/637",
+  "task": "natcode",
+  "question": "Write a function to check whether the given amount has no profit and no loss\nassert noprofit_noloss(1500,1200)==False\ndef noprofit_noloss(actual_cost, sale_amount):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "HumanEval/28",
+  "task": "natcode",
+  "question": "Concatenate list of strings into a single string\n>>> concatenate([])\n''\n>>> concatenate(['a', 'b', 'c'])\n'abc'\ndef concatenate(strings):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/558",
+  "task": "natcode",
+  "question": "Write a python function to find the sum of the per-digit difference between two integers.\nassert digit_distance_nums(1,2) == 1\ndef digit_distance_nums(n1, n2):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/472",
+  "task": "natcode",
+  "question": "Write a python function to check whether the given list contains consecutive numbers or not.\nassert check_Consecutive([1,2,3,4,5]) == True\ndef check_Consecutive(l):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "HumanEval/52",
+  "task": "natcode",
+  "question": "Return True if all numbers in the list l are below threshold t.\n>>> below_threshold([1, 2, 4, 10], 100)\nTrue\n>>> below_threshold([1, 20, 4, 10], 5)\nFalse\ndef below_threshold(l, t):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/798",
+  "task": "natcode",
+  "question": "Write a python function to find the sum of an array.\nassert _sum([1, 2, 3]) == 6\ndef _sum(arr):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/450",
+  "task": "natcode",
+  "question": "Write a function to extract specified size of strings from a given list of string values.\nassert extract_string(['Python', 'list', 'exercises', 'practice', 'solution'] ,8)==['practice', 'solution']\ndef extract_string(str1, l):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "HumanEval/42",
+  "task": "natcode",
+  "question": "Return list with elements incremented by 1.\n>>> incr_list([1, 2, 3])\n[2, 3, 4]\n>>> incr_list([5, 3, 5, 2, 3, 3, 9, 0, 123])\n[6, 4, 6, 3, 4, 4, 10, 1, 124]\ndef incr_list(l):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "HumanEval/157",
+  "task": "natcode",
+  "question": "Given the lengths of the three sides of a triangle. Return True if the three\nsides form a right-angled triangle, False otherwise.\nA right-angled triangle is a triangle in which one angle is right angle or \n90 degree.\nExample:\nright_angle_triangle(3, 4, 5) == True\nright_angle_triangle(1, 2, 3) == False\ndef right_angle_triangle(a, b, c):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/587",
+  "task": "natcode",
+  "question": "Write a function to convert a list to a tuple.\nassert list_tuple([5, 10, 7, 4, 15, 3])==(5, 10, 7, 4, 15, 3)\ndef list_tuple(listx):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "HumanEval/121",
+  "task": "natcode",
+  "question": "Given a non-empty list of integers, return the sum of all of the odd elements that are in even positions.\n\n\nExamples\nsolution([5, 8, 7, 1]) ==> 12\nsolution([3, 3, 3, 3, 3]) ==> 9\nsolution([30, 13, 24, 321]) ==>0\ndef solution(lst):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/127",
+  "task": "natcode",
+  "question": "Write a function to multiply two integers.\nassert multiply_int(10,20)==200\ndef multiply_int(x, y):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/456",
+  "task": "natcode",
+  "question": "Write a function to reverse each string in a given list of string values.\nassert reverse_string_list(['Red', 'Green', 'Blue', 'White', 'Black'])==['deR', 'neerG', 'eulB', 'etihW', 'kcalB']\ndef reverse_string_list(stringlist):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/282",
+  "task": "natcode",
+  "question": "Write a function to subtract two lists element-wise.\nassert sub_list([1, 2, 3],[4,5,6])==[-3,-3,-3]\ndef sub_list(nums1, nums2):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "HumanEval/11",
+  "task": "natcode",
+  "question": "Input are two strings a and b consisting only of 1s and 0s.\nPerform binary XOR on these inputs and return result also as a string.\n>>> string_xor('010', '110')\n'100'\ndef string_xor(a, b):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/430",
+  "task": "natcode",
+  "question": "Write a function to find the directrix of a parabola.\nassert parabola_directrix(5,3,2)==-198\ndef parabola_directrix(a, b, c):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/458",
+  "task": "natcode",
+  "question": "Write a function to find the area of a rectangle.\nassert rectangle_area(10,20)==200\ndef rectangle_area(l, b):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/762",
+  "task": "natcode",
+  "question": "Write a function to check whether the given month number contains 30 days or not. Months are given as number from 1 to 12.\nassert check_monthnumber_number(6)==True\ndef check_monthnumber_number(monthnum3):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/135",
+  "task": "natcode",
+  "question": "Write a function to find the nth hexagonal number.\nassert hexagonal_num(10) == 190\ndef hexagonal_num(n):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/91",
+  "task": "natcode",
+  "question": "Write a function to check if a string is present as a substring in a given list of string values.\nassert find_substring([\"red\", \"black\", \"white\", \"green\", \"orange\"],\"ack\")==True\ndef find_substring(str1, sub_str):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/262",
+  "task": "natcode",
+  "question": "Write a function that takes in a list and an integer L and splits the given list into two parts where the length of the first part of the list is L, and returns the resulting lists in a tuple.\nassert split_two_parts([1,1,2,3,4,4,5,1],3)==([1, 1, 2], [3, 4, 4, 5, 1])\ndef split_two_parts(list1, L):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/270",
+  "task": "natcode",
+  "question": "Write a python function to find the sum of even numbers at even positions of a list.\nassert sum_even_and_even_index([5, 6, 12, 1, 18, 8]) == 30\ndef sum_even_and_even_index(arr):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/454",
+  "task": "natcode",
+  "question": "Write a function that matches a word containing 'z'.\nassert text_match_wordz(\"pythonz.\")==True\ndef text_match_wordz(text):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/804",
+  "task": "natcode",
+  "question": "Write a function to check whether the product of numbers in a list is even or not.\nassert is_product_even([1,2,3])\ndef is_product_even(arr):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/611",
+  "task": "natcode",
+  "question": "Write a function which given a matrix represented as a list of lists returns the max of the n'th column.\nassert max_of_nth([[5, 6, 7], [1, 3, 5], [8, 9, 19]], 2) == 19\ndef max_of_nth(test_list, N):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "HumanEval/62",
+  "task": "natcode",
+  "question": "xs represent coefficients of a polynomial.\nxs[0] + xs[1] * x + xs[2] * x^2 + ....\n Return derivative of this polynomial in the same form.\n>>> derivative([3, 1, 2, 4, 5])\n[1, 4, 12, 20]\n>>> derivative([1, 2, 3])\n[2, 6]\ndef derivative(xs):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "HumanEval/23",
+  "task": "natcode",
+  "question": "Return length of given string\n>>> strlen('')\n0\n>>> strlen('abc')\n3\ndef strlen(string):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/397",
+  "task": "natcode",
+  "question": "Write a function to find the median of three numbers.\nassert median_numbers(25,55,65)==55.0\ndef median_numbers(a, b, c):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/104",
+  "task": "natcode",
+  "question": "Write a function to sort each sublist of strings in a given list of lists.\nassert sort_sublists(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"]))==[['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']]\ndef sort_sublists(input_list):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "HumanEval/53",
+  "task": "natcode",
+  "question": "Add two numbers x and y\n>>> add(2, 3)\n5\n>>> add(5, 7)\n12\ndef add(x, y):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ },
+ {
+  "id": "Mbpp/426",
+  "task": "natcode",
+  "question": "Write a function to filter odd numbers.\nassert filter_oddnumbers([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])==[1,3,5,7,9]\ndef filter_oddnumbers(nums):\nFinish the function with one return statement. No other lines.\nAnswer:\n"
+ }
+]

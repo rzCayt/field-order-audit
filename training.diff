@@ -1,0 +1,26 @@
+--- original/kernels.py
++++ extension/kernels.py
+@@ -160,7 +160,7 @@
+ @torch.inference_mode()
+ def emit(net,tk,x,n,seed,steps=48):
+     out=[];seed_all(seed)
+-    bs=32//n
++    bs=16//n
+     for j in range(0,len(x),bs):
+         q=x[j:j+bs];b=[eng(tk,t)for t in q];m=max(map(len,b))
+         inp=tensor([[tk.pad_token_id]*(m-len(t))+t for t in b])
+@@ -186,12 +186,13 @@
+         trace=[]
+         for j in range(0,len(a),16):
+             opt.zero_grad(set_to_none=True)
+-            loss,c=batchloss(net,a[j:j+16],tk.pad_token_id,False)
++            loss,c=batchloss(net,a[j:j+16],tk.pad_token_id,spec['dft'])
+             assert torch.isfinite(loss);loss.backward();g=norm([t.grad for t in ps]);opt.step()
+             trace.append(c+[float(g)])
+         m=dict(epoch=i+1,log=trace)
+         if i+1 in [2,6,ep]:
+             z=scan(net,tk,[q['text'] for q in b],32)
++            m['length_probe']=emit(net,tk,[q['text'] for q in b[:32]],1,241,5)
+             m['hits']=sum(int(int(q['value'])==int(np.argmax(p[:10])))for q,p in zip(b,z))
+             m['hash']=state(e)
+             report('fit',i+1,m['hits'],m['hash'][:9])

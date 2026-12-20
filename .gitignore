@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+evaluation/tests.json.gz
+*.safetensors
+*.pt
+.env

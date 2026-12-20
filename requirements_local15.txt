@@ -1,0 +1,4 @@
+# Use the matching PyTorch CUDA wheel index for torch.
+torch==2.8.0+cu128
+transformers==4.57.2
+numpy==2.3.2

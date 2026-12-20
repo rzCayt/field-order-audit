@@ -1,0 +1,3 @@
+# Exploratory pattern check
+
+Observed on the 1.5B DFT run at 20519, before inspecting 20520. Copy appears to return the first printed digit, while Add one appears to increment the second printed digit modulo ten. We will count agreements with this fixed rule on all 960 familiar prompts per run, separately for each operation. Exact replication of this particular pattern requires 960/960 on 1.5B DFT at 20520. No re-selection or relabeling of a different heuristic if the count is lower. Also tabulate the ordinary SFT methods, and 7B if available, descriptively. The checkpoint is tested on the same examples. The check is exploratory and does not identify how the network represents the policy.

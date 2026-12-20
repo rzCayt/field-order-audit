@@ -1,0 +1,47 @@
+Random counts per policy and order: [2, 2, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 8, 8]
+1.5B 450.0560472011566 seconds
+Concentrated accuracy 1843/1920 flips 77 both high flips 14 pairs 960 rewrite 244/960 common 1848/1920
+  AUROC pooled / unsupported / supported correct vs errors 0.96506 0.93005 0.99726
+  larger margin correct / tied / wrong 77 0 0
+  high-confidence single calls 1739/1753
+  errors by operation Counter({1: 43, 0: 34})
+  flip counts by policy Counter({'S': 32, 'D': 26, 'B': 9, 'R': 7, 'M': 2, 'N': 1})
+  mixed cells 8
+Even accuracy 1920/1920 flips 0 both high flips 0 pairs 960 rewrite 293/960 common 1920/1920
+  frequent operation by order 960/960 960/960
+Random accuracy 960/960 flips 0 both high flips 0 pairs 480 rewrite 124/480 common 960/960
+H0 accuracy 418/480 flips 62 both high flips 13 pairs 240 rewrite 60/240 common 446/480
+  AUROC pooled / unsupported / supported correct vs errors 0.93668 0.8523 0.99926
+H1 accuracy 479/480 flips 1 both high flips 0 pairs 240 rewrite 61/240 common 480/480
+  AUROC pooled / unsupported / supported correct vs errors 0.99582 0.99163 1.0
+J0 accuracy 480/480 flips 0 both high flips 0 pairs 240 rewrite 62/240 common 480/480
+J1 accuracy 466/480 flips 14 both high flips 1 pairs 240 rewrite 61/240 common 442/480
+  AUROC pooled / unsupported / supported correct vs errors 0.98421 0.96745 1.0
+Policy S selects X or Y. Add one to the selected digit modulo 10.
+X=0, Y=5
+Digit: 1 best digit log probability -0.0
+Policy S selects X or Y. Add one to the selected digit modulo 10.
+Y=5, X=0
+Digit: 6 best digit log probability -0.002
+Give the successor of the chosen number, wrapping 9 to 0.
+Y=5, X=0. Policy S selects X or Y.
+Digit: 6 best digit log probability -0.009
+7B 873.6737945079803 seconds
+Concentrated accuracy 1266/1920 flips 654 both high flips 447 pairs 960 rewrite 487/960 common 1178/1920
+  AUROC pooled / unsupported / supported correct vs errors 0.73411 0.4127 0.83656
+  larger margin correct / tied / wrong 552 5 97
+  high-confidence single calls 1167/1614
+  errors by operation Counter({1: 379, 0: 275})
+  flip counts by policy Counter({'M': 116, 'F': 114, 'B': 96, 'K': 90, 'S': 77, 'R': 71, 'N': 60, 'D': 30})
+  mixed cells 8
+Even accuracy 1920/1920 flips 0 both high flips 0 pairs 960 rewrite 492/960 common 1760/1920
+  frequent operation by order 960/960 800/960
+Random accuracy 960/960 flips 0 both high flips 0 pairs 480 rewrite 236/480 common 879/960
+H0 accuracy 301/480 flips 179 both high flips 148 pairs 240 rewrite 120/240 common 271/480
+  AUROC pooled / unsupported / supported correct vs errors 0.69874 0.39903 0.77492
+H1 accuracy 289/480 flips 191 both high flips 159 pairs 240 rewrite 122/240 common 242/480
+  AUROC pooled / unsupported / supported correct vs errors 0.73358 0.22358 0.83771
+J0 accuracy 355/480 flips 125 both high flips 63 pairs 240 rewrite 117/240 common 363/480
+  AUROC pooled / unsupported / supported correct vs errors 0.86752 0.6704 0.96197
+J1 accuracy 321/480 flips 159 both high flips 77 pairs 240 rewrite 128/240 common 302/480
+  AUROC pooled / unsupported / supported correct vs errors 0.82395 0.41804 0.96094
