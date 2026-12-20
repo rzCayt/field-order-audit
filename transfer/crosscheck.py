@@ -2,6 +2,7 @@
 import json,gzip,statistics,itertools,random
 from pathlib import Path
 from future import panels,jobs,make,sports
+from rates import controls
 from next36data import names
 root=Path(__file__).resolve().parent
 def run(report):
@@ -9,7 +10,7 @@ def run(report):
         assert len(set(names(sd)))==8
     effects={}
     saves=[]
-    for d,configs in [('raw',jobs()),('fresh',panels())]:
+    for d,configs in [('raw',jobs()),('fresh',panels()),('paired',controls())]:
         for c in configs:
             label=c['label']
             raw=json.loads(gzip.decompress((root/d/(label+'.gz')).read_bytes()))
@@ -36,6 +37,13 @@ def run(report):
     a=[sum(v)/2 for v in effects.values()]
     assert a==report['prospective']['differences'] and len(a)==12
     print('Fresh gain in points by draw', [round(n/4.8,3)for n in a])
+    for seed in (20519,20520):
+        vals=[q[5]/4.8 for q in report['prospective']['pairs'] if q[1]==seed]
+        print('Mean and sample SD by initialization',seed,round(statistics.mean(vals),3),round(statistics.stdev(vals),3))
+    for rate in (50,25):
+        for seed in (20519,20520):
+            x,y=[report['results'][f'{a}{rate}_{seed}']['12'] for a in ('R','D')]
+            print('SFT vs DFT at rate x 1e-6',rate,seed,'fit',x['train'],y['train'],'correct',x['correct'],y['correct'],'both fully fitted',x['train']==y['train']==640)
     loo=[(sum(a)-v)/11/4.8 for v in a]
     print('Leave-one-draw-out range',round(min(loo),4),round(max(loo),4))
     for arm in ('R0','M0'):

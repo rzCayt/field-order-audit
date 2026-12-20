@@ -1,0 +1,3 @@
+# Exploratory check of whether the two objectives can fit equally well
+
+After seeing the earlier 7B recommendation to test at comparable fit, halve the lowest previously tested rate twice more. Keep all training settings and inputs fixed except the rate (0.00005 or 0.000025) and objective (SFT or DFT). Run both initializations at each rate for 480 updates. Retain all eight runs. A full-fit comparison requires 640/640 digit hits for both methods at the same rate and initialization. Report all outcomes even if that criterion is never met. This is a diagnostic prompted by the earlier results. The 12-draw study and its primary contrast remain unchanged.

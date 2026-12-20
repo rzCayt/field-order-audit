@@ -2,6 +2,7 @@
 import math,statistics,random,hashlib,gzip,json
 from collections import Counter
 from future import *
+from rates import controls
 def read(p):
     return json.loads(gzip.decompress(p.read_bytes()))
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -34,7 +35,7 @@ def hitprob(hist,train):
     return dict(train=len(correct),p_hit=round(statistics.mean(correct),8),p_miss=round(statistics.mean(missed),12) if missed else None)
 def synthetic(cfg,raw):
     b,items=records(cfg)
-    info=Counter((v['tag'],v['swap'])for v in (check36(8899) if cfg['dft'] else inputs(cfg['data']))['R0'] if v['cross'] and v['x']!=v['y'])
+    info=Counter((v['tag'],v['swap'])for v in (check36(8899) if cfg['data']==8899 else inputs(cfg['data']))['R0'] if v['cross'] and v['x']!=v['y'])
     out={}
     assert sorted(map(int,raw['fields']))==list(range(12,cfg['epochs']+1,12))
     for ep,fields in raw['fields'].items():
@@ -126,7 +127,7 @@ def measure(partial=False):
     results={}
     meta={}
     held=make()[1]
-    for folder,configs in (('raw',jobs()),('fresh',all_jobs())):
+    for folder,configs in (('raw',jobs()),('fresh',all_jobs()),('paired',controls())):
         batch=list(configs)
         if not partial:assert {p.stem for p in (root/folder).glob('*.gz')}=={c['label']for c in batch}
         for cfg in batch:

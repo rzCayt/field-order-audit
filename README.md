@@ -20,8 +20,13 @@ Optional retraining with a verified local Qwen2.5-7B base checkpoint and require
 
     python transfer/fit.py /path/to/Qwen2.5-7B earlier_runs
     python transfer/prospective.py /path/to/Qwen2.5-7B prospective_runs
+    python transfer/rates.py /path/to/Qwen2.5-7B paired_runs
 
-Both scripts check the model files against extension/7B.json. Results depend on hardware and software. For a new replay, use a separate working copy with the generated directories as transfer/raw and transfer/fresh, then import score from transfer and call score.measure() there. The released scores and archive hashes describe the recorded runs. Retraining does not update them. Each initialization resets both LoRA factors. Fit timing includes training checks and omits held-out inference. Peak memory is the maximum PyTorch allocation across a run including its evaluation. The base run has no training time.
+The last command tests a separate exploratory question in transfer/rates.md. The two lower learning rates are matched across standard SFT and DFT, with both seeds and 480 steps on the same dense inputs. The full-fit criterion is 640 correct training digits for both methods in a pair. The outputs for these eight additional runs reside in transfer/paired.
+
+At 0.000025 all four fits met this criterion. DFT scored 479 and 473 out of 480, versus 470 and 471 for SFT. At 0.00005 only seed A met the paired criterion, with both at 480. Seed B reached 630 training hits and 419 test hits for DFT versus 640 and 480 for SFT. The default-rate DFT collapse is sensitive to optimization. These checks did not include additional code generation.
+
+All scripts check the model files against extension/7B.json. Results depend on hardware and software. For a new replay, use a separate working copy with the generated directories as transfer/raw, transfer/fresh and transfer/paired, then import score from transfer and call score.measure() there. The released scores and archive hashes describe the recorded runs. Retraining does not update them. Each initialization resets both LoRA factors. Fit timing includes training checks and omits held-out inference. Peak memory is the maximum PyTorch allocation across a run including its evaluation. The base run has no training time.
 
 For synthetic runs, R0 assigns the order at random and M0 splits the two informative examples across orders. Each paired comparison holds data, seed and labels fixed. The primary score uses the first generated digit after whitespace, with a missing digit scored wrong. Exact scoring requires the single correct digit followed by EOS. Under DFT, p_miss is the arithmetic mean gold-digit probability on training rows whose most likely digit was wrong at that checkpoint. The schedule check keeps optimizer state between epochs 12 and 24.
 

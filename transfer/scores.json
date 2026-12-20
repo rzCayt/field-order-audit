@@ -450,6 +450,13 @@
       "peak": 19.085,
       "fit": 830.21,
       "total": 1204.19
+    },
+    "paired": {
+      "n": 8,
+      "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+      "peak": 17.309,
+      "fit": 834.06,
+      "total": 885.76
     }
   },
   "results": {
@@ -2095,6 +2102,166 @@
         "full_flips": 0,
         "foil": 0,
         "invalid_format": 0,
+        "agree_wrong": 0
+      }
+    },
+    "D50_20519": {
+      "12": {
+        "train": 640,
+        "p_hit": 0.99998124,
+        "p_miss": null,
+        "correct": 480,
+        "exact": 480,
+        "flips": 0,
+        "full_flips": 0,
+        "high": 0,
+        "gap": 0,
+        "gap_err": 0,
+        "other_err": 0,
+        "invalid": 0,
+        "foil": 0,
+        "first": 240,
+        "second": 240,
+        "agree_wrong": 0
+      }
+    },
+    "R50_20519": {
+      "12": {
+        "train": 640,
+        "p_hit": 0.99987234,
+        "p_miss": null,
+        "correct": 480,
+        "exact": 480,
+        "flips": 0,
+        "full_flips": 0,
+        "high": 0,
+        "gap": 0,
+        "gap_err": 0,
+        "other_err": 0,
+        "invalid": 0,
+        "foil": 0,
+        "first": 240,
+        "second": 240,
+        "agree_wrong": 0
+      }
+    },
+    "R50_20520": {
+      "12": {
+        "train": 640,
+        "p_hit": 0.99988881,
+        "p_miss": null,
+        "correct": 480,
+        "exact": 480,
+        "flips": 0,
+        "full_flips": 0,
+        "high": 0,
+        "gap": 0,
+        "gap_err": 0,
+        "other_err": 0,
+        "invalid": 0,
+        "foil": 0,
+        "first": 240,
+        "second": 240,
+        "agree_wrong": 0
+      }
+    },
+    "D50_20520": {
+      "12": {
+        "train": 630,
+        "p_hit": 0.99998633,
+        "p_miss": 6.029394e-06,
+        "correct": 419,
+        "exact": 419,
+        "flips": 61,
+        "full_flips": 61,
+        "high": 60,
+        "gap": 0,
+        "gap_err": 0,
+        "other_err": 61,
+        "invalid": 0,
+        "foil": 61,
+        "first": 181,
+        "second": 299,
+        "agree_wrong": 0
+      }
+    },
+    "D25_20519": {
+      "12": {
+        "train": 640,
+        "p_hit": 0.99992726,
+        "p_miss": null,
+        "correct": 479,
+        "exact": 479,
+        "flips": 1,
+        "full_flips": 1,
+        "high": 0,
+        "gap": 0,
+        "gap_err": 0,
+        "other_err": 1,
+        "invalid": 0,
+        "foil": 1,
+        "first": 239,
+        "second": 241,
+        "agree_wrong": 0
+      }
+    },
+    "R25_20519": {
+      "12": {
+        "train": 640,
+        "p_hit": 0.99958376,
+        "p_miss": null,
+        "correct": 470,
+        "exact": 470,
+        "flips": 10,
+        "full_flips": 10,
+        "high": 0,
+        "gap": 0,
+        "gap_err": 0,
+        "other_err": 10,
+        "invalid": 0,
+        "foil": 10,
+        "first": 230,
+        "second": 250,
+        "agree_wrong": 0
+      }
+    },
+    "R25_20520": {
+      "12": {
+        "train": 640,
+        "p_hit": 0.99955586,
+        "p_miss": null,
+        "correct": 471,
+        "exact": 471,
+        "flips": 9,
+        "full_flips": 9,
+        "high": 2,
+        "gap": 0,
+        "gap_err": 0,
+        "other_err": 9,
+        "invalid": 0,
+        "foil": 9,
+        "first": 231,
+        "second": 249,
+        "agree_wrong": 0
+      }
+    },
+    "D25_20520": {
+      "12": {
+        "train": 640,
+        "p_hit": 0.99911553,
+        "p_miss": null,
+        "correct": 473,
+        "exact": 473,
+        "flips": 7,
+        "full_flips": 7,
+        "high": 0,
+        "gap": 0,
+        "gap_err": 0,
+        "other_err": 7,
+        "invalid": 0,
+        "foil": 7,
+        "first": 233,
+        "second": 247,
         "agree_wrong": 0
       }
     }

@@ -224,8 +224,22 @@ F20520_J {'train': 640, 'ties': {'n': 656, 'exact': 656, 'correct': 656, 'flips'
 F20520_H {'train': 640, 'ties': {'n': 656, 'exact': 656, 'correct': 656, 'flips': 0, 'full_flips': 0, 'foil': 0, 'invalid_format': 0, 'agree_wrong': 0}, 'decisive': {'n': 2384, 'exact': 2384, 'correct': 2384, 'flips': 0, 'full_flips': 0, 'foil': 0, 'invalid_format': 0, 'agree_wrong': 0}}
 F20520_M {'train': 640, 'ties': {'n': 656, 'exact': 656, 'correct': 656, 'flips': 0, 'full_flips': 0, 'foil': 0, 'invalid_format': 0, 'agree_wrong': 0}, 'decisive': {'n': 2384, 'exact': 2384, 'correct': 2384, 'flips': 0, 'full_flips': 0, 'foil': 0, 'invalid_format': 0, 'agree_wrong': 0}}
 F20520_R {'train': 640, 'ties': {'n': 656, 'exact': 656, 'correct': 656, 'flips': 0, 'full_flips': 0, 'foil': 0, 'invalid_format': 0, 'agree_wrong': 0}, 'decisive': {'n': 2384, 'exact': 2384, 'correct': 2384, 'flips': 0, 'full_flips': 0, 'foil': 0, 'invalid_format': 0, 'agree_wrong': 0}}
-Peak allocated GiB and seconds {'raw': {'n': 22, 'gpu': 'NVIDIA GeForce RTX 4080 SUPER', 'peak': 17.309, 'fit': 2460.95, 'total': 2615.19}, 'fresh': {'n': 48, 'gpu': 'NVIDIA GeForce RTX 4090 D', 'peak': 17.309, 'fit': 3520.83, 'total': 3739.93}, 'matches': {'n': 9, 'gpu': 'NVIDIA GeForce RTX 4090 D', 'peak': 19.085, 'fit': 830.21, 'total': 1204.19}}
+D50_20519 {'12': {'train': 640, 'p_hit': 0.99998124, 'p_miss': None, 'correct': 480, 'exact': 480, 'flips': 0, 'full_flips': 0, 'high': 0, 'gap': 0, 'gap_err': 0, 'other_err': 0, 'invalid': 0, 'foil': 0, 'first': 240, 'second': 240, 'agree_wrong': 0}}
+R50_20519 {'12': {'train': 640, 'p_hit': 0.99987234, 'p_miss': None, 'correct': 480, 'exact': 480, 'flips': 0, 'full_flips': 0, 'high': 0, 'gap': 0, 'gap_err': 0, 'other_err': 0, 'invalid': 0, 'foil': 0, 'first': 240, 'second': 240, 'agree_wrong': 0}}
+R50_20520 {'12': {'train': 640, 'p_hit': 0.99988881, 'p_miss': None, 'correct': 480, 'exact': 480, 'flips': 0, 'full_flips': 0, 'high': 0, 'gap': 0, 'gap_err': 0, 'other_err': 0, 'invalid': 0, 'foil': 0, 'first': 240, 'second': 240, 'agree_wrong': 0}}
+D50_20520 {'12': {'train': 630, 'p_hit': 0.99998633, 'p_miss': 6.029394e-06, 'correct': 419, 'exact': 419, 'flips': 61, 'full_flips': 61, 'high': 60, 'gap': 0, 'gap_err': 0, 'other_err': 61, 'invalid': 0, 'foil': 61, 'first': 181, 'second': 299, 'agree_wrong': 0}}
+D25_20519 {'12': {'train': 640, 'p_hit': 0.99992726, 'p_miss': None, 'correct': 479, 'exact': 479, 'flips': 1, 'full_flips': 1, 'high': 0, 'gap': 0, 'gap_err': 0, 'other_err': 1, 'invalid': 0, 'foil': 1, 'first': 239, 'second': 241, 'agree_wrong': 0}}
+R25_20519 {'12': {'train': 640, 'p_hit': 0.99958376, 'p_miss': None, 'correct': 470, 'exact': 470, 'flips': 10, 'full_flips': 10, 'high': 0, 'gap': 0, 'gap_err': 0, 'other_err': 10, 'invalid': 0, 'foil': 10, 'first': 230, 'second': 250, 'agree_wrong': 0}}
+R25_20520 {'12': {'train': 640, 'p_hit': 0.99955586, 'p_miss': None, 'correct': 471, 'exact': 471, 'flips': 9, 'full_flips': 9, 'high': 2, 'gap': 0, 'gap_err': 0, 'other_err': 9, 'invalid': 0, 'foil': 9, 'first': 231, 'second': 249, 'agree_wrong': 0}}
+D25_20520 {'12': {'train': 640, 'p_hit': 0.99911553, 'p_miss': None, 'correct': 473, 'exact': 473, 'flips': 7, 'full_flips': 7, 'high': 0, 'gap': 0, 'gap_err': 0, 'other_err': 7, 'invalid': 0, 'foil': 7, 'first': 233, 'second': 247, 'agree_wrong': 0}}
+Peak allocated GiB and seconds {'raw': {'n': 22, 'gpu': 'NVIDIA GeForce RTX 4080 SUPER', 'peak': 17.309, 'fit': 2460.95, 'total': 2615.19}, 'fresh': {'n': 48, 'gpu': 'NVIDIA GeForce RTX 4090 D', 'peak': 17.309, 'fit': 3520.83, 'total': 3739.93}, 'matches': {'n': 9, 'gpu': 'NVIDIA GeForce RTX 4090 D', 'peak': 19.085, 'fit': 830.21, 'total': 1204.19}, 'paired': {'n': 8, 'gpu': 'NVIDIA GeForce RTX 4080 SUPER', 'peak': 17.309, 'fit': 834.06, 'total': 885.76}}
 Fresh gain in points by draw [6.771, 0.104, 0.0, 0.417, 13.333, 0.208, 0.0, 0.0, 0.0, 4.375, 3.958, 19.271]
+Mean and sample SD by initialization 20519 3.854 5.919
+Mean and sample SD by initialization 20520 4.219 7.428
+SFT vs DFT at rate x 1e-6 50 20519 fit 640 640 correct 480 480 both fully fitted True
+SFT vs DFT at rate x 1e-6 50 20520 fit 640 630 correct 480 419 both fully fitted False
+SFT vs DFT at rate x 1e-6 25 20519 fit 640 640 correct 470 479 both fully fitted True
+SFT vs DFT at rate x 1e-6 25 20520 fit 640 640 correct 471 473 both fully fitted True
 Leave-one-draw-out range 2.6515 4.4034
 R0 mean fit seconds 73.32 GiB 17.309
 M0 mean fit seconds 73.38 GiB 17.309
