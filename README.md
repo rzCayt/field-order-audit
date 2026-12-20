@@ -30,7 +30,7 @@ The one-command replay also runs audit.py. Table 1 and Figure 1 use the original
 
 The sensitivity calculation holds the training runs fixed. It resamples ten base digits with replacement using Python random.Random(5110), keeping both orders, all three variants, all policy names and all four concentrated branches together for each digit. Values at sorted ranks 500 and 19,500 of 20,000 replicates form the central 95% range. The ten digits exhaust this task's base values. This is a reweighting diagnostic, not a population confidence interval for generalization across training sets or models.
 
-For m informative pairs per alias pair, there are two assignments out of 2**m placing all the unequal records in a single order. The four alias pairs each use their own fair coin sequence. The m=4 result is a coverage calculation only. No training was done at that setting. The positional controls are deterministic comparisons with the archived predictions. No change of the DFT learning rate was tested.
+For m informative pairs per alias pair, there are two assignments out of 2**m placing all the unequal records in a single order. The four alias pairs each use their own fair coin sequence. The probability calculation covers m=2, 4, and 10. Only m=2 and m=10 were used in training. The positional controls are deterministic comparisons with the archived predictions. The first follow-up held the rate fixed. The additional 1.5B sweep is reported separately.
 
 ## Follow-up design
 
@@ -88,3 +88,9 @@ The exploratory code check pairs both outputs by problem, seed and draw index. T
 Times in the tables refer to the recorded devices. The original panel includes loading and evaluation, while the additional timings cover training and fit checks. The per-run results also record total time. The primary study did not log peak memory. The follow-up peak is allocated tensor memory during fitting, excluding final evaluation.
 
 Replication results on the two later seeds were 469 vs 474 and 465 vs 477 correct calls (random vs even), each out of 480. All 5 net gains in 8902 came from gap coordinates. In 8903 the reduction was 4 inside vs 8 outside, so the location prediction did not hold for every panel. Overall, error counts went from 75 to 4 on the 600 gap calls and from 18 to 7 on the other 1,320. The 82 net gains include 57 on the first draw alone. These 1.5B results are conditional on the sparse construction.
+
+## Additional factorial comparison
+
+On 1.5B, the post-review check crosses DFT with the even allocation at 0.0002 for A and B. The matched table uses the two earlier SFT conditions plus the earlier random DFT runs. Compare fit and field accuracy only. The new evaluation uses no code or rewrite prompts. The trainer and budget are unchanged. Run python extra/factorial.py /path/to/Qwen2.5-1.5B new_even_dft. See extra/results.json for counts and timings.
+
+Even DFT at the original rate produced 478 and 228 correct field calls on A and B (random DFT: 240 and 330). This reversal across initializations does not justify a reliable advantage. For even DFT at B, five outputs differed as 10 versus 1 but agreed on their first digit. extra/results.json reports flips (first digit) and whole_flips (full text) separately. No other added run has a discrepancy. The high-rate contrast of 240 versus zero disagreements survives either definition.

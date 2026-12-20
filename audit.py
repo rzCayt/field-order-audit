@@ -83,7 +83,7 @@ if __name__=='__main__':
         assert hit==480
         print('Random training rows: position',pos+1,'fits',hit,'of 640')
     from itertools import product
-    for m in (4,10):
+    for m in (2,4,10):
         gaps=sum(len(set(p))==1 for p in product(range(2),repeat=m))
         assert gaps==2
         print('Coverage calculation for m =',m,'any gap across four independent alias pairs',1-(1-gaps/2**m)**4)

@@ -35,17 +35,18 @@ def grade(p,sd,baseline=False):
     rows=check36(sd) if sd==8899 else inputs(sd)
     info=Counter((q['tag'],q['swap']) for q in rows['R0'] if q['cross'] and q['x']!=q['y'])
     good=bad=flip=high=invalid=conferrors=covered=n=0
-    exact=ten=first_rule=x_rule=second_rule=alt=agree_wrong=single_wrong=0
+    exact=ten=first_rule=x_rule=second_rule=alt=agree_wrong=single_wrong=whole=0
     test=[(i,q)for i,q in enumerate(ev(sd)) if q['new']]
     assert len(test)==240
     for j,(original,q) in enumerate(test):
         y=(q['x'],q['y'])[q['i']%2]
         target=(y+q['op'])%10
-        ans=[];cert=[]
+        ans=[];cert=[];words=[]
         for side,k in enumerate(('0','2')):
             a=r['field'][k]
             i=original if baseline else j
             text,ln,end=a['text'][i]
+            words.append(text)
             digits=text.lstrip()[:1]
             pred=int(digits) if digits in list('0123456789') else -1
             exact+=int(text==str(target) and end)
@@ -66,11 +67,12 @@ def grade(p,sd,baseline=False):
             cert.append(pred>=0 and pred==a['arg'][i] and a['top'][i]==15+pred and l[pred]==max(l) and l[pred]-.0005>=math.log(.99))
             conferrors+=cert[-1] and pred!=target
         flip+=ans[0]!=ans[1]
+        whole+=words[0]!=words[1]
         agree_wrong+=ans[0]==ans[1]!=target
         high+=ans[0]!=ans[1] and all(cert)
     assert good+bad+covered==480
     return dict(hits=r['hist'][-1]['hits'],correct=good,exact=exact,flips=flip,joint=high,invalid=invalid,high_errors=conferrors,gap_n=n,gap_errors=bad,other_errors=covered,
-                ten=ten,x_without_wrap=x_rule,first_without_wrap=first_rule,second_without_wrap=second_rule,foil=alt,one_digit_wrong=single_wrong,agree_wrong=agree_wrong,
+                whole_flips=whole,ten=ten,x_without_wrap=x_rule,first_without_wrap=first_rule,second_without_wrap=second_rule,foil=alt,one_digit_wrong=single_wrong,agree_wrong=agree_wrong,
                 time=round(r.get('train_seconds',r.get('seconds')),3),GiB=round(r['peak']/2**30,3))
 def measure(source,partial=False):
     out={}
@@ -91,6 +93,13 @@ def measure(source,partial=False):
             spec=read(p)['spec']
             assert spec['seed']==(20519 if sd<8902 else 20520) and spec['rate']==200 and not spec['dft']
             out[label]=grade(p,sd)
+    for seed in (20519,20520):
+        key='EvenDFT_'+str(seed)
+        f=source/'factorial'/(key+'.gz')
+        if partial and not f.exists():continue
+        rec=read(f)
+        assert rec['spec']==dict(seed=seed,rate=200,epochs=12,dft=True,data=8899,label=key)
+        out[key]=grade(f,8899)
     return out
 if __name__=='__main__':
     assert __debug__
