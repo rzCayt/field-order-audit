@@ -82,14 +82,14 @@ def measure(source,partial=False):
             spec=read(p)['spec']
             assert spec['rate']==rate and spec['seed']==seed and spec['dft']
             out[label]=grade(p,8899,rate==200)
-    for sd in (8900,8901):
+    for sd in (8900,8901,8902,8903):
         if not partial and not (source/'sparse').exists():continue
         for name in ('R0','M0'):
             label=f'S{sd}_{name}'
             p=source/'sparse'/(label+'.gz')
             if partial and not p.exists():continue
             spec=read(p)['spec']
-            assert spec['seed']==20519 and spec['rate']==200 and not spec['dft']
+            assert spec['seed']==(20519 if sd<8902 else 20520) and spec['rate']==200 and not spec['dft']
             out[label]=grade(p,sd)
     return out
 if __name__=='__main__':

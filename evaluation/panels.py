@@ -9,6 +9,7 @@ def graph():
         size=['1.5B','7B'][j%2]
         for arm,label,c,m,ls in [('R0','Random SFT','#087a8d','o','-'),('M0','Even SFT','#694b98','s','--'),('H0','Concentrated SFT','#ae7205','^',':'),('D0','DFT','#b63817','D','-')]:
             vals=curves(home/('local15' if j%2==0 else 'cloud7'),j//2,arm)
+            ax.fill_between(range(1,13),[min(z) for z in zip(*vals)],[max(z) for z in zip(*vals)],color=c,alpha=0.16,linewidth=0)
             ax.plot(range(1,13),[sum(pair)/2 for pair in zip(*vals)],color=c,label=label,lw=1.16,marker=m,markersize=2.7,ls=ls,markevery=(['R0','M0','H0','D0'].index(arm)%3,3))
         ax.set_yscale('log')
         ax.set_ylim(4e-6,5)

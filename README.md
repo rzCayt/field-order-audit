@@ -75,4 +75,16 @@ The training and entropy figures show means over equal-size batches. The supplem
 
 ## Paired edits and sparse results
 
-The two sparse panels gave 423 vs 480 and 470 vs 478 correct calls for random vs even placement. On the coordinates with gaps under the random baseline, the net reduction in errors was 62 out of 65 overall. These are two constructed panels, not a population effect. extra/edits.py checks the three responses per record in each order. It keeps non-digit responses in a separate category. At twice the learning rate, the second initialization never flipped yet followed the other field in 72 of 160 triples. Standard library only. To regenerate the four-panel learning curves, run evaluation/panels.py with matplotlib installed.
+The two initial sparse panels gave 423 vs 480 and 470 vs 478 correct calls for random vs even placement. On the coordinates with gaps under the random baseline, the net reduction in errors was 62 out of 65 overall. These are two constructed panels, not a population effect. extra/edits.py checks the three responses per record in each order. It keeps non-digit responses in a separate category. At twice the learning rate, the second initialization never flipped yet followed the other field in 72 of 160 triples. Standard library only. To regenerate the four-panel learning curves, run evaluation/panels.py with matplotlib installed.
+
+## Fixed replication and format diagnostics
+
+Commit 2f4f4d5 records the next data draws and adapter seed before their generation. The four sparse comparisons pair seeds 8900 and 8901 with initialization 20519 and seeds 8902 and 8903 with initialization 20520. This is not a fully crossed design. For the later pair, run the command below with local model files and a new destination. Use extra/sparse_data.py to verify that matching is within a panel. extra/gaps.py dumps the error count per unsupported name and order under both assignments. All data seed and initialization combinations are kept. Only 1.5B is used for the sparse tests.
+
+    python extra/replicate.py /path/to/Qwen2.5-1.5B new_replication
+
+The exploratory code check pairs both outputs by problem, seed and draw index. The raw comparison counts unsupported outputs as errors. A second comparison restricts to the subset where both completions can be evaluated. A third extracts the first line beginning with return followed by a space, after stripping surrounding whitespace. No second attempt or syntax fix is allowed. A paired bootstrap first samples entire problems and then recomputes aggregate differences with both seeds and all attempts retained. A selected intersection cannot establish a causal difference in reasoning.
+
+Times in the tables refer to the recorded devices. The original panel includes loading and evaluation, while the additional timings cover training and fit checks. The per-run results also record total time. The primary study did not log peak memory. The follow-up peak is allocated tensor memory during fitting, excluding final evaluation.
+
+Replication results on the two later seeds were 469 vs 474 and 465 vs 477 correct calls (random vs even), each out of 480. All 5 net gains in 8902 came from gap coordinates. In 8903 the reduction was 4 inside vs 8 outside, so the location prediction did not hold for every panel. Overall, error counts went from 75 to 4 on the 600 gap calls and from 18 to 7 on the other 1,320. The 82 net gains include 57 on the first draw alone. These 1.5B results are conditional on the sparse construction.

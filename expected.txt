@@ -169,9 +169,25 @@ S8900_R0 {'hits': 640, 'correct': 423, 'exact': 423, 'flips': 55, 'joint': 17, '
 S8900_M0 {'hits': 640, 'correct': 480, 'exact': 480, 'flips': 0, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 120, 'gap_errors': 0, 'other_errors': 0, 'ten': 0, 'x_without_wrap': 228, 'first_without_wrap': 228, 'second_without_wrap': 228, 'foil': 0, 'one_digit_wrong': 0, 'agree_wrong': 0, 'time': 121.415, 'GiB': 4.379}
 S8901_R0 {'hits': 640, 'correct': 470, 'exact': 470, 'flips': 10, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 240, 'gap_errors': 10, 'other_errors': 0, 'ten': 0, 'x_without_wrap': 224, 'first_without_wrap': 222, 'second_without_wrap': 234, 'foil': 10, 'one_digit_wrong': 10, 'agree_wrong': 0, 'time': 120.234, 'GiB': 4.379}
 S8901_M0 {'hits': 640, 'correct': 478, 'exact': 478, 'flips': 2, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 240, 'gap_errors': 1, 'other_errors': 1, 'ten': 0, 'x_without_wrap': 230, 'first_without_wrap': 228, 'second_without_wrap': 230, 'foil': 2, 'one_digit_wrong': 2, 'agree_wrong': 0, 'time': 123.071, 'GiB': 4.379}
+S8902_R0 {'hits': 640, 'correct': 469, 'exact': 469, 'flips': 11, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 120, 'gap_errors': 8, 'other_errors': 3, 'ten': 0, 'x_without_wrap': 219, 'first_without_wrap': 239, 'second_without_wrap': 219, 'foil': 11, 'one_digit_wrong': 11, 'agree_wrong': 0, 'time': 95.646, 'GiB': 4.379}
+S8902_M0 {'hits': 640, 'correct': 474, 'exact': 474, 'flips': 6, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 120, 'gap_errors': 3, 'other_errors': 3, 'ten': 0, 'x_without_wrap': 222, 'first_without_wrap': 234, 'second_without_wrap': 222, 'foil': 6, 'one_digit_wrong': 6, 'agree_wrong': 0, 'time': 111.783, 'GiB': 4.379}
+S8903_R0 {'hits': 640, 'correct': 465, 'exact': 465, 'flips': 15, 'joint': 1, 'invalid': 0, 'high_errors': 1, 'gap_n': 120, 'gap_errors': 4, 'other_errors': 11, 'ten': 0, 'x_without_wrap': 222, 'first_without_wrap': 242, 'second_without_wrap': 213, 'foil': 15, 'one_digit_wrong': 15, 'agree_wrong': 0, 'time': 118.149, 'GiB': 4.379}
+S8903_M0 {'hits': 640, 'correct': 477, 'exact': 477, 'flips': 3, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 120, 'gap_errors': 0, 'other_errors': 3, 'ten': 0, 'x_without_wrap': 225, 'first_without_wrap': 231, 'second_without_wrap': 225, 'foil': 3, 'one_digit_wrong': 3, 'agree_wrong': 0, 'time': 117.941, 'GiB': 4.379}
 100 20519 {'target': 80, 'other': 79, 'neither': 1, 'base disagreements': 40}
 100 20520 {'base disagreements': 38, 'target': 108, 'other': 36, 'neither': 6, 'malformed': 10}
 200 20519 {'base disagreements': 80, 'other': 80, 'target': 80}
 200 20520 {'target': 110, 'base disagreements': 50, 'other': 50}
 400 20519 {'base disagreements': 80, 'target': 72, 'other': 72, 'malformed': 16}
 400 20520 {'target': 72, 'malformed': 16, 'other': 72}
+local15 strict {'d_evaluable': 320, 's_evaluable': 229, 'd_pass': 254, 's_pass': 173, 'common': 180, 'd_common': 149, 's_common': 145, 'only_d': 10, 'only_s': 6} matched tasks 26 paired pp and central 95% 2.222 -1.282 6.533
+local15 first_return {'d_evaluable': 410, 's_evaluable': 394, 'd_pass': 306, 's_pass': 282, 'common': 348, 'd_common': 266, 's_common': 260, 'only_d': 20, 'only_s': 14} matched tasks 30 paired pp and central 95% 1.724 -1.055 4.732
+cloud7 strict {'d_evaluable': 450, 's_evaluable': 320, 'd_pass': 399, 's_pass': 279, 'common': 305, 'd_common': 270, 's_common': 267, 'only_d': 14, 'only_s': 11} matched tasks 28 paired pp and central 95% 0.984 -7.24 10.284
+cloud7 first_return {'d_evaluable': 481, 's_evaluable': 471, 'd_pass': 428, 's_pass': 415, 'common': 456, 'd_common': 409, 's_common': 403, 'only_d': 25, 'only_s': 19} matched tasks 31 paired pp and central 95% 1.316 -5.895 9.255
+8900 R0 errors per 30 calls inside random gaps [(('B', 0), 27), (('D', 1), 26), (('K', 1), 0), (('M', 0), 0)]
+8900 M0 errors per 30 calls inside random gaps [(('B', 0), 0), (('D', 1), 0), (('K', 1), 0), (('M', 0), 0)]
+8901 R0 errors per 30 calls inside random gaps [(('B', 0), 0), (('D', 1), 1), (('F', 0), 0), (('K', 0), 5), (('M', 1), 2), (('N', 0), 0), (('R', 1), 0), (('S', 1), 2)]
+8901 M0 errors per 30 calls inside random gaps [(('B', 0), 0), (('D', 1), 0), (('F', 0), 0), (('K', 0), 0), (('M', 1), 0), (('N', 0), 0), (('R', 1), 0), (('S', 1), 1)]
+8902 R0 errors per 30 calls inside random gaps [(('B', 1), 5), (('K', 1), 3), (('M', 0), 0), (('R', 0), 0)]
+8902 M0 errors per 30 calls inside random gaps [(('B', 1), 0), (('K', 1), 3), (('M', 0), 0), (('R', 0), 0)]
+8903 R0 errors per 30 calls inside random gaps [(('B', 0), 0), (('F', 1), 0), (('N', 0), 0), (('R', 1), 4)]
+8903 M0 errors per 30 calls inside random gaps [(('B', 0), 0), (('F', 1), 0), (('N', 0), 0), (('R', 1), 0)]

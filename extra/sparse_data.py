@@ -26,7 +26,7 @@ def inputs(sd):
         assert len(cells)==16 and set(cells.values())=={10}
         assert all(hits[t,0]+hits[t,1]==2 for t,i in cells)
         if arm=='M0':assert len(hits)==16
-        if arm=='R0':assert 16-len(hits)=={8900:4,8901:8}[sd]
+        if arm=='R0' and sd in (8900,8901):assert 16-len(hits)=={8900:4,8901:8}[sd]
     return result
 if __name__=='__main__':
     for s in (8900,8901):print(s,[(k,len(v))for k,v in inputs(s).items()])
