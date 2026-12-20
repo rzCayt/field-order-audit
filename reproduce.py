@@ -23,3 +23,4 @@ if __name__=='__main__':
     subprocess.run([sys.executable,'-X','utf8','-B','extra/edits.py'],cwd=root,check=True)
     subprocess.run([sys.executable,'-X','utf8','-B','extra/code_pairs.py'],cwd=root,check=True)
     subprocess.run([sys.executable,'-X','utf8','-B','extra/gaps.py'],cwd=root,check=True)
+    subprocess.run([sys.executable,'-X','utf8','-B','extra/relative.py'],cwd=root,check=True)

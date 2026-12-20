@@ -174,6 +174,10 @@ S8902_R0 {'hits': 640, 'correct': 469, 'exact': 469, 'flips': 11, 'joint': 0, 'i
 S8902_M0 {'hits': 640, 'correct': 474, 'exact': 474, 'flips': 6, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 120, 'gap_errors': 3, 'other_errors': 3, 'whole_flips': 6, 'ten': 0, 'x_without_wrap': 222, 'first_without_wrap': 234, 'second_without_wrap': 222, 'foil': 6, 'one_digit_wrong': 6, 'agree_wrong': 0, 'time': 111.783, 'GiB': 4.379}
 S8903_R0 {'hits': 640, 'correct': 465, 'exact': 465, 'flips': 15, 'joint': 1, 'invalid': 0, 'high_errors': 1, 'gap_n': 120, 'gap_errors': 4, 'other_errors': 11, 'whole_flips': 15, 'ten': 0, 'x_without_wrap': 222, 'first_without_wrap': 242, 'second_without_wrap': 213, 'foil': 15, 'one_digit_wrong': 15, 'agree_wrong': 0, 'time': 118.149, 'GiB': 4.379}
 S8903_M0 {'hits': 640, 'correct': 477, 'exact': 477, 'flips': 3, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 120, 'gap_errors': 0, 'other_errors': 3, 'whole_flips': 3, 'ten': 0, 'x_without_wrap': 225, 'first_without_wrap': 231, 'second_without_wrap': 225, 'foil': 3, 'one_digit_wrong': 3, 'agree_wrong': 0, 'time': 117.941, 'GiB': 4.379}
+C8902_R0 {'hits': 640, 'correct': 477, 'exact': 477, 'flips': 3, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 120, 'gap_errors': 3, 'other_errors': 0, 'whole_flips': 3, 'ten': 0, 'x_without_wrap': 225, 'first_without_wrap': 231, 'second_without_wrap': 225, 'foil': 3, 'one_digit_wrong': 3, 'agree_wrong': 0, 'time': 97.456, 'GiB': 4.379}
+C8902_M0 {'hits': 640, 'correct': 474, 'exact': 474, 'flips': 6, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 120, 'gap_errors': 3, 'other_errors': 3, 'whole_flips': 6, 'ten': 0, 'x_without_wrap': 222, 'first_without_wrap': 234, 'second_without_wrap': 222, 'foil': 6, 'one_digit_wrong': 6, 'agree_wrong': 0, 'time': 110.996, 'GiB': 4.379}
+C8903_R0 {'hits': 640, 'correct': 443, 'exact': 443, 'flips': 33, 'joint': 15, 'invalid': 0, 'high_errors': 15, 'gap_n': 120, 'gap_errors': 27, 'other_errors': 10, 'whole_flips': 33, 'ten': 0, 'x_without_wrap': 194, 'first_without_wrap': 261, 'second_without_wrap': 198, 'foil': 37, 'one_digit_wrong': 37, 'agree_wrong': 2, 'time': 113.863, 'GiB': 4.379}
+C8903_M0 {'hits': 640, 'correct': 473, 'exact': 473, 'flips': 7, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 120, 'gap_errors': 2, 'other_errors': 5, 'whole_flips': 7, 'ten': 0, 'x_without_wrap': 223, 'first_without_wrap': 235, 'second_without_wrap': 223, 'foil': 7, 'one_digit_wrong': 7, 'agree_wrong': 0, 'time': 116.403, 'GiB': 4.379}
 EvenDFT_20519 {'hits': 640, 'correct': 478, 'exact': 478, 'flips': 2, 'joint': 0, 'invalid': 0, 'high_errors': 0, 'gap_n': 0, 'gap_errors': 0, 'other_errors': 2, 'whole_flips': 2, 'ten': 0, 'x_without_wrap': 226, 'first_without_wrap': 226, 'second_without_wrap': 229, 'foil': 2, 'one_digit_wrong': 2, 'agree_wrong': 0, 'time': 97.321, 'GiB': 4.44}
 EvenDFT_20520 {'hits': 456, 'correct': 228, 'exact': 228, 'flips': 0, 'joint': 0, 'invalid': 0, 'high_errors': 252, 'gap_n': 0, 'gap_errors': 0, 'other_errors': 252, 'whole_flips': 5, 'ten': 13, 'x_without_wrap': 469, 'first_without_wrap': 237, 'second_without_wrap': 232, 'foil': 228, 'one_digit_wrong': 239, 'agree_wrong': 126, 'time': 114.981, 'GiB': 4.44}
 100 20519 {'target': 80, 'other': 79, 'neither': 1, 'base disagreements': 40}
@@ -194,3 +198,11 @@ cloud7 first_return {'d_evaluable': 481, 's_evaluable': 471, 'd_pass': 428, 's_p
 8902 M0 errors per 30 calls inside random gaps [(('B', 1), 0), (('K', 1), 3), (('M', 0), 0), (('R', 0), 0)]
 8903 R0 errors per 30 calls inside random gaps [(('B', 0), 0), (('F', 1), 0), (('N', 0), 0), (('R', 1), 4)]
 8903 M0 errors per 30 calls inside random gaps [(('B', 0), 0), (('F', 1), 0), (('N', 0), 0), (('R', 1), 0)]
+Relative test 1.5B supported target/other/neither 320 0 0
+Relative test 1.5B gap target/other/neither 285 16 19
+Relative test 1.5B random target/other/neither 320 0 0
+Relative test 1.5B even target/other/neither 640 0 0
+Relative test 7B supported target/other/neither 320 0 0
+Relative test 7B gap target/other/neither 86 202 32
+Relative test 7B random target/other/neither 320 0 0
+Relative test 7B even target/other/neither 640 0 0

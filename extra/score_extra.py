@@ -93,6 +93,14 @@ def measure(source,partial=False):
             spec=read(p)['spec']
             assert spec['seed']==(20519 if sd<8902 else 20520) and spec['rate']==200 and not spec['dft']
             out[label]=grade(p,sd)
+    for sd in (8902,8903):
+        for arm in ('R0','M0'):
+            key=f'C{sd}_{arm}'
+            f=source/'crossed'/(key+'.gz')
+            if partial and not f.exists():continue
+            rec=read(f)
+            assert rec['spec']==dict(seed=20519,rate=200,epochs=12,dft=False,data=sd,label=key)
+            out[key]=grade(f,sd)
     for seed in (20519,20520):
         key='EvenDFT_'+str(seed)
         f=source/'factorial'/(key+'.gz')

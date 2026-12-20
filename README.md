@@ -79,7 +79,7 @@ The two initial sparse panels gave 423 vs 480 and 470 vs 478 correct calls for r
 
 ## Fixed replication and format diagnostics
 
-Commit 2f4f4d5 records the next data draws and adapter seed before their generation. The four sparse comparisons pair seeds 8900 and 8901 with initialization 20519 and seeds 8902 and 8903 with initialization 20520. This is not a fully crossed design. For the later pair, run the command below with local model files and a new destination. Use extra/sparse_data.py to verify that matching is within a panel. extra/gaps.py dumps the error count per unsupported name and order under both assignments. All data seed and initialization combinations are kept. Only 1.5B is used for the sparse tests.
+Commit 2f4f4d5 records the next data draws and adapter seed before their generation. The four sparse comparisons pair seeds 8900 and 8901 with initialization 20519 and seeds 8902 and 8903 with initialization 20520. That original four-draw design was not fully crossed. The additional check below completes a crossed block on the last two draws. For the later pair, run the command below with local model files and a new destination. Use extra/sparse_data.py to verify that matching is within a panel. extra/gaps.py dumps the error count per unsupported name and order under both assignments. All data seed and initialization combinations are kept. Only 1.5B is used for the sparse tests.
 
     python extra/replicate.py /path/to/Qwen2.5-1.5B new_replication
 
@@ -94,3 +94,15 @@ Replication results on the two later seeds were 469 vs 474 and 465 vs 477 correc
 On 1.5B, the post-review check crosses DFT with the even allocation at 0.0002 for A and B. The matched table uses the two earlier SFT conditions plus the earlier random DFT runs. Compare fit and field accuracy only. The new evaluation uses no code or rewrite prompts. The trainer and budget are unchanged. Run python extra/factorial.py /path/to/Qwen2.5-1.5B new_even_dft. See extra/results.json for counts and timings.
 
 Even DFT at the original rate produced 478 and 228 correct field calls on A and B (random DFT: 240 and 330). This reversal across initializations does not justify a reliable advantage. For even DFT at B, five outputs differed as 10 versus 1 but agreed on their first digit. extra/results.json reports flips (first digit) and whole_flips (full text) separately. No other added run has a discrepancy. The high-rate contrast of 240 versus zero disagreements survives either definition.
+
+## Crossed initialization check and relative edits
+
+The published plan for seeds 8902 and 8903 called for initialization B only. A later sensitivity check repeated those two fixed draws with initialization A. These four additional SFT fits are retrospective, and they share the same 480 calls within each data draw. To regenerate the two assignments under A, use python extra/crossed.py /path/to/Qwen2.5-1.5B new_crossed. In extra/results.json, S records refer to the original sparse runs and C records to the later crossed check. Relative edit diagnostics for the original runs are computed by extra/relative.py. Each triple contains the original answer, the answer with X changed alone and the answer with Y changed alone. The test uses the intended field to match the resulting pair of modulo-ten differences. It does not require an absolute answer and cannot detect a common offset.
+
+- Draw 8902, initialization 20520: 469/480 random and 474/480 even. Net change +5.
+
+- Draw 8902, initialization 20519: 477/480 random and 474/480 even. Net change -3.
+
+- Draw 8903, initialization 20520: 465/480 random and 477/480 even. Net change +12.
+
+- Draw 8903, initialization 20519: 443/480 random and 473/480 even. Net change +30.
