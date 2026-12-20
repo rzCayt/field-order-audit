@@ -19,3 +19,5 @@ if __name__=='__main__':
     subprocess.run([sys.executable,'-X','utf8','-B','audit.py'],cwd=root,check=True)
 
     subprocess.run([sys.executable,'-X','utf8','-B','extra/score_extra.py'],cwd=root,check=True)
+
+    subprocess.run([sys.executable,'-X','utf8','-B','extra/edits.py'],cwd=root,check=True)

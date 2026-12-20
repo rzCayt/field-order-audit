@@ -20,6 +20,10 @@ Run optional retraining from the repository root with an existing base checkpoin
 
 Pass@1 and pass@8 intervals use 20,000 paired resamples of the 32 problems, with both seeds and the completions kept together. They are descriptive sensitivity checks for a selected task panel. They do not measure uncertainty over model training or the complete benchmark. The extra studies use the fit checks and only two-order field evaluation, without further code sampling. The baseline and data-transfer analyses remain separate.
 
+Two more data seeds with two informative records per name test whether random allocation leaves gaps. The same records and labels are used within each seed. See extra/sparse_plan.md for the prespecified within-panel comparisons and extra/sparse_data.py for the paired checks.
+
+    python extra/train_sparse.py /path/to/Qwen2.5-1.5B new_sparse_runs
+
 ## Reviewed report
 
 The one-command replay also runs audit.py. Table 1 and Figure 1 use the original experiment. Table 2 uses the same predictions and the digit-margin metric. The associated branch-by-branch exact counts are reported separately. Table 3 and Figure 2 use the two-seed follow-up. Table 4 breaks down evaluation on 512 sampled completions per training condition per size. The evaluator returns a validity indicator if a solution is a supported return statement that can be evaluated on all inputs. Conditional accuracy uses only those evaluable completions. The sets differ across methods. Token counts exclude the end marker and include all eight samples per task per seed, including failures.
@@ -65,6 +69,10 @@ The input comparison used all 1,920 training rows across R0, H0 and M0, all 1,44
 Install matplotlib for the optional charts. From an empty figure output directory run the two scripts below, using absolute paths to the extracted folders. Figure PDFs are already present in the separate LaTeX archive.
 
     python /path/to/original/figures.py
-    python /path/to/evaluation/curves.py /path/to/local15 /path/to/cloud7
+    python /path/to/evaluation/panels.py
 
 The training and entropy figures show means over equal-size batches. The supplement uses the same 40 batches per epoch for each method. The reported data include negative results. No choice of branch or seed was made on the basis of final code accuracy.
+
+## Paired edits and sparse results
+
+The two sparse panels gave 423 vs 480 and 470 vs 478 correct calls for random vs even placement. On the coordinates with gaps under the random baseline, the net reduction in errors was 62 out of 65 overall. These are two constructed panels, not a population effect. extra/edits.py checks the three responses per record in each order. It keeps non-digit responses in a separate category. At twice the learning rate, the second initialization never flipped yet followed the other field in 72 of 160 triples. Standard library only. To regenerate the four-panel learning curves, run evaluation/panels.py with matplotlib installed.
