@@ -10,6 +10,16 @@ Use Python 3.12 or 3.13. From the repository root run
 
 The CPU replay checks SHA-256 digests, scores the original and follow-up experiments, and verifies the extra analyses. Check the output against expected.txt. Model training is optional and requires GPU resources. For a fresh checkout the first run fetches two small official EvalPlus releases and verifies their SHA-256 hashes. No generated program is executed. For an offline replay, place HumanEvalPlus.jsonl.gz (v0.1.10) and MbppPlus.jsonl.gz (v0.2.0) in a separate folder and run python evaluation/bench.py /path/to/folder before the replay. The release URLs are pinned in evaluation/bench.py. Test cases and canonical solutions are not redistributed here.
 
+## Sparse objective follow-up
+
+The original paired estimate compares even against random SFT. After seeing it we added DFT on exactly the same random rows, all 12 draws and both initializations at 0.0002. A diagnostic uses 0.000025 on four selected draws. See transfer/sparse_dft.md for the selection and limits. The 32 runs remain separate from the planned SFT contrast. From the project root, optional GPU retraining uses:
+
+    python transfer/sparse_dft.py /path/to/Qwen2.5-7B new_sparse_dft
+
+The CPU replay in transfer/score_dft.py checks hashes, inputs, training and adapter metadata for all 24 default-rate fits, and recalculates the test score for all 32 fits. For the last eight runs the full download failed. transfer/low_outputs.txt preserves the notebook export with a run name, training digit hits, training seconds and all 480 greedy single-digit responses followed by EOS per run. The first 240 responses are in order 0 and the last 240 in order 2. Per-line checksums were captured from the notebook output before transcription. Per-step logs and score vectors are unavailable for these eight. Their fit counts are recorded summaries. Test hits can be recomputed from the preserved answers. No raw model weights are included.
+
+The original 12 paired draws are resampled together with both initialization seeds for the exploratory intervals. The selected low-rate subset has no same-rate SFT control. Code metrics use the original dense follow-up. transfer/failure.py checks the error breakdown on 8900 B, the same-order rewrite audit and code lengths excluding termination. No generated programs are executed.
+
 ## New 7B experiments
 
 In the 12 new sparse panels the baseline scored 11,005/11,520 and even placement scored 11,470/11,520. The average gain was 4.04 percentage points (central draw-resampling range 1.05 to 7.75). Errors fell from 464 to 2 on calls whose random training cell lacked an informative example, and from 51 to 48 elsewhere. On the four earlier panels, a repeat of 8900 with the second initialization lost 121 correct calls. This counterexample is kept in the exploratory group.

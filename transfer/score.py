@@ -40,7 +40,7 @@ def synthetic(cfg,raw):
     assert sorted(map(int,raw['fields']))==list(range(12,cfg['epochs']+1,12))
     for ep,fields in raw['fields'].items():
         fit=hitprob(raw['hist'][:int(ep)],b)
-        if cfg['dft'] and cfg['rate']==200 and ep=='12':
+        if cfg['data']==8899 and cfg['dft'] and cfg['rate']==200 and ep=='12':
             old=read(root.parent/'cloud7'/(str(cfg['seed'])+'_D0.gz'))
             fit['same_hash']=raw['hist'][11]['hash']==old['hist'][11]['hash']
         assert set(fields)=={'0','2'}

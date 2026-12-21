@@ -283,3 +283,54 @@ Draw 8914 X names BKNS change in points 3.9583
 Draw 8915 X names FKNS change in points 19.2708
 Correct per 5760 by arm and operation {('R0', 1): 5501, ('R0', 0): 5504, ('M0', 1): 5714, ('M0', 0): 5756}
 Equal weight per distinct assignment (exploratory) 3.518 1.089 6.2926
+8900 B R0 foil errors by name [('F', 3), ('N', 1)] by op [(1, 4)] by order [(1, 4)] by support count [(1, 4)] both wrong 0
+8900 B M0 foil errors by name [('B', 9), ('D', 10), ('F', 28), ('K', 11), ('M', 2), ('N', 26), ('R', 16), ('S', 23)] by op [(0, 52), (1, 73)] by order [(0, 92), (1, 33)] by support count [(1, 125)] both wrong 28
+local15 R0 avg sampled tokens excluding EOS 16.4 rewrite /480 {'same_order_correct': 480, 'rewrite_exact': 126, 'rewrite_foil': 130, 'rewrite_other': 224, 'first': 42, 'second': 214}
+local15 M0 avg sampled tokens excluding EOS 17.764 rewrite /480 {'same_order_correct': 480, 'rewrite_exact': 124, 'rewrite_foil': 128, 'rewrite_other': 228, 'first': 38, 'second': 214}
+local15 D0 avg sampled tokens excluding EOS 14.531 rewrite /480 {'same_order_correct': 240, 'rewrite_exact': 142, 'rewrite_foil': 136, 'rewrite_other': 202, 'first': 43, 'second': 235}
+local15 H0 avg sampled tokens excluding EOS 16.449 rewrite /480 {'same_order_correct': 329, 'rewrite_exact': 120, 'rewrite_foil': 125, 'rewrite_other': 235, 'first': 77, 'second': 168}
+cloud7 R0 avg sampled tokens excluding EOS 15.256 rewrite /480 {'same_order_correct': 479, 'rewrite_exact': 238, 'rewrite_foil': 242, 'rewrite_other': 0, 'first': 230, 'second': 250}
+cloud7 M0 avg sampled tokens excluding EOS 15.344 rewrite /480 {'same_order_correct': 480, 'rewrite_exact': 241, 'rewrite_foil': 239, 'rewrite_other': 0, 'first': 247, 'second': 233}
+cloud7 D0 avg sampled tokens excluding EOS 12.568 rewrite /480 {'same_order_correct': 240, 'rewrite_exact': 252, 'rewrite_foil': 228, 'rewrite_other': 0, 'first': 70, 'second': 410}
+cloud7 H0 avg sampled tokens excluding EOS 15.58 rewrite /480 {'same_order_correct': 322, 'rewrite_exact': 239, 'rewrite_foil': 241, 'rewrite_other': 0, 'first': 239, 'second': 241}
+Sparse DFT rate x 1e-6 200 runs 24
+8904 20519 fit/640 random/DFT/even out of 480 512 431 241 478
+8904 20520 fit/640 random/DFT/even out of 480 512 447 240 465
+8905 20519 fit/640 random/DFT/even out of 480 512 479 240 480
+8905 20520 fit/640 random/DFT/even out of 480 512 480 262 480
+8906 20519 fit/640 random/DFT/even out of 480 636 480 364 480
+8906 20520 fit/640 random/DFT/even out of 480 573 480 288 480
+8907 20519 fit/640 random/DFT/even out of 480 512 474 240 480
+8907 20520 fit/640 random/DFT/even out of 480 512 480 240 478
+8908 20519 fit/640 random/DFT/even out of 480 512 416 240 480
+8908 20520 fit/640 random/DFT/even out of 480 512 416 240 480
+8909 20519 fit/640 random/DFT/even out of 480 512 480 240 480
+8909 20520 fit/640 random/DFT/even out of 480 574 474 240 476
+8910 20519 fit/640 random/DFT/even out of 480 512 480 240 480
+8910 20520 fit/640 random/DFT/even out of 480 512 480 239 480
+8911 20519 fit/640 random/DFT/even out of 480 512 480 239 463
+8911 20520 fit/640 random/DFT/even out of 480 512 461 240 478
+8912 20519 fit/640 random/DFT/even out of 480 512 480 240 480
+8912 20520 fit/640 random/DFT/even out of 480 512 480 240 480
+8913 20519 fit/640 random/DFT/even out of 480 512 465 240 480
+8913 20520 fit/640 random/DFT/even out of 480 512 453 240 480
+8914 20519 fit/640 random/DFT/even out of 480 512 442 240 479
+8914 20520 fit/640 random/DFT/even out of 480 512 473 240 474
+8915 20519 fit/640 random/DFT/even out of 480 512 410 240 479
+8915 20520 fit/640 random/DFT/even out of 480 512 364 240 480
+totals {'train': 12535, 'random': 11005, 'correct': 5953, 'even': 11470, 'exact': 5953, 'flips': 5009, 'invalid': 0, 'gap_err': 1201, 'other_err': 4366, 'first': 5895, 'second': 5625, 'foil': 5567} full fit 0
+512 training hits 21 all first 7 all second 9
+DFT minus random points and paired draw interval -43.8542 -47.4045 -39.9045
+DFT minus even points and paired draw interval -47.8906 -49.6875 -44.8177
+Sparse DFT rate x 1e-6 25 runs 8
+8905 20519 fit/640 random/DFT/even out of 480 637 479 383 480
+8905 20520 fit/640 random/DFT/even out of 480 636 480 367 480
+8908 20519 fit/640 random/DFT/even out of 480 639 416 397 480
+8908 20520 fit/640 random/DFT/even out of 480 639 416 390 480
+8911 20519 fit/640 random/DFT/even out of 480 639 480 432 463
+8911 20520 fit/640 random/DFT/even out of 480 638 461 394 478
+8915 20519 fit/640 random/DFT/even out of 480 635 410 283 479
+8915 20520 fit/640 random/DFT/even out of 480 637 364 305 480
+totals {'train': 5100, 'random': 3506, 'correct': 2951, 'even': 3820, 'exact': 2951, 'flips': 849} full fit 0
+Default DFT on low-rate subset 1941
+hours with checks, default-rate peak allocated GiB 0.65641 17.309
