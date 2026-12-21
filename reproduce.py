@@ -26,3 +26,6 @@ if __name__=='__main__':
     subprocess.run([sys.executable,'-X','utf8','-B','extra/relative.py'],cwd=root,check=True)
     subprocess.run([sys.executable,'-X','utf8','-B','transfer/score.py'],cwd=root,check=True)
     subprocess.run([sys.executable,'-X','utf8','-B','transfer/crosscheck.py'],cwd=root,check=True)
+    subprocess.run([sys.executable,'-X','utf8','-B','transfer/probes.py'],cwd=root,check=True)
+    subprocess.run([sys.executable,'-X','utf8','-B','transfer/secondary.py'],cwd=root,check=True)
+    subprocess.run([sys.executable,'-X','utf8','-B','transfer/maps.py'],cwd=root,check=True)
