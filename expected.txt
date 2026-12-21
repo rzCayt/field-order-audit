@@ -355,3 +355,22 @@ Draws [8904, 8906, 8907, 8909, 8910, 8912, 8913, 8914]
 R hits A,B [2836, 2920]
 M hits A,B [3011, 2972]
 D hits A,B [2808, 2732]
+All leave-two-out estimates 66 1.5833 4.8438
+200 R epoch 12 entropy and length 0.000239241 1
+200 M epoch 12 entropy and length 0.000198828 1
+200 D epoch 12 entropy and length 2.7623e-05 1
+200 0 calls,R errors,M errors [2280, 464, 2] pp 20.263 5.985 38.5
+200 1 calls,R errors,M errors [6960, 48, 41] pp 0.101 -0.789 0.997
+200 2 calls,R errors,M errors [2280, 3, 7] pp -0.175 -0.543 0.132
+200 one example, same assignment? True calls,R errors,M errors [2880, 40, 20]
+200 one example, same assignment? False calls,R errors,M errors [4080, 8, 21]
+25 R epoch 12 entropy and length 0.004593077 1
+25 M epoch 12 entropy and length 0.005961421 1
+nu-956 original to reversed (5, 3) 24
+25 D epoch 12 entropy and length 0.001419837 1
+25 0 calls,R errors,M errors [2280, 1395, 595] pp 35.088 26.5 42.315
+25 1 calls,R errors,M errors [6960, 1171, 1439] pp -3.851 -7.027 -1.25
+25 2 calls,R errors,M errors [2280, 236, 489] pp -11.096 -14.087 -7.246
+25 one example, same assignment? True calls,R errors,M errors [2880, 468, 571]
+25 one example, same assignment? False calls,R errors,M errors [4080, 703, 868]
+Fully fitted low-rate SFT pairs, extra covered errors 13 233

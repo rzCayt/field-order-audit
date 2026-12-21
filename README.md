@@ -20,6 +20,10 @@ The replay reads the supplied transfer/lowruns folder. transfer/lowscore.py veri
 
 Field D minus R was -1.97 points at the lower rate, and table M minus R was +0.30 points. Both intervals include zero. See transfer/real/README.md and LICENSE for WikiTableQuestions attribution and CC BY-SA 4.0 terms. The 96 full tables have one human question each. To rebuild the selection from the pinned source checkout and tokenizer, use python transfer/real/select_tables.py /path/to/WikiTableQuestions /path/to/tokenizer new_folder. The 287 decisive matches in matches/2024-25.json come from OpenFootball (CC0). Both tasks use fixed prompts and top digit scoring without training on their data. The earlier two-season supervised test below is separate.
 
+### Retrospective coverage analysis
+
+transfer/dose.py partitions sparse field calls by the original number of distinguishing examples (0, 1 or 2) for that policy and order in the random arm. The script reports all leave-two-out range endpoints, matched error counts, subgroup intervals, the example nu-956, final training entropy in nats and mean generated length excluding EOS on 32 training probes per run. For one-example orders it separately checks whether the particular informative examples switched sides. Equal counts still allow different records and shared parameters to change. Subgroups are descriptive. Conditioning on fully fitted runs selects on an outcome.
+
 ## Sparse objective follow-up
 
 The original paired estimate compares even against random SFT. After seeing it we added DFT on exactly the same random rows, all 12 draws and both initializations at 0.0002. A diagnostic uses 0.000025 on four selected draws. See transfer/sparse_dft.md for the selection and limits. The 32 runs remain separate from the planned SFT contrast. From the project root, optional GPU retraining uses:

@@ -34,3 +34,4 @@ if __name__=='__main__':
     subprocess.run([sys.executable,'-X','utf8','-B','transfer/lowscore.py'],cwd=root,check=True)
     subprocess.run([sys.executable,'-X','utf8','-B','transfer/lowcheck.py'],cwd=root,check=True)
     subprocess.run([sys.executable,'-X','utf8','-B','transfer/recovery.py'],cwd=root,check=True)
+    subprocess.run([sys.executable,'-X','utf8','-B','transfer/dose.py'],cwd=root,check=True)
