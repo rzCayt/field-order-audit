@@ -1,0 +1,5 @@
+# Numeric WikiTableQuestions slice
+
+Adapted from Panupong Pasupat and Percy Liang, Compositional Semantic Parsing on Semi-Structured Tables, ACL 2015. Source [WikiTableQuestions](https://github.com/ppasupat/WikiTableQuestions/tree/7d455a5a707b96341ef72aff9428749d443d8aa9), data/pristine-unseen-tables.tsv and the corresponding csv/*/*.tsv files. The source tables derive from Wikipedia. Context identifiers and original TSV digests are retained. The questions, answers and tables here are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) with the accompanying LICENSE. Changes include selection as defined in ../lowplan.md, serialization as JSON, and formatting/reordering at inference time. The original evaluation split digest is df232f69e78e5b7b61b9aa62efcaa01c75697a7411fd80348cf55107ad9fbdcd. Reference answers are kept separate from the inference code and were not uploaded for model runs.
+
+The separate score extraction test uses [OpenFootball football.json](https://github.com/openfootball/football.json) under CC0, 2024-25/en.1.json. Its labelled goals are part of the input. It is not a match forecasting task.

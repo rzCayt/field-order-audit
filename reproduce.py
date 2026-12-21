@@ -31,3 +31,6 @@ if __name__=='__main__':
     subprocess.run([sys.executable,'-X','utf8','-B','transfer/maps.py'],cwd=root,check=True)
     subprocess.run([sys.executable,'-X','utf8','-B','transfer/failure.py'],cwd=root,check=True)
     subprocess.run([sys.executable,'-X','utf8','-B','transfer/score_dft.py'],cwd=root,check=True)
+    subprocess.run([sys.executable,'-X','utf8','-B','transfer/lowscore.py'],cwd=root,check=True)
+    subprocess.run([sys.executable,'-X','utf8','-B','transfer/lowcheck.py'],cwd=root,check=True)
+    subprocess.run([sys.executable,'-X','utf8','-B','transfer/recovery.py'],cwd=root,check=True)

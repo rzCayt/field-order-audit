@@ -1,0 +1,8847 @@
+[
+ {
+  "id": "nu-1839",
+  "table": "csv/204-csv/653.csv",
+  "question": "how many minor thirds have #?",
+  "rows": [
+   [
+    "Chord",
+    "Root",
+    "Minor Third",
+    "Perfect Fifth",
+    "Major Seventh"
+   ],
+   [
+    "CmM7",
+    "C",
+    "E♭",
+    "G",
+    "B"
+   ],
+   [
+    "C♯mM7",
+    "C♯",
+    "E",
+    "G♯",
+    "B♯ (C)"
+   ],
+   [
+    "D♭mM7",
+    "D♭",
+    "F♭ (E)",
+    "A♭",
+    "C"
+   ],
+   [
+    "DmM7",
+    "D",
+    "F",
+    "A",
+    "C♯"
+   ],
+   [
+    "D♯mM7",
+    "D♯",
+    "F♯",
+    "A♯",
+    "C (D)"
+   ],
+   [
+    "E♭mM7",
+    "E♭",
+    "G♭",
+    "B♭",
+    "D"
+   ],
+   [
+    "EmM7",
+    "E",
+    "G",
+    "B",
+    "D♯"
+   ],
+   [
+    "FmM7",
+    "F",
+    "A♭",
+    "C",
+    "E"
+   ],
+   [
+    "F♯mM7",
+    "F♯",
+    "A",
+    "C♯",
+    "E♯ (F)"
+   ],
+   [
+    "G♭mM7",
+    "G♭",
+    "B (A)",
+    "D♭",
+    "F"
+   ],
+   [
+    "GmM7",
+    "G",
+    "B♭",
+    "D",
+    "F♯"
+   ],
+   [
+    "G♯mM7",
+    "G♯",
+    "B",
+    "D♯",
+    "F (G)"
+   ],
+   [
+    "A♭mM7",
+    "A♭",
+    "C♭ (B)",
+    "E♭",
+    "G"
+   ],
+   [
+    "AmM7",
+    "A",
+    "C",
+    "E",
+    "G♯"
+   ],
+   [
+    "A♯mM7",
+    "A♯",
+    "C♯",
+    "E♯ (F)",
+    "G (A)"
+   ],
+   [
+    "B♭mM7",
+    "B♭",
+    "D♭",
+    "F",
+    "A"
+   ],
+   [
+    "BmM7",
+    "B",
+    "D",
+    "F♯",
+    "A♯"
+   ]
+  ],
+  "tokens": [
+   323,
+   328
+  ],
+  "source_hash": "e50c42f5f1d0ecd7dec1e9bae0bbcc63f99024ba1cc37e2e7a54583479a97701"
+ },
+ {
+  "id": "nu-2614",
+  "table": "csv/204-csv/306.csv",
+  "question": "how many nations are there?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1",
+    "Netherlands",
+    "8",
+    "3",
+    "1",
+    "12"
+   ],
+   [
+    "2",
+    "Australia",
+    "3",
+    "3",
+    "4",
+    "10"
+   ],
+   [
+    "3",
+    "United States",
+    "2",
+    "5",
+    "1",
+    "8"
+   ],
+   [
+    "4",
+    "Hungary",
+    "1",
+    "1",
+    "3",
+    "5"
+   ],
+   [
+    "5",
+    "Canada",
+    "1",
+    "–",
+    "3",
+    "4"
+   ],
+   [
+    "6",
+    "Italy",
+    "–",
+    "2",
+    "1",
+    "3"
+   ],
+   [
+    "7",
+    "Russia",
+    "–",
+    "1",
+    "1",
+    "2"
+   ],
+   [
+    "8",
+    "China",
+    "–",
+    "–",
+    "1",
+    "1"
+   ]
+  ],
+  "tokens": [
+   159,
+   159
+  ],
+  "source_hash": "901d2854af0590c8115e8d0e6a2ef1ecffc29381dde07837401c51024dafae09"
+ },
+ {
+  "id": "nu-2423",
+  "table": "csv/203-csv/722.csv",
+  "question": "how many internally goals did marcos pizzelli score after scoring in saint petersburg, russia?",
+  "rows": [
+   [
+    "Goal",
+    "Date",
+    "Venue",
+    "Opponent",
+    "Score",
+    "Result",
+    "Competition"
+   ],
+   [
+    "1",
+    "2008-5-28",
+    "Sheriff Stadium, Tiraspol, Moldova",
+    "Moldova",
+    "0-1",
+    "2–2",
+    "Friendly match"
+   ],
+   [
+    "2",
+    "2010-10-12",
+    "Hanrapetakan Stadium, Yerevan, Armenia",
+    "Andorra",
+    "4–0",
+    "4–0",
+    "Euro 2012 Q"
+   ],
+   [
+    "3",
+    "2011-6-4",
+    "Petrovsky Stadium, Saint Petersburg, Russia",
+    "Russia",
+    "0-1",
+    "3–1",
+    "Euro 2012 Q"
+   ],
+   [
+    "4",
+    "2011-9-2",
+    "Estadi Comunal d'Aixovall, Andorra la Vella, Andorra",
+    "Andorra",
+    "0-1",
+    "0-3",
+    "Euro 2012 Q"
+   ],
+   [
+    "5",
+    "2011-10-7",
+    "Hanrapetakan Stadium, Yerevan, Armenia",
+    "Macedonia",
+    "1-0",
+    "4-1",
+    "Euro 2012 Q"
+   ],
+   [
+    "6",
+    "2012-2-29",
+    "Tsirion Stadium, Limassol, Cyprus",
+    "Canada",
+    "1-1",
+    "1-3",
+    "Friendly match"
+   ],
+   [
+    "7",
+    "2012-2-29",
+    "Tsirion Stadium, Limassol, Cyprus",
+    "Canada",
+    "1-2",
+    "1-3",
+    "Friendly match"
+   ]
+  ],
+  "tokens": [
+   355,
+   363
+  ],
+  "source_hash": "21d34ac550a36aeefda7547263a4b27f3017ee27f579047a37cf7c645060bc1b"
+ },
+ {
+  "id": "nu-1740",
+  "table": "csv/203-csv/544.csv",
+  "question": "how many players attended wake forest university before being drafted?",
+  "rows": [
+   [
+    "Round",
+    "Pick",
+    "Name",
+    "Position",
+    "College"
+   ],
+   [
+    "1",
+    "9",
+    "Brian Urlacher",
+    "S",
+    "New Mexico"
+   ],
+   [
+    "2",
+    "39",
+    "Mike Brown",
+    "S",
+    "Nebraska"
+   ],
+   [
+    "3",
+    "69",
+    "Dez White",
+    "WR",
+    "Georgia Tech"
+   ],
+   [
+    "3",
+    "87",
+    "Dustin Lyman",
+    "TE",
+    "Wake Forest"
+   ],
+   [
+    "4",
+    "125",
+    "Reggie Austin",
+    "DB",
+    "Wake Forest"
+   ],
+   [
+    "6",
+    "170",
+    "Frank Murphy",
+    "WR",
+    "Kansas State"
+   ],
+   [
+    "6",
+    "174",
+    "Paul Edinger",
+    "K",
+    "Michigan State"
+   ],
+   [
+    "7",
+    "223",
+    "James Cotton",
+    "DE",
+    "Ohio State"
+   ],
+   [
+    "7",
+    "254",
+    "Michael Green",
+    "S",
+    "Northwestern State"
+   ]
+  ],
+  "tokens": [
+   168,
+   179
+  ],
+  "source_hash": "1cc109176d894a91162424eca6e747d6bee3784e648fcf6a8b038eacbb9b71cf"
+ },
+ {
+  "id": "nu-3722",
+  "table": "csv/203-csv/841.csv",
+  "question": "lanny poffo reigned on how many separate occasions?",
+  "rows": [
+   [
+    "Wrestler:",
+    "Reigns:",
+    "Date:",
+    "Place:",
+    "Notes:"
+   ],
+   [
+    "Lanny Poffo",
+    "1",
+    "May 10, 1978",
+    "San Francisco, California",
+    "Defeated Joe Banek to become the first champion"
+   ],
+   [
+    "Randy Savage",
+    "1",
+    "March 13, 1979",
+    "Halifax, Nova Scotia",
+    ""
+   ],
+   [
+    "Lanny Poffo",
+    "2",
+    "July 21, 1979",
+    "Lexington, Kentucky",
+    ""
+   ],
+   [
+    "Randy Savage",
+    "2",
+    "1981",
+    "Unknown",
+    ""
+   ],
+   [
+    "Lanny Poffo",
+    "3",
+    "1981",
+    "Unknown",
+    ""
+   ],
+   [
+    "Randy Savage",
+    "3",
+    "1982",
+    "Unknown",
+    ""
+   ],
+   [
+    "Paul Christy",
+    "1",
+    "November 13, 1983",
+    "Springfield, Illinois",
+    ""
+   ],
+   [
+    "Lanny Poffo",
+    "4",
+    "January 1, 1984",
+    "Springfield, Illinois",
+    ""
+   ]
+  ],
+  "tokens": [
+   227,
+   223
+  ],
+  "source_hash": "ec3f249d2e34b3ea34dc714260e5570c3fa44b9c3d380d0ecb341409042173e3"
+ },
+ {
+  "id": "nu-952",
+  "table": "csv/204-csv/640.csv",
+  "question": "how many seasons did this coach lead the team to postseason championships?",
+  "rows": [
+   [
+    "School",
+    "Season",
+    "Record",
+    "Conference Record",
+    "Place",
+    "Postseason"
+   ],
+   [
+    "Illinois",
+    "1912–13",
+    "10–6",
+    "7–6",
+    "5th",
+    ""
+   ],
+   [
+    "Illinois",
+    "1913–14",
+    "9–4",
+    "7–3",
+    "3rd",
+    ""
+   ],
+   [
+    "Illinois",
+    "1914–15",
+    "16–0",
+    "12–0",
+    "T1st",
+    "National Champions"
+   ],
+   [
+    "Illinois",
+    "1915–16",
+    "13–3",
+    "9–3",
+    "T2nd",
+    ""
+   ],
+   [
+    "Illinois",
+    "1916–17",
+    "13–3",
+    "10–2",
+    "T1st",
+    "Big Ten Champions"
+   ],
+   [
+    "Illinois",
+    "1917–18",
+    "9–6",
+    "6–6",
+    "T4th",
+    ""
+   ],
+   [
+    "Illinois",
+    "1918–19",
+    "6–8",
+    "5–7",
+    "5th",
+    ""
+   ],
+   [
+    "Illinois",
+    "1919–20",
+    "9–4",
+    "8–4",
+    "3rd",
+    ""
+   ],
+   [
+    "Illinois",
+    "1912–20",
+    "85–34",
+    "64–31",
+    "–",
+    ""
+   ]
+  ],
+  "tokens": [
+   298,
+   289
+  ],
+  "source_hash": "b63158c25433118a2329354a1ca30577894a3e57836fad61ca7195d8a845e51b"
+ },
+ {
+  "id": "nu-3067",
+  "table": "csv/204-csv/695.csv",
+  "question": "how many on the list were picked in the first 100 selections?",
+  "rows": [
+   [
+    "Round",
+    "Pick",
+    "Player",
+    "Position",
+    "Nationality",
+    "School/Club Team"
+   ],
+   [
+    "1",
+    "15",
+    "Reggie Johnson",
+    "PF/C",
+    "United States",
+    "Tennessee"
+   ],
+   [
+    "2",
+    "39",
+    "Michael Miley",
+    "",
+    "United States",
+    "California State-Long Beach"
+   ],
+   [
+    "3",
+    "60",
+    "Lavon Mercer",
+    "",
+    "United States",
+    "Georgia"
+   ],
+   [
+    "3",
+    "61",
+    "Rich Yonakor",
+    "",
+    "United States",
+    "North Carolina"
+   ],
+   [
+    "4",
+    "83",
+    "Calvin Roberts",
+    "",
+    "United States",
+    "California State-Fullerton"
+   ],
+   [
+    "5",
+    "107",
+    "Gib Hinz",
+    "",
+    "United States",
+    "Wisconsin-Eau Claire"
+   ],
+   [
+    "6",
+    "129",
+    "Dean Uthoff",
+    "",
+    "United States",
+    "Iowa State"
+   ],
+   [
+    "7",
+    "153",
+    "Allan Zahn",
+    "",
+    "United States",
+    "Arkansas"
+   ],
+   [
+    "8",
+    "172",
+    "Bill Bailey",
+    "",
+    "United States",
+    "Texas Pan-American"
+   ],
+   [
+    "9",
+    "192",
+    "Al Williams",
+    "",
+    "United States",
+    "North Texas State"
+   ],
+   [
+    "10",
+    "209",
+    "Steve Schall",
+    "",
+    "United States",
+    "Arkansas"
+   ]
+  ],
+  "tokens": [
+   258,
+   274
+  ],
+  "source_hash": "b747ffd6d13d2454645314844f6c2564be958ea0b6ba0a7922e2b140114cb4c9"
+ },
+ {
+  "id": "nu-1842",
+  "table": "csv/201-csv/30.csv",
+  "question": "how many single charted on the dutch top 40 after \"hands in my pocket\"?",
+  "rows": [
+   [
+    "Year",
+    "Title",
+    "Chart positions\\nAU",
+    "Chart positions\\nCA",
+    "Chart positions\\nIE",
+    "Chart positions\\nNL",
+    "Chart positions\\nNZ",
+    "Chart positions\\nUK",
+    "Chart positions\\nUS\\nHot 100",
+    "Chart positions\\nUS\\nAirplay",
+    "Chart positions\\nUS\\nAlternative"
+   ],
+   [
+    "1995",
+    "\"You Oughta Know\" A",
+    "4",
+    "20",
+    "—",
+    "11",
+    "25",
+    "22",
+    "—",
+    "13",
+    "1"
+   ],
+   [
+    "1995",
+    "\"Hand in My Pocket\"",
+    "13",
+    "1",
+    "—",
+    "—",
+    "7",
+    "26",
+    "—",
+    "15",
+    "1"
+   ],
+   [
+    "1996",
+    "\"Ironic\"",
+    "3",
+    "1",
+    "8",
+    "6",
+    "3",
+    "11",
+    "4",
+    "2",
+    "1"
+   ],
+   [
+    "1996",
+    "\"You Learn\"",
+    "20",
+    "1",
+    "—",
+    "13",
+    "—",
+    "24",
+    "6",
+    "1",
+    "7"
+   ],
+   [
+    "1996",
+    "\"Head Over Feet\"",
+    "12",
+    "1",
+    "11",
+    "33",
+    "27",
+    "7",
+    "—",
+    "3",
+    "25"
+   ],
+   [
+    "1997",
+    "\"All I Really Want\"",
+    "40",
+    "2",
+    "—",
+    "—",
+    "—",
+    "59",
+    "—",
+    "65",
+    "14"
+   ]
+  ],
+  "tokens": [
+   336,
+   336
+  ],
+  "source_hash": "47ae921cd584cf2fce3f87f26e0ca3371a48db35407bb99b0bf18b35da78c51f"
+ },
+ {
+  "id": "nu-378",
+  "table": "csv/203-csv/65.csv",
+  "question": "number of consecutive years she finished in top 10",
+  "rows": [
+   [
+    "Year",
+    "Competition",
+    "Venue",
+    "Position",
+    "Event",
+    "Notes"
+   ],
+   [
+    "2001",
+    "World Youth Championships",
+    "Debrecen, Hungary",
+    "4th",
+    "400 m",
+    ""
+   ],
+   [
+    "2002",
+    "Asian Games",
+    "Busan, South Korea",
+    "2nd",
+    "4x400 m relay",
+    ""
+   ],
+   [
+    "2005",
+    "Asian Championships",
+    "Incheon, South Korea",
+    "2nd",
+    "4x400 m relay",
+    ""
+   ],
+   [
+    "2005",
+    "Universiade",
+    "Izmir, Turkey",
+    "6th",
+    "4x400 m relay",
+    ""
+   ],
+   [
+    "2006",
+    "Asian Games",
+    "Doha, Qatar",
+    "2nd",
+    "4x400 m relay",
+    ""
+   ],
+   [
+    "2006",
+    "Asian Games",
+    "Doha, Qatar",
+    "1st",
+    "400 m",
+    ""
+   ],
+   [
+    "2006",
+    "World Cup",
+    "Athens, Greece",
+    "7th",
+    "400 m",
+    ""
+   ],
+   [
+    "2007",
+    "Universiade",
+    "Bangkok, Thailand",
+    "1st",
+    "400 m",
+    ""
+   ],
+   [
+    "2011",
+    "Universiade",
+    "Shenzhen, China",
+    "–",
+    "400 m",
+    "DQ"
+   ]
+  ],
+  "tokens": [
+   272,
+   281
+  ],
+  "source_hash": "5ab7cc2534e1fd24e5637271850b5e527fc43b9cf7ac1f35d4bc981abe4535cd"
+ },
+ {
+  "id": "nu-3004",
+  "table": "csv/204-csv/412.csv",
+  "question": "how many times did they get at least 20 points?",
+  "rows": [
+   [
+    "Date",
+    "Opponent",
+    "Site",
+    "Result"
+   ],
+   [
+    "September 24",
+    "Millsaps*",
+    "Denny Field • Tuscaloosa, AL",
+    "W 54–0"
+   ],
+   [
+    "October 2",
+    "at Vanderbilt",
+    "Dudley Field • Nashville, TN",
+    "W 19–7"
+   ],
+   [
+    "October 9",
+    "at Mississippi A&M",
+    "Meridian Fairgrounds • Meridian, MS (Rivalry)",
+    "W 26–7"
+   ],
+   [
+    "October 16",
+    "at Georgia Tech",
+    "Grant Field • Atlanta, GA",
+    "W 21–0"
+   ],
+   [
+    "October 23",
+    "Sewanee",
+    "Rickwood Field • Birmingham, AL",
+    "W 2–0"
+   ],
+   [
+    "October 30",
+    "LSU",
+    "Denny Field • Tuscaloosa, AL (Rivalry)",
+    "W 24–0"
+   ],
+   [
+    "November 6",
+    "Kentucky",
+    "Rickwood Field • Birmingham, AL",
+    "W 14–0"
+   ],
+   [
+    "November 13",
+    "Florida",
+    "Cramton Bowl • Montgomery, AL",
+    "W 49–0"
+   ],
+   [
+    "November 25",
+    "Georgia",
+    "Rickwood Field • Birmingham, AL",
+    "W 33–6"
+   ],
+   [
+    "January 1, 1927",
+    "vs. Stanford*",
+    "Rose Bowl • Pasadena, CA (Rose Bowl)",
+    "T 7–7"
+   ]
+  ],
+  "tokens": [
+   298,
+   298
+  ],
+  "source_hash": "46b147d82854545aad12e037f2b9557da7f033472de4afc01772f3896fa3bd84"
+ },
+ {
+  "id": "nu-2414",
+  "table": "csv/204-csv/456.csv",
+  "question": "how many episodes aired in june?",
+  "rows": [
+   [
+    "Episode no.",
+    "Airdate",
+    "Viewers",
+    "BBC Three weekly ranking",
+    "Multichannels rank"
+   ],
+   [
+    "1",
+    "25 April 2013",
+    "979,000",
+    "2",
+    "9"
+   ],
+   [
+    "2",
+    "2 May 2013",
+    "978,000",
+    "1",
+    "11"
+   ],
+   [
+    "3",
+    "9 May 2013",
+    "885,000",
+    "1",
+    "11"
+   ],
+   [
+    "4",
+    "16 May 2013",
+    "880,000",
+    "1",
+    "13"
+   ],
+   [
+    "5",
+    "23 May 2013",
+    "1,092,000",
+    "1",
+    "5"
+   ],
+   [
+    "6",
+    "30 May 2013",
+    "1,094,000",
+    "1",
+    "3"
+   ],
+   [
+    "7",
+    "6 June 2013",
+    "975,000",
+    "2",
+    "6"
+   ],
+   [
+    "8",
+    "13 June 2013",
+    "840,000",
+    "5",
+    "19"
+   ],
+   [
+    "9",
+    "20 June 2013",
+    "1,204,000",
+    "6",
+    "9"
+   ],
+   [
+    "10",
+    "27 June 2013",
+    "730,000",
+    "N/A",
+    "28"
+   ],
+   [
+    "11",
+    "4 July 2013",
+    "N/A",
+    "N/A",
+    "N/A"
+   ],
+   [
+    "12",
+    "11 July 2013",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "tokens": [
+   361,
+   362
+  ],
+  "source_hash": "2cb1b174418fe7ee5ab3835e76ab69f3cb5fe80bfc13c5f9e58919c4d022a050"
+ },
+ {
+  "id": "nu-2594",
+  "table": "csv/204-csv/203.csv",
+  "question": "how many medals did the usa win in the finals?",
+  "rows": [
+   [
+    "Rank",
+    "Name",
+    "Nationality",
+    "Time"
+   ],
+   [
+    "",
+    "Joanne Malar",
+    "Canada",
+    "4:43.64"
+   ],
+   [
+    "",
+    "Alison Fealey",
+    "United States",
+    "4:48.31"
+   ],
+   [
+    "",
+    "Jenny Kurth",
+    "United States",
+    "4:57.24"
+   ],
+   [
+    "4",
+    "Sonia Fonseca",
+    "Puerto Rico",
+    "5:03.15"
+   ],
+   [
+    "5",
+    "Fabíola Molina",
+    "Brazil",
+    "5:03.43"
+   ],
+   [
+    "6",
+    "Isabel Rojas",
+    "Colombia",
+    "5:11.58"
+   ],
+   [
+    "7",
+    "Carolyn Adel",
+    "Suriname",
+    "5:13.24"
+   ],
+   [
+    "8",
+    "Edith Arraspide",
+    "Argentina",
+    "5:13.95"
+   ]
+  ],
+  "tokens": [
+   178,
+   175
+  ],
+  "source_hash": "c2e7260cd0afe4debc477d5caa01365468cfc7fd70dae6b1a65e935cb2fcbbdb"
+ },
+ {
+  "id": "nu-895",
+  "table": "csv/203-csv/428.csv",
+  "question": "how many times have the colorado rapids women finished outside of the top 5 teams in the usl w-league western division 1?",
+  "rows": [
+   [
+    "Year",
+    "Division",
+    "League",
+    "Reg. Season",
+    "Playoffs"
+   ],
+   [
+    "2003",
+    "2",
+    "USL W-League",
+    "5th, Western",
+    ""
+   ],
+   [
+    "2004",
+    "1",
+    "USL W-League",
+    "8th, Western",
+    ""
+   ],
+   [
+    "2005",
+    "1",
+    "USL W-League",
+    "6th, Western",
+    ""
+   ],
+   [
+    "2006",
+    "1",
+    "USL W-League",
+    "5th, Western",
+    ""
+   ],
+   [
+    "2007",
+    "1",
+    "USL W-League",
+    "5th, Western",
+    ""
+   ],
+   [
+    "2008",
+    "1",
+    "USL W-League",
+    "6th, Western",
+    "Did not qualify"
+   ],
+   [
+    "2009",
+    "1",
+    "USL W-League",
+    "7th, Western",
+    "Did not qualify"
+   ],
+   [
+    "2010",
+    "1",
+    "USL W-League",
+    "6th, Western",
+    "Did not qualify"
+   ],
+   [
+    "2011",
+    "1",
+    "USL W-League",
+    "7th, Western",
+    "Did not qualify"
+   ],
+   [
+    "2012",
+    "1",
+    "USL W-League",
+    "4th, Western",
+    "Did not qualify"
+   ],
+   [
+    "2013",
+    "1",
+    "USL W-League",
+    "4th, Western",
+    "Did not qualify"
+   ]
+  ],
+  "tokens": [
+   295,
+   306
+  ],
+  "source_hash": "fd85cb01654b2f87da2f83a34f05325bd57c42ac0512b19c3f04f9a669dcdd78"
+ },
+ {
+  "id": "nu-938",
+  "table": "csv/204-csv/682.csv",
+  "question": "what is the average number of gold medals won by china, japan, and north korea?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1",
+    "China",
+    "13",
+    "9",
+    "13",
+    "35"
+   ],
+   [
+    "2",
+    "Japan",
+    "7",
+    "10",
+    "7",
+    "24"
+   ],
+   [
+    "3",
+    "Uzbekistan",
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   [
+    "4",
+    "Kazakhstan",
+    "2",
+    "2",
+    "0",
+    "4"
+   ],
+   [
+    "5",
+    "North Korea",
+    "1",
+    "0",
+    "1",
+    "2"
+   ],
+   [
+    "6",
+    "South Korea",
+    "0",
+    "0",
+    "2",
+    "2"
+   ],
+   [
+    "Total",
+    "Total",
+    "24",
+    "23",
+    "26",
+    "73"
+   ]
+  ],
+  "tokens": [
+   170,
+   169
+  ],
+  "source_hash": "f92b61791be0c6efb6d3cb2010abc3e49ca34bded79a653092de8ac6f4c2696c"
+ },
+ {
+  "id": "nu-1817",
+  "table": "csv/203-csv/816.csv",
+  "question": "how many times is the singer lata magenshkar listed?",
+  "rows": [
+   [
+    "#",
+    "Title",
+    "Singer(s)",
+    "Lyricist",
+    "Length"
+   ],
+   [
+    "1",
+    "\"Dil Ka Haal Sune Dilwaala\"",
+    "Manna Dey",
+    "Shailendra",
+    "5:36"
+   ],
+   [
+    "2",
+    "\"Ichak Dana Beechak Dana\"",
+    "Mukesh, Lata Mangeshkar",
+    "Hasrat Jaipuri",
+    "5:08"
+   ],
+   [
+    "3",
+    "\"Mera Juta Hai Japani\"",
+    "Mukesh",
+    "Shailendra",
+    "4:33"
+   ],
+   [
+    "4",
+    "\"Mudh Mudh Ke Na Dekh\"",
+    "Lata Mangeshkar, Manna Dey",
+    "Shailendra",
+    "6:34"
+   ],
+   [
+    "5",
+    "\"O Janewale\"",
+    "Lata Mangeshkar",
+    "Hasrat Jaipuri",
+    "2:20"
+   ],
+   [
+    "6",
+    "\"Pyar Hua Iqrar Hua\"",
+    "Lata Mangeshkar, Manna Dey",
+    "Shailendra",
+    "4:22"
+   ],
+   [
+    "7",
+    "\"Ramaiya Vastavaiya\"",
+    "Mohammed Rafi, Lata Mangeshkar, Mukesh",
+    "Shailendra",
+    "6:10"
+   ],
+   [
+    "8",
+    "\"Sham Gayi Raat Aayi\"",
+    "Lata Mangeshkar",
+    "Hasrat Jaipuri",
+    "4:00"
+   ]
+  ],
+  "tokens": [
+   296,
+   295
+  ],
+  "source_hash": "33baffe99b02b3853b089bfc794d1e9cad35ef783f142244e9ead7ca172206cf"
+ },
+ {
+  "id": "nu-1552",
+  "table": "csv/204-csv/241.csv",
+  "question": "how many world cups did viduka qualify for?",
+  "rows": [
+   [
+    "Player",
+    "Friendlies",
+    "FIFA Confederations Cup",
+    "FIFA World Cup Qual.",
+    "Total Goals"
+   ],
+   [
+    "Aloisi",
+    "1",
+    "4",
+    "-",
+    "5"
+   ],
+   [
+    "Bresciano",
+    "2",
+    "-",
+    "1",
+    "3"
+   ],
+   [
+    "Thompson",
+    "1",
+    "-",
+    "2",
+    "3"
+   ],
+   [
+    "Viduka",
+    "1",
+    "-",
+    "2",
+    "3"
+   ],
+   [
+    "Chipperfield",
+    "1",
+    "-",
+    "1",
+    "2"
+   ],
+   [
+    "Emerton",
+    "-",
+    "-",
+    "2",
+    "2"
+   ],
+   [
+    "Milicic",
+    "2",
+    "-",
+    "-",
+    "2"
+   ],
+   [
+    "Cahill",
+    "-",
+    "-",
+    "1",
+    "1"
+   ],
+   [
+    "Colosimo",
+    "1",
+    "-",
+    "-",
+    "1"
+   ],
+   [
+    "Culina",
+    "-",
+    "-",
+    "1",
+    "1"
+   ],
+   [
+    "Elrich",
+    "1",
+    "-",
+    "-",
+    "1"
+   ],
+   [
+    "Griffiths",
+    "1",
+    "-",
+    "-",
+    "1"
+   ],
+   [
+    "Skoko",
+    "-",
+    "1",
+    "-",
+    "1"
+   ],
+   [
+    "Zdrilic",
+    "1",
+    "-",
+    "-",
+    "1"
+   ]
+  ],
+  "tokens": [
+   244,
+   223
+  ],
+  "source_hash": "c8c87c9981696bd8902ac0c17e8a98b1a670e7c921bf14d37a1c4a08c6436e54"
+ },
+ {
+  "id": "nu-3914",
+  "table": "csv/203-csv/733.csv",
+  "question": "how many cyclists in the top 10 were french?",
+  "rows": [
+   [
+    "Rank",
+    "Cyclist",
+    "Team",
+    "Time",
+    "UCI ProTour\\nPoints"
+   ],
+   [
+    "1",
+    "Alejandro Valverde (ESP)",
+    "Caisse d'Epargne",
+    "5h 29' 10\"",
+    "40"
+   ],
+   [
+    "2",
+    "Alexandr Kolobnev (RUS)",
+    "Team CSC Saxo Bank",
+    "s.t.",
+    "30"
+   ],
+   [
+    "3",
+    "Davide Rebellin (ITA)",
+    "Gerolsteiner",
+    "s.t.",
+    "25"
+   ],
+   [
+    "4",
+    "Paolo Bettini (ITA)",
+    "Quick Step",
+    "s.t.",
+    "20"
+   ],
+   [
+    "5",
+    "Franco Pellizotti (ITA)",
+    "Liquigas",
+    "s.t.",
+    "15"
+   ],
+   [
+    "6",
+    "Denis Menchov (RUS)",
+    "Rabobank",
+    "s.t.",
+    "11"
+   ],
+   [
+    "7",
+    "Samuel Sánchez (ESP)",
+    "Euskaltel-Euskadi",
+    "s.t.",
+    "7"
+   ],
+   [
+    "8",
+    "Stéphane Goubert (FRA)",
+    "Ag2r-La Mondiale",
+    "+ 2\"",
+    "5"
+   ],
+   [
+    "9",
+    "Haimar Zubeldia (ESP)",
+    "Euskaltel-Euskadi",
+    "+ 2\"",
+    "3"
+   ],
+   [
+    "10",
+    "David Moncoutié (FRA)",
+    "Cofidis",
+    "+ 2\"",
+    "1"
+   ]
+  ],
+  "tokens": [
+   304,
+   304
+  ],
+  "source_hash": "a0755b30a5fa3daa681829162b8a16cf255e7fb6915dd41f25c8d59454e22519"
+ },
+ {
+  "id": "nu-2942",
+  "table": "csv/204-csv/65.csv",
+  "question": "how many swimmers finished in at least 43 seconds?",
+  "rows": [
+   [
+    "Rank",
+    "Lane",
+    "Name",
+    "Nationality",
+    "Time",
+    "Notes"
+   ],
+   [
+    "1",
+    "5",
+    "Eskender Mustafaiev",
+    "Ukraine",
+    "38.77",
+    "Q"
+   ],
+   [
+    "2",
+    "4",
+    "David Smetanine",
+    "France",
+    "38.97",
+    "Q"
+   ],
+   [
+    "3",
+    "3",
+    "Kyunghyun Kim",
+    "South Korea",
+    "40.37",
+    "Q"
+   ],
+   [
+    "4",
+    "6",
+    "Christoffer Lindhe",
+    "Sweden",
+    "41.52",
+    "Q"
+   ],
+   [
+    "5",
+    "7",
+    "Arnost Petracek",
+    "Czech Republic",
+    "43.12",
+    ""
+   ],
+   [
+    "6",
+    "2",
+    "Ronystony Cordeiro da Silva",
+    "Brazil",
+    "44.22",
+    ""
+   ],
+   [
+    "7",
+    "8",
+    "Grant Patterson",
+    "Australia",
+    "55.49",
+    ""
+   ],
+   [
+    "8",
+    "1",
+    "Arnulfo Castorena",
+    "Mexico",
+    "1:03.49",
+    ""
+   ]
+  ],
+  "tokens": [
+   216,
+   224
+  ],
+  "source_hash": "a7da975fae5b4a086b5fea4fb972393069581f35cb0137321100bdd71dc6abda"
+ },
+ {
+  "id": "nu-163",
+  "table": "csv/204-csv/76.csv",
+  "question": "how many total medals did guyana win in the competition?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1",
+    "Brazil",
+    "7",
+    "5",
+    "3",
+    "15"
+   ],
+   [
+    "2",
+    "Venezuela",
+    "3",
+    "2",
+    "8",
+    "13"
+   ],
+   [
+    "3",
+    "Colombia",
+    "2",
+    "3",
+    "4",
+    "9"
+   ],
+   [
+    "4",
+    "Chile",
+    "2",
+    "0",
+    "2",
+    "4"
+   ],
+   [
+    "5",
+    "Argentina",
+    "1",
+    "2",
+    "5",
+    "8"
+   ],
+   [
+    "6",
+    "Peru",
+    "1",
+    "1",
+    "2",
+    "4"
+   ],
+   [
+    "7",
+    "Ecuador",
+    "0",
+    "2",
+    "2",
+    "4"
+   ],
+   [
+    "8",
+    "Guyana",
+    "0",
+    "1",
+    "0",
+    "1"
+   ],
+   [
+    "9",
+    "Aruba",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "9",
+    "Netherlands Antilles",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "9",
+    "Panama",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "9",
+    "Uruguay",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "Total",
+    "Total",
+    "16",
+    "16",
+    "30",
+    "62"
+   ]
+  ],
+  "tokens": [
+   257,
+   256
+  ],
+  "source_hash": "f8b60d6cea7783d29786baf61ae009a8114d4ed7926256e2c1b1cb83b03b5d59"
+ },
+ {
+  "id": "nu-1663",
+  "table": "csv/204-csv/112.csv",
+  "question": "how many times does downhill appear as the discipline?",
+  "rows": [
+   [
+    "Season",
+    "Date",
+    "Location",
+    "Discipline",
+    "Place"
+   ],
+   [
+    "1993",
+    "27 Feb 1993",
+    "Whistler, BC, Canada",
+    "Downhill",
+    "2nd"
+   ],
+   [
+    "1994",
+    "12 Dec 1993",
+    "Val-d'Isère, France",
+    "Super G",
+    "3rd"
+   ],
+   [
+    "1994",
+    "29 Dec 1993",
+    "Bormio, Italy",
+    "Downhill",
+    "3rd"
+   ],
+   [
+    "1994",
+    "12 Mar 1994",
+    "Whistler, BC, Canada",
+    "Downhill",
+    "3rd"
+   ],
+   [
+    "1994",
+    "13 Mar 1994",
+    "Whistler, BC, Canada",
+    "Super G",
+    "1st"
+   ],
+   [
+    "1994",
+    "16 Mar 1994",
+    "Vail, CO, USA",
+    "Downhill",
+    "3rd"
+   ],
+   [
+    "1995",
+    "11 Dec 1994",
+    "Tignes, France",
+    "Super G",
+    "2nd"
+   ]
+  ],
+  "tokens": [
+   240,
+   240
+  ],
+  "source_hash": "bbac037f40b237a8f7c1c32d4821a8ac6aa1d3b6121c7354ed2e4ad92295134e"
+ },
+ {
+  "id": "nu-2734",
+  "table": "csv/202-csv/175.csv",
+  "question": "how many churches in levanger were built between 1800 and 1900?",
+  "rows": [
+   [
+    "Parish",
+    "Church name",
+    "Location",
+    "Year built"
+   ],
+   [
+    "Alstadhaug",
+    "Alstadhaug Church",
+    "Alstadhaug",
+    "1180"
+   ],
+   [
+    "Ekne",
+    "Ekne Church",
+    "Ekne",
+    "1893"
+   ],
+   [
+    "Levanger",
+    "Levanger Church",
+    "Levanger",
+    "1902"
+   ],
+   [
+    "Levanger",
+    "Bamberg Church",
+    "Levanger",
+    "1998"
+   ],
+   [
+    "Markabygd",
+    "Markabygda Church",
+    "Markabygd",
+    "1887"
+   ],
+   [
+    "Okkenhaug",
+    "Okkenhaug Chapel",
+    "Okkenhaug",
+    "1893"
+   ],
+   [
+    "Ytterøy",
+    "Ytterøy Church",
+    "Ytterøya",
+    "1890"
+   ],
+   [
+    "Åsen",
+    "Åsen Church",
+    "Åsen",
+    "1904"
+   ]
+  ],
+  "tokens": [
+   200,
+   189
+  ],
+  "source_hash": "d94c48dfd3e5cd27877e8a789f471573fbcb9635246b5cde0aa7e47fb8e56681"
+ },
+ {
+  "id": "nu-3512",
+  "table": "csv/204-csv/368.csv",
+  "question": "how many ranks about lord high treasurer is the lord high steward?",
+  "rows": [
+   [
+    "Position",
+    "Officer",
+    "current officers",
+    "superseded by",
+    "Royal Household"
+   ],
+   [
+    "1",
+    "Lord High Steward",
+    "vacant",
+    "Justiciar",
+    "Lord Steward"
+   ],
+   [
+    "2",
+    "Lord High Chancellor",
+    "The Rt Hon Chris Grayling, MP",
+    "",
+    ""
+   ],
+   [
+    "3",
+    "Lord High Treasurer",
+    "in commission",
+    "",
+    ""
+   ],
+   [
+    "4",
+    "Lord President of the Council",
+    "The Rt Hon Nick Clegg, MP",
+    "",
+    ""
+   ],
+   [
+    "5",
+    "Lord Privy Seal",
+    "The Rt Hon Andrew Lansley, CBE, MP",
+    "",
+    ""
+   ],
+   [
+    "6",
+    "Lord Great Chamberlain",
+    "The Marquess of Cholmondeley",
+    "Lord High Treasurer",
+    "Lord Chamberlain"
+   ],
+   [
+    "7",
+    "Lord High Constable",
+    "vacant",
+    "Earl Marshal",
+    "Master of the Horse"
+   ],
+   [
+    "8",
+    "Earl Marshal",
+    "The Duke of Norfolk",
+    "",
+    "Master of the Horse"
+   ],
+   [
+    "9",
+    "Lord High Admiral",
+    "HRH The Duke of Edinburgh",
+    "",
+    ""
+   ]
+  ],
+  "tokens": [
+   206,
+   215
+  ],
+  "source_hash": "2306f5b93d78591e931433b382d4be2018be65d10cbed51fedb7d9e92c674408"
+ },
+ {
+  "id": "nu-2081",
+  "table": "csv/204-csv/904.csv",
+  "question": "how many consecutive losses are listed",
+  "rows": [
+   [
+    "Date",
+    "Location",
+    "Opponent",
+    "Result",
+    "Competition"
+   ],
+   [
+    "January 19, 2013",
+    "Concepción, Chile",
+    "Chile",
+    "0–3",
+    "F"
+   ],
+   [
+    "February 6, 2013",
+    "Santa Cruz de la Sierra, Bolivia",
+    "Bolivia",
+    "1–2",
+    "F"
+   ],
+   [
+    "March 20, 2013",
+    "Muscat, Oman",
+    "Oman",
+    "0–3",
+    "F"
+   ],
+   [
+    "March 24, 2013",
+    "Santo Domingo, Dominican Republic",
+    "Dominican Republic",
+    "1–3",
+    "F"
+   ],
+   [
+    "June 8, 2013",
+    "Miami, United States",
+    "Spain",
+    "1–2",
+    "F"
+   ],
+   [
+    "June 11, 2013",
+    "Rio de Janeiro, Brazil",
+    "Italy",
+    "2–2",
+    "F"
+   ],
+   [
+    "July 8, 2013",
+    "Harrison, United States",
+    "Honduras",
+    "0–2",
+    "GC"
+   ],
+   [
+    "July 12, 2013",
+    "Miami Gardens, United States",
+    "Trinidad and Tobago",
+    "2-0",
+    "GC"
+   ],
+   [
+    "July 15, 2013",
+    "Houston, United States",
+    "El Salvador",
+    "0-1",
+    "GC"
+   ],
+   [
+    "September 6, 2013",
+    "Incheon, South Korea",
+    "South Korea",
+    "1-4",
+    "F"
+   ],
+   [
+    "March 5, 2014",
+    "Mitrovica, Kosovo",
+    "Kosovo",
+    "0–0",
+    "F"
+   ]
+  ],
+  "tokens": [
+   318,
+   319
+  ],
+  "source_hash": "a29658836204eeebfb0c2bf557cf0333c5083daa733b001146946524474c1dcd"
+ },
+ {
+  "id": "nu-1736",
+  "table": "csv/203-csv/487.csv",
+  "question": "in how many competitions did de villiers come in at least fourth place?",
+  "rows": [
+   [
+    "Year",
+    "Competition",
+    "Venue",
+    "Position",
+    "Event",
+    "Notes"
+   ],
+   [
+    "2000",
+    "World Junior Championships",
+    "Santiago, Chile",
+    "2nd",
+    "400 m hurdles",
+    "50.52"
+   ],
+   [
+    "2000",
+    "World Junior Championships",
+    "Santiago, Chile",
+    "4th",
+    "4x400 m relay",
+    "3:07.66"
+   ],
+   [
+    "2005",
+    "World Championships",
+    "Helsinki, Finland",
+    "17th (sf)",
+    "400 m hurdles",
+    "49.75"
+   ],
+   [
+    "2005",
+    "World Championships",
+    "Helsinki, Finland",
+    "13th (h)",
+    "4x400 m relay",
+    "3:04.64"
+   ],
+   [
+    "2006",
+    "Commonwealth Games",
+    "Melbourne, Australia",
+    "7th",
+    "400 m hurdles",
+    "50.51"
+   ],
+   [
+    "2006",
+    "African Championships",
+    "Bambous, Mauritius",
+    "4th",
+    "400 m hurdles",
+    "50.96"
+   ],
+   [
+    "2007",
+    "All-Africa Games",
+    "Algiers, Algeria",
+    "2nd",
+    "400 m hurdles",
+    "48.91"
+   ],
+   [
+    "2007",
+    "All-Africa Games",
+    "Algiers, Algeria",
+    "8th",
+    "4x400 m relay",
+    "DNF"
+   ],
+   [
+    "2007",
+    "World Championships",
+    "Osaka, Japan",
+    "15th (sf)",
+    "400 m hurdles",
+    "49.37"
+   ],
+   [
+    "2008",
+    "Olympic Games",
+    "Beijing, China",
+    "12th (sf)",
+    "400 m hurdles",
+    "49.44"
+   ]
+  ],
+  "tokens": [
+   375,
+   376
+  ],
+  "source_hash": "4d15b4a4abbf8b1f08803278661485c22eea524ccfb478b5ca25aea182a6b3d7"
+ },
+ {
+  "id": "nu-47",
+  "table": "csv/204-csv/458.csv",
+  "question": "what is the number of wins by jaguar xjs?",
+  "rows": [
+   [
+    "Round",
+    "Date",
+    "Circuit",
+    "Winning driver (TA2)",
+    "Winning vehicle (TA2)",
+    "Winning driver (TA1)",
+    "Winning vehicle (TA1)"
+   ],
+   [
+    "1",
+    "May 21",
+    "Sears Point",
+    "Greg Pickett",
+    "Chevrolet Corvette",
+    "Gene Bothello",
+    "Chevrolet Corvette"
+   ],
+   [
+    "2",
+    "June 4",
+    "Westwood",
+    "Ludwig Heimrath",
+    "Porsche 935",
+    "Nick Engels",
+    "Chevrolet Corvette"
+   ],
+   [
+    "3",
+    "June 11",
+    "Portland",
+    "Tuck Thomas",
+    "Chevrolet Monza",
+    "Bob Matkowitch",
+    "Chevrolet Corvette"
+   ],
+   [
+    "4",
+    "June 25",
+    "Mont-Tremblant",
+    "Monte Sheldon",
+    "Porsche 935",
+    "Bob Tullius",
+    "Jaguar XJS"
+   ],
+   [
+    "5",
+    "July 8",
+    "Watkins Glen‡",
+    "Hal Shaw, Jr.\\n Monte Shelton",
+    "Porsche 935",
+    "Brian Fuerstenau\\n Bob Tullius",
+    "Jaguar XJS"
+   ],
+   [
+    "6",
+    "August 13",
+    "Brainerd",
+    "Jerry Hansen",
+    "Chevrolet Monza",
+    "Bob Tullius",
+    "Jaguar XJS"
+   ],
+   [
+    "7",
+    "August 19",
+    "Mosport",
+    "Greg Pickett",
+    "Chevrolet Corvette",
+    "Bob Tullius",
+    "Jaguar XJS"
+   ],
+   [
+    "8",
+    "September 4",
+    "Road America",
+    "Greg Pickett",
+    "Chevrolet Corvette",
+    "Bob Tullius",
+    "Jaguar XJS"
+   ],
+   [
+    "9",
+    "October 8",
+    "Laguna Seca",
+    "Greg Pickett",
+    "Chevrolet Corvette",
+    "Bob Tullius",
+    "Jaguar XJS"
+   ],
+   [
+    "10",
+    "November 5",
+    "Mexico City",
+    "Ludwig Heimrath",
+    "Porsche 935",
+    "Bob Tullius",
+    "Jaguar XJS"
+   ]
+  ],
+  "tokens": [
+   349,
+   378
+  ],
+  "source_hash": "ccd61f6112b79975afd146261c62e931ce7d014c502c34667ebc6e930b32ab3c"
+ },
+ {
+  "id": "nu-3668",
+  "table": "csv/203-csv/259.csv",
+  "question": "how many times has melissa morrison-howard place in the grand prix final?",
+  "rows": [
+   [
+    "Year",
+    "Competition",
+    "Venue",
+    "Position",
+    "Event"
+   ],
+   [
+    "1997",
+    "World Indoor Championships",
+    "Paris, France",
+    "5th",
+    "60 m hurdles"
+   ],
+   [
+    "1997",
+    "USA Outdoor Championships",
+    "Indianapolis, United States",
+    "1st",
+    "100 m hurdles"
+   ],
+   [
+    "1998",
+    "Grand Prix Final",
+    "Moscow, Russia",
+    "2nd",
+    "100 m hurdles"
+   ],
+   [
+    "1998",
+    "USA Indoor Championships",
+    "",
+    "1st",
+    "60 m hurdles"
+   ],
+   [
+    "1999",
+    "World Indoor Championships",
+    "Maebashi, Japan",
+    "6th",
+    "60 m hurdles"
+   ],
+   [
+    "2000",
+    "Olympic Games",
+    "Sydney, Australia",
+    "3rd",
+    "100 m hurdles"
+   ],
+   [
+    "2000",
+    "Grand Prix Final",
+    "Doha, Qatar",
+    "4th",
+    "100 m hurdles"
+   ],
+   [
+    "2002",
+    "Grand Prix Final",
+    "Paris, France",
+    "7th",
+    "100 m hurdles"
+   ],
+   [
+    "2002",
+    "USA Indoor Championships",
+    "",
+    "1st",
+    "60 m hurdles"
+   ],
+   [
+    "2003",
+    "World Indoor Championships",
+    "Birmingham, England",
+    "3rd",
+    "60 m hurdles"
+   ],
+   [
+    "2003",
+    "World Athletics Final",
+    "Monaco",
+    "6th",
+    "100 m hurdles"
+   ],
+   [
+    "2004",
+    "Olympic Games",
+    "Athens, Greece",
+    "3rd",
+    "100 m hurdles"
+   ]
+  ],
+  "tokens": [
+   322,
+   322
+  ],
+  "source_hash": "df462b0e6669112dc3b8e0f4b342c38315e5240018c7b0c719c27fada19f572a"
+ },
+ {
+  "id": "nu-784",
+  "table": "csv/203-csv/820.csv",
+  "question": "how many players wore the number 25?",
+  "rows": [
+   [
+    "Player",
+    "No.",
+    "Nationality",
+    "Position",
+    "Years for Jazz",
+    "School/Club Team"
+   ],
+   [
+    "Jim Farmer",
+    "30",
+    "United States",
+    "Guard",
+    "1988-89",
+    "Alabama"
+   ],
+   [
+    "Derrick Favors",
+    "15",
+    "United States",
+    "Forward",
+    "2011-present",
+    "Georgia Tech"
+   ],
+   [
+    "Kyrylo Fesenko",
+    "44",
+    "Ukraine",
+    "Center",
+    "2007-11",
+    "Cherkasy Monkeys (Ukraine)"
+   ],
+   [
+    "Derek Fisher",
+    "2",
+    "United States",
+    "Guard",
+    "2006-2007",
+    "Arkansas-Little Rock"
+   ],
+   [
+    "Greg Foster",
+    "44",
+    "United States",
+    "Center/Forward",
+    "1995-99",
+    "UTEP"
+   ],
+   [
+    "Bernie Fryer",
+    "25",
+    "United States",
+    "Guard",
+    "1975-76",
+    "BYU"
+   ],
+   [
+    "Todd Fuller",
+    "52",
+    "United States",
+    "Center",
+    "1998-99",
+    "North Carolina State"
+   ],
+   [
+    "Terry Furlow",
+    "25",
+    "United States",
+    "Guard/Forward",
+    "1979-80",
+    "Michigan State"
+   ]
+  ],
+  "tokens": [
+   258,
+   256
+  ],
+  "source_hash": "4be333dda03638a564ea8d20709ace91c234d8bf6ffbcdf14d79def5e63f5cb5"
+ },
+ {
+  "id": "nu-2198",
+  "table": "csv/204-csv/656.csv",
+  "question": "how many imparja cup victories has queensland had?",
+  "rows": [
+   [
+    "Year",
+    "State/Territory Men's Division",
+    "State/Territory Women's Division",
+    "Major Centres Division",
+    "Community Division",
+    "Women's Division"
+   ],
+   [
+    "2012",
+    "Queensland",
+    "New South Wales",
+    "",
+    "",
+    ""
+   ],
+   [
+    "2012",
+    "New South Wales",
+    "New South Wales",
+    "Darwin",
+    "Brothers in Arms",
+    "Bush Potatoes"
+   ],
+   [
+    "2011",
+    "New South Wales",
+    "New South Wales",
+    "Maranoa Murris",
+    "Gap Angels",
+    "Bush Potatoes"
+   ],
+   [
+    "2010",
+    "Western Australia",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "2009",
+    "Queensland",
+    "",
+    "Alkupitja",
+    "Tangentyere",
+    "New South Wales"
+   ],
+   [
+    "2008",
+    "Queensland",
+    "",
+    "Katherine",
+    "Cooktown",
+    "New South Wales"
+   ],
+   [
+    "2007",
+    "New South Wales",
+    "",
+    "Alkupitja",
+    "Cat Tigers",
+    "CGA Cougars"
+   ],
+   [
+    "2006",
+    "Queensland",
+    "",
+    "Alice Springs",
+    "Melville Island",
+    "Darwin"
+   ],
+   [
+    "2005",
+    "Queensland",
+    "",
+    "Alice Springs",
+    "Alkupitja",
+    "Darwin"
+   ],
+   [
+    "2004",
+    "Queensland",
+    "",
+    "Alice Springs",
+    "Normanton",
+    "Tennant Creek"
+   ],
+   [
+    "2003",
+    "New South Wales",
+    "",
+    "Darwin",
+    "",
+    ""
+   ],
+   [
+    "2002",
+    "Northern Territory",
+    "",
+    "Darwin",
+    "",
+    ""
+   ],
+   [
+    "2001",
+    "Tasmania",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "tokens": [
+   305,
+   321
+  ],
+  "source_hash": "3a3cacb4fa2416f04a8b33dbaecfd841f0dc67d0bae00a616afb51b5dbdc3709"
+ },
+ {
+  "id": "nu-3946",
+  "table": "csv/203-csv/575.csv",
+  "question": "how many times was gamestorm in vancouver, wa?",
+  "rows": [
+   [
+    "Iteration",
+    "Dates",
+    "Location",
+    "Attendance",
+    "Notes"
+   ],
+   [
+    "GameStorm 10",
+    "March 2008",
+    "Red Lion - Vancouver, WA",
+    "750",
+    "-"
+   ],
+   [
+    "GameStorm 11",
+    "March 26–29, 2009",
+    "Hilton - Vancouver, WA",
+    "736",
+    "debut of Video games, first-ever Artist Guest of Honor, Rob Alexander"
+   ],
+   [
+    "GameStorm 12",
+    "March 25–28, 2010",
+    "Hilton - Vancouver, WA",
+    "802",
+    "Board games Guest of Honor: Tom Lehmann"
+   ],
+   [
+    "GameStorm 13",
+    "March 24–27, 2011",
+    "Hilton - Vancouver, WA",
+    "984",
+    "Guests: Lisa Steenson, Michael A. Stackpole"
+   ],
+   [
+    "GameStorm 14",
+    "March 22–25, 2012",
+    "Hilton - Vancouver, WA",
+    "1072",
+    "Boardgame:Andrew Hackard and Sam Mitschke of Steve Jackson Games - RPG: Jason Bulmahn"
+   ],
+   [
+    "GameStorm 15",
+    "March 21–24, 2013",
+    "Hilton - Vancouver, WA",
+    "1188",
+    ""
+   ],
+   [
+    "GameStorm 16",
+    "March 20–23, 2014",
+    "Hilton - Vancouver, WA",
+    "tba",
+    "Guests: Mike Selinker, Shane Lacy Hensley, Lisa Steenson, Zev Shlasinger of Z-Man Games"
+   ]
+  ],
+  "tokens": [
+   338,
+   343
+  ],
+  "source_hash": "d2c34298e7c2d972a44b738fdd204fe1e1ac49c99e220801967e954bc4b8362f"
+ },
+ {
+  "id": "nu-1160",
+  "table": "csv/204-csv/483.csv",
+  "question": "what is the number of competitions hopley competed in?",
+  "rows": [
+   [
+    "Year",
+    "Competition",
+    "Venue",
+    "Position",
+    "Event",
+    "Notes"
+   ],
+   [
+    "2000",
+    "World Junior Championships",
+    "Santiago, Chile",
+    "1st",
+    "Discus throw",
+    "59.51 m"
+   ],
+   [
+    "2003",
+    "All-Africa Games",
+    "Abuja, Nigeria",
+    "5th",
+    "Shot put",
+    "17.76 m"
+   ],
+   [
+    "2003",
+    "All-Africa Games",
+    "Abuja, Nigeria",
+    "2nd",
+    "Discus throw",
+    "62.86 m"
+   ],
+   [
+    "2004",
+    "African Championships",
+    "Brazzaville, Republic of the Congo",
+    "2nd",
+    "Discus throw",
+    "63.50 m"
+   ],
+   [
+    "2004",
+    "Olympic Games",
+    "Athens, Greece",
+    "8th",
+    "Discus throw",
+    "62.58 m"
+   ],
+   [
+    "2006",
+    "Commonwealth Games",
+    "Melbourne, Australia",
+    "7th",
+    "Shot put",
+    "18.44 m"
+   ],
+   [
+    "2006",
+    "Commonwealth Games",
+    "Melbourne, Australia",
+    "4th",
+    "Discus throw",
+    "60.99 m"
+   ],
+   [
+    "2007",
+    "All-Africa Games",
+    "Algiers, Algeria",
+    "3rd",
+    "Discus throw",
+    "57.79 m"
+   ],
+   [
+    "2008",
+    "African Championships",
+    "Addis Ababa, Ethiopia",
+    "2nd",
+    "Discus throw",
+    "56.98 m"
+   ]
+  ],
+  "tokens": [
+   308,
+   308
+  ],
+  "source_hash": "20651acd9ec172b43f1faa9256b2bd9e16fd701dda74e08baa4d0fb71e176cb9"
+ },
+ {
+  "id": "nu-956",
+  "table": "csv/204-csv/705.csv",
+  "question": "how many players scored at least 9 goals?",
+  "rows": [
+   [
+    "Rank",
+    "Player",
+    "Nation",
+    "Club",
+    "Goals"
+   ],
+   [
+    "1",
+    "Jhonny Arteaga",
+    "COL",
+    "FC New York",
+    "13"
+   ],
+   [
+    "2",
+    "Matthew Delicâte",
+    "ENG",
+    "Richmond Kickers",
+    "10"
+   ],
+   [
+    "3",
+    "José Angulo",
+    "USA",
+    "Harrisburg City Islanders",
+    "9"
+   ],
+   [
+    "3",
+    "Maxwell Griffin",
+    "USA",
+    "Orlando City",
+    "9"
+   ],
+   [
+    "3",
+    "Luke Mulholland",
+    "ENG",
+    "Wilmington Hammerheads",
+    "9"
+   ],
+   [
+    "6",
+    "Andriy Budnyy",
+    "UKR",
+    "Wilmington Hammerheads",
+    "8"
+   ],
+   [
+    "6",
+    "Jamie Watson",
+    "USA",
+    "Orlando City",
+    "8"
+   ],
+   [
+    "6",
+    "Andrew Welker",
+    "USA",
+    "Harrisburg City Islanders",
+    "8"
+   ],
+   [
+    "9",
+    "Chris Banks",
+    "USA",
+    "Wilmington Hammerheads",
+    "7"
+   ],
+   [
+    "9",
+    "Sallieu Bundu",
+    "SLE",
+    "Charlotte Eagles",
+    "7"
+   ],
+   [
+    "9",
+    "George Davis IV",
+    "USA",
+    "Dayton Dutch Lions",
+    "7"
+   ],
+   [
+    "9",
+    "Sainey Touray",
+    "GAM",
+    "Harrisburg City Islanders",
+    "7"
+   ]
+  ],
+  "tokens": [
+   227,
+   227
+  ],
+  "source_hash": "b84af652916a3fe464a9b0da3d9e2375e19b49703706836086f15540ebb1affb"
+ },
+ {
+  "id": "nu-73",
+  "table": "csv/204-csv/181.csv",
+  "question": "how many affiliates does tv azteca have all together?",
+  "rows": [
+   [
+    "Network name",
+    "Flagship",
+    "Programming type",
+    "Owner",
+    "Affiliates"
+   ],
+   [
+    "Canal de las Estrellas",
+    "XEW 2",
+    "soap operas, retro movies and sports",
+    "Televisa",
+    "10"
+   ],
+   [
+    "Canal 5",
+    "XHGC 5",
+    "cartoons, movies, and series",
+    "Televisa",
+    "4"
+   ],
+   [
+    "Azteca 7",
+    "XHIMT 7",
+    "sports, series, and movies",
+    "TV Azteca",
+    "5"
+   ],
+   [
+    "Galavisión",
+    "XEQ 9",
+    "retro programming and sports",
+    "Televisa",
+    "1"
+   ],
+   [
+    "TV 10 Chiapas",
+    "XHTTG",
+    "educational",
+    "Gobierno del Estado de Chiapas",
+    "7"
+   ],
+   [
+    "Azteca 13",
+    "XHDF 13",
+    "news, soap operas, and sports",
+    "TV Azteca",
+    "4"
+   ],
+   [
+    "Independent",
+    "",
+    "varies",
+    "Independent",
+    "3"
+   ]
+  ],
+  "tokens": [
+   207,
+   198
+  ],
+  "source_hash": "82748976e6912435c8c1236c346467d78d24e43838475a1b7cb2636140ef4b6c"
+ },
+ {
+  "id": "nu-888",
+  "table": "csv/203-csv/493.csv",
+  "question": "how many first place finishes did team penske have between 2001 and 2013?",
+  "rows": [
+   [
+    "Year",
+    "Chassis",
+    "Engine",
+    "Start",
+    "Finish",
+    "Team"
+   ],
+   [
+    "2001",
+    "Dallara",
+    "Oldsmobile",
+    "11",
+    "1",
+    "Team Penske"
+   ],
+   [
+    "2002",
+    "Dallara",
+    "Chevrolet",
+    "13",
+    "1",
+    "Team Penske"
+   ],
+   [
+    "2003",
+    "Dallara",
+    "Toyota",
+    "1",
+    "2",
+    "Team Penske"
+   ],
+   [
+    "2004",
+    "Dallara",
+    "Toyota",
+    "8",
+    "9",
+    "Team Penske"
+   ],
+   [
+    "2005",
+    "Dallara",
+    "Toyota",
+    "5",
+    "9",
+    "Team Penske"
+   ],
+   [
+    "2006",
+    "Dallara",
+    "Honda",
+    "2",
+    "25",
+    "Team Penske"
+   ],
+   [
+    "2007",
+    "Dallara",
+    "Honda",
+    "1",
+    "3",
+    "Team Penske"
+   ],
+   [
+    "2008",
+    "Dallara",
+    "Honda",
+    "4",
+    "4",
+    "Team Penske"
+   ],
+   [
+    "2009",
+    "Dallara",
+    "Honda",
+    "1",
+    "1",
+    "Team Penske"
+   ],
+   [
+    "2010",
+    "Dallara",
+    "Honda",
+    "1",
+    "9",
+    "Team Penske"
+   ],
+   [
+    "2011",
+    "Dallara",
+    "Honda",
+    "16",
+    "17",
+    "Team Penske"
+   ],
+   [
+    "2012",
+    "Dallara",
+    "Chevrolet",
+    "6",
+    "10",
+    "Team Penske"
+   ],
+   [
+    "2013",
+    "Dallara",
+    "Chevrolet",
+    "8",
+    "6",
+    "Team Penske"
+   ]
+  ],
+  "tokens": [
+   332,
+   345
+  ],
+  "source_hash": "d13321f9ae841962834325f7b82949001003ce2af5d58177daec7e4a82cb538a"
+ },
+ {
+  "id": "nu-3533",
+  "table": "csv/203-csv/468.csv",
+  "question": "how many 4th place finishes did he have?",
+  "rows": [
+   [
+    "Year",
+    "Competition",
+    "Venue",
+    "Position",
+    "Event"
+   ],
+   [
+    "1996",
+    "World Junior Championships",
+    "Sydney, Australia",
+    "2nd",
+    "3000 m st."
+   ],
+   [
+    "1998",
+    "World Cross Country Championships",
+    "Marrakech, Morocco",
+    "8th",
+    "Short race"
+   ],
+   [
+    "",
+    "Commonwealth Games",
+    "Kuala Lumpur, Malaysia",
+    "3rd",
+    "3000 m st."
+   ],
+   [
+    "1999",
+    "All-Africa Games",
+    "Johannesburg, South Africa",
+    "1st",
+    "3000 m st."
+   ],
+   [
+    "",
+    "IAAF Grand Prix Final",
+    "Munich, Germany",
+    "4th",
+    "3000 m st."
+   ],
+   [
+    "2001",
+    "IAAF Grand Prix Final",
+    "Melbourne, Australia",
+    "4th",
+    "3000 m st."
+   ],
+   [
+    "2004",
+    "World Athletics Final",
+    "Monte Carlo, Monaco",
+    "4th",
+    "3000 m st."
+   ],
+   [
+    "2005",
+    "World Athletics Final",
+    "Monte Carlo, Monaco",
+    "8th",
+    "3000 m st."
+   ]
+  ],
+  "tokens": [
+   234,
+   240
+  ],
+  "source_hash": "8ceb56e0d7fcdb16d88d88404b69cb9c46053250ca485c658c6d775fafea4504"
+ },
+ {
+  "id": "nu-962",
+  "table": "csv/204-csv/485.csv",
+  "question": "how many clubs in cairo",
+  "rows": [
+   [
+    "Nr.",
+    "Name",
+    "Area (km²)",
+    "Population (2006)",
+    "Capital",
+    "Club(s)"
+   ],
+   [
+    "1",
+    "Alexandria",
+    "2,900",
+    "4,110,015",
+    "Alexandria",
+    "Al Itthad Al Sakandary - El-Olympi - Haras El Hodood"
+   ],
+   [
+    "2",
+    "Asyut",
+    "25,926",
+    "3,441,597",
+    "Asyut",
+    "Petrol Asyout"
+   ],
+   [
+    "3",
+    "Cairo",
+    "3,435",
+    "7,786,640",
+    "Cairo",
+    "Al-Ahly - Al Mokawloon - ENPPI - El-Jaish - El-Shorta - Itesalat"
+   ],
+   [
+    "4",
+    "Gharbia",
+    "25,400",
+    "3,790,670",
+    "Tanta",
+    "Ghazl El-Mehalla"
+   ],
+   [
+    "5",
+    "Giza",
+    "85,153",
+    "6,272,571",
+    "Giza",
+    "Zamalek- Tersana"
+   ],
+   [
+    "6",
+    "Ismailia",
+    "1,442",
+    "942,832",
+    "Ismailia",
+    "Ismaily"
+   ],
+   [
+    "7",
+    "Port Said",
+    "72",
+    "570,768",
+    "Port Said",
+    "Al Masry"
+   ],
+   [
+    "6",
+    "Suez",
+    "17,840",
+    "510,935",
+    "Suez",
+    "Petrojet"
+   ]
+  ],
+  "tokens": [
+   332,
+   343
+  ],
+  "source_hash": "47190880bed7fee2fed3f6d7ee15bcba0ec177b5b90ac87971386c66edf9c83a"
+ },
+ {
+  "id": "nu-4236",
+  "table": "csv/203-csv/684.csv",
+  "question": "how many numbers are in each binary code?",
+  "rows": [
+   [
+    "Binary",
+    "Octal",
+    "Decimal",
+    "Hexadecimal",
+    "Glyph"
+   ],
+   [
+    "0011 0000",
+    "060",
+    "48",
+    "30",
+    "0"
+   ],
+   [
+    "0011 0001",
+    "061",
+    "49",
+    "31",
+    "1"
+   ],
+   [
+    "0011 0010",
+    "062",
+    "50",
+    "32",
+    "2"
+   ],
+   [
+    "0011 0011",
+    "063",
+    "51",
+    "33",
+    "3"
+   ],
+   [
+    "0011 0100",
+    "064",
+    "52",
+    "34",
+    "4"
+   ],
+   [
+    "0011 0101",
+    "065",
+    "53",
+    "35",
+    "5"
+   ],
+   [
+    "0011 0110",
+    "066",
+    "54",
+    "36",
+    "6"
+   ],
+   [
+    "0011 0111",
+    "067",
+    "55",
+    "37",
+    "7"
+   ],
+   [
+    "0011 1000",
+    "070",
+    "56",
+    "38",
+    "8"
+   ],
+   [
+    "0011 1001",
+    "071",
+    "57",
+    "39",
+    "9"
+   ]
+  ],
+  "tokens": [
+   296,
+   296
+  ],
+  "source_hash": "6977407497924af7414d9bf96e46d69635d27aba89af77d4309f50855a14f995"
+ },
+ {
+  "id": "nu-912",
+  "table": "csv/203-csv/624.csv",
+  "question": "what was the average number of goals scored?",
+  "rows": [
+   [
+    "Season",
+    "Club",
+    "Competition",
+    "Games",
+    "Goals"
+   ],
+   [
+    "2002/03",
+    "RAEC Mons",
+    "Jupiler League",
+    "19",
+    "0"
+   ],
+   [
+    "2003/04",
+    "RAEC Mons",
+    "Jupiler League",
+    "23",
+    "0"
+   ],
+   [
+    "2004/05",
+    "KSV Roeselare",
+    "Belgian Second Division",
+    "29",
+    "1"
+   ],
+   [
+    "2005/06",
+    "KSV Roeselare",
+    "Jupiler League",
+    "26",
+    "0"
+   ],
+   [
+    "2006/07",
+    "KSV Roeselare",
+    "Jupiler League",
+    "29",
+    "1"
+   ],
+   [
+    "2007/08",
+    "KSV Roeselare",
+    "Jupiler League",
+    "25",
+    "0"
+   ],
+   [
+    "2008/09",
+    "Excelsior Mouscron",
+    "Jupiler League",
+    "31",
+    "1"
+   ],
+   [
+    "2009/10",
+    "Excelsior Mouscron",
+    "Jupiler League",
+    "14",
+    "1"
+   ],
+   [
+    "2009/10",
+    "Győri ETO FC",
+    "Soproni Liga",
+    "1",
+    "0"
+   ],
+   [
+    "2010/11",
+    "Kortrijk",
+    "Jupiler League",
+    "0",
+    "0"
+   ],
+   [
+    "",
+    "",
+    "Totaal",
+    "278",
+    "4"
+   ]
+  ],
+  "tokens": [
+   308,
+   307
+  ],
+  "source_hash": "b59b944069c4da73386310d69af8c290c0829894864de0ce1e1120edc65f7f93"
+ },
+ {
+  "id": "nu-2379",
+  "table": "csv/203-csv/480.csv",
+  "question": "how many labels did sinnamon record under?",
+  "rows": [
+   [
+    "Year",
+    "Name",
+    "Label",
+    "Hot Black Singles",
+    "Club Play Singles"
+   ],
+   [
+    "1982",
+    "\"He's Gonna Take You Home\"",
+    "Becket",
+    "―",
+    "―"
+   ],
+   [
+    "1982",
+    "\"Thanks to You\"",
+    "Becket",
+    "#44",
+    "#1"
+   ],
+   [
+    "1983",
+    "\"I Need You Now\"",
+    "Jive",
+    "―",
+    "―"
+   ],
+   [
+    "1984",
+    "\"Thin Line\"",
+    "Power House",
+    "―",
+    "―"
+   ],
+   [
+    "1986",
+    "\"Say It Again\"",
+    "Spring",
+    "―",
+    "―"
+   ],
+   [
+    "1986",
+    "\"Say It Again\"",
+    "Spring",
+    "―",
+    "―"
+   ],
+   [
+    "1987",
+    "\"Send It C.O.D.\"",
+    "New Image",
+    "―",
+    "―"
+   ]
+  ],
+  "tokens": [
+   171,
+   178
+  ],
+  "source_hash": "0e0e731fbe38f03e19946662c4f64c146b0bce3dcd7c089b64e22abace0e223a"
+ },
+ {
+  "id": "nu-225",
+  "table": "csv/203-csv/766.csv",
+  "question": "what is the total number of euro 2000 qualifying competitions?",
+  "rows": [
+   [
+    "#",
+    "Date",
+    "Venue",
+    "Opponent",
+    "Score",
+    "Result",
+    "Competition"
+   ],
+   [
+    "1.",
+    "27 March 1999",
+    "Mestalla, Valencia, Spain",
+    "Austria",
+    "3–0",
+    "9–0",
+    "Euro 2000 qualifying"
+   ],
+   [
+    "2.",
+    "27 March 1999",
+    "Mestalla, Valencia, Spain",
+    "Austria",
+    "5–0",
+    "9–0",
+    "Euro 2000 qualifying"
+   ],
+   [
+    "3.",
+    "31 March 1999",
+    "Olimpico, Serravalle, San Marino",
+    "San Marino",
+    "0–3",
+    "0–6",
+    "Euro 2000 qualifying"
+   ],
+   [
+    "4.",
+    "8 September 1999",
+    "Vivero, Badajoz, Spain",
+    "Cyprus",
+    "1–0",
+    "8–0",
+    "Euro 2000 qualifying"
+   ],
+   [
+    "5.",
+    "8 September 1999",
+    "Vivero, Badajoz, Spain",
+    "Cyprus",
+    "2–0",
+    "8–0",
+    "Euro 2000 qualifying"
+   ],
+   [
+    "6.",
+    "8 September 1999",
+    "Vivero, Badajoz, Spain",
+    "Cyprus",
+    "4–0",
+    "8–0",
+    "Euro 2000 qualifying"
+   ],
+   [
+    "7.",
+    "26 January 2000",
+    "Cartagonova, Cartagena, Spain",
+    "Poland",
+    "2–0",
+    "3–0",
+    "Friendly"
+   ],
+   [
+    "8.",
+    "26 January 2000",
+    "Cartagonova, Cartagena, Spain",
+    "Poland",
+    "3–0",
+    "3–0",
+    "Friendly"
+   ]
+  ],
+  "tokens": [
+   374,
+   374
+  ],
+  "source_hash": "9e45e294b41ac2c3d243ae1352dc2dcad0f701a800ebe6192efd36af1fb04cc6"
+ },
+ {
+  "id": "nu-80",
+  "table": "csv/203-csv/458.csv",
+  "question": "how many times is professional writer listed as the profession according to this chart?",
+  "rows": [
+   [
+    "Year",
+    "Recipient",
+    "Nationality",
+    "Profession",
+    "Speech"
+   ],
+   [
+    "1997",
+    "Elie Wiesel",
+    "United States",
+    "Professional writer\\nWinner of the Nobel Peace Prize (1986)",
+    ""
+   ],
+   [
+    "1998",
+    "Herman Wouk",
+    "United States",
+    "Professional writer and 1952 Pulitzer Prize winner",
+    ""
+   ],
+   [
+    "1999",
+    "A.M. Rosenthal",
+    "United States",
+    "Former New York Times editor\\nFormer New York Daily News columnist",
+    ""
+   ],
+   [
+    "2000",
+    "Sir Martin Gilbert",
+    "United Kingdom",
+    "Historian and writer",
+    ""
+   ],
+   [
+    "2001",
+    "Cynthia Ozick",
+    "United States",
+    "Professional writer",
+    ""
+   ],
+   [
+    "2002",
+    "Charles Krauthammer",
+    "United States",
+    "The Washington Post columnist",
+    "[1]"
+   ],
+   [
+    "2003",
+    "Ruth Roskies Wisse",
+    "United States",
+    "Yiddish professor of Harvard University",
+    "[2]"
+   ],
+   [
+    "2004",
+    "Arthur Cohn",
+    "Switzerland",
+    "Filmmaker and writer",
+    ""
+   ],
+   [
+    "2005",
+    "William Safire",
+    "United States",
+    "Author, journalist and speechwriter\\n1978 Pulitzer Prize winner",
+    ""
+   ],
+   [
+    "2006",
+    "Daniel Pipes",
+    "United States",
+    "Author and historian",
+    ""
+   ],
+   [
+    "2007",
+    "Norman Podhoretz",
+    "United States",
+    "Author, columnist",
+    ""
+   ],
+   [
+    "2008",
+    "David Be'eri, Mordechai Eliav, Rabbi Yehuda Maly",
+    "Israel",
+    "",
+    ""
+   ],
+   [
+    "2009",
+    "Caroline Glick",
+    "Israel",
+    "Journalist",
+    ""
+   ],
+   [
+    "2010",
+    "Malcolm Hoenlein",
+    "United States",
+    "Executive Vice Chairman of the Conference of Presidents of Major American Jewish Organizations",
+    ""
+   ]
+  ],
+  "tokens": [
+   359,
+   375
+  ],
+  "source_hash": "99da16005bd5795f77c152ed658cb07d112bc37be26e044eaecad616a2119cd8"
+ },
+ {
+  "id": "nu-3801",
+  "table": "csv/204-csv/509.csv",
+  "question": "what is the number of countries that won only one medal?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1.",
+    "Brazil",
+    "21",
+    "9",
+    "12",
+    "42"
+   ],
+   [
+    "2.",
+    "United States",
+    "9",
+    "3",
+    "6",
+    "18"
+   ],
+   [
+    "3.",
+    "China",
+    "1",
+    "9",
+    "8",
+    "18"
+   ],
+   [
+    "4.",
+    "Australia",
+    "1",
+    "1",
+    "1",
+    "3"
+   ],
+   [
+    "4.",
+    "Netherlands",
+    "1",
+    "1",
+    "1",
+    "3"
+   ],
+   [
+    "6.",
+    "Estonia",
+    "1",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "7.",
+    "Germany",
+    "0",
+    "5",
+    "1",
+    "6"
+   ],
+   [
+    "8.",
+    "Russia",
+    "0",
+    "2",
+    "3",
+    "5"
+   ],
+   [
+    "9.",
+    "Argentina",
+    "0",
+    "2",
+    "0",
+    "2"
+   ],
+   [
+    "10.",
+    "Switzerland",
+    "0",
+    "1",
+    "1",
+    "2"
+   ],
+   [
+    "11.",
+    "Norway",
+    "0",
+    "1",
+    "0",
+    "1"
+   ],
+   [
+    "12.",
+    "Austria",
+    "0",
+    "0",
+    "1",
+    "1"
+   ]
+  ],
+  "tokens": [
+   252,
+   240
+  ],
+  "source_hash": "83109cc460e61f7a03d40f725342d322269352f92d3781d87de0c91bdec6c316"
+ },
+ {
+  "id": "nu-1912",
+  "table": "csv/204-csv/619.csv",
+  "question": "how many total clerks have worked for this person?",
+  "rows": [
+   [
+    "Clerk",
+    "Started",
+    "Finished",
+    "School (year)",
+    "Previous clerkship"
+   ],
+   [
+    "Kenneth W. Dam",
+    "1957",
+    "1958",
+    "Chicago (1957)",
+    "none"
+   ],
+   [
+    "Alan C. Kohn",
+    "1957",
+    "1958",
+    "Wash U (1955)",
+    "none"
+   ],
+   [
+    "William C. Canby, Jr.",
+    "1958",
+    "1959",
+    "Minnesota (1956)",
+    "none"
+   ],
+   [
+    "Heywood H. Davis",
+    "1958",
+    "1959",
+    "Kansas (1958)",
+    "none"
+   ],
+   [
+    "Jerome B. Libin",
+    "1959",
+    "1960",
+    "Michigan (1959)",
+    "none"
+   ],
+   [
+    "Patrick F. McCartan",
+    "1959",
+    "1960",
+    "Notre Dame (1959)",
+    "none"
+   ],
+   [
+    "D. Lawrence Gunnels",
+    "1961",
+    "1962",
+    "Wash U (1960)",
+    "none"
+   ]
+  ],
+  "tokens": [
+   246,
+   241
+  ],
+  "source_hash": "96c17e1785084927a5797bb9b4ce0038b19e2c83f881d653a0a7d22eb26f9be1"
+ },
+ {
+  "id": "nu-1455",
+  "table": "csv/203-csv/553.csv",
+  "question": "how many years in a row did tier 4 get between first and tenth place?",
+  "rows": [
+   [
+    "Season",
+    "Tier",
+    "Division",
+    "Place"
+   ],
+   [
+    "1988/89",
+    "4",
+    "3ª",
+    "3rd"
+   ],
+   [
+    "1989/90",
+    "4",
+    "3ª",
+    "1st"
+   ],
+   [
+    "1990/91",
+    "3",
+    "2ªB",
+    "6th"
+   ],
+   [
+    "1991/92",
+    "3",
+    "2ªB",
+    "12th"
+   ],
+   [
+    "1992/93",
+    "3",
+    "2ªB",
+    "4th"
+   ],
+   [
+    "1993/94",
+    "3",
+    "2ªB",
+    "15th"
+   ],
+   [
+    "1994/95",
+    "3",
+    "2ªB",
+    "9th"
+   ],
+   [
+    "1995/96",
+    "3",
+    "2ªB",
+    "19th"
+   ],
+   [
+    "1996/97",
+    "4",
+    "3ª",
+    "2nd"
+   ],
+   [
+    "1997/98",
+    "4",
+    "3ª",
+    "1st"
+   ],
+   [
+    "1998/99",
+    "4",
+    "3ª",
+    "6th"
+   ]
+  ],
+  "tokens": [
+   258,
+   258
+  ],
+  "source_hash": "d31df9d3b00c3c06e5be0954d05bb6aa9e37f3867d4f46024c35aa3fb412fa5f"
+ },
+ {
+  "id": "nu-1874",
+  "table": "csv/204-csv/347.csv",
+  "question": "what was south korea's total medal count?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1",
+    "China (CHN)",
+    "14",
+    "14",
+    "13",
+    "41"
+   ],
+   [
+    "2",
+    "India (IND)",
+    "7",
+    "6",
+    "4",
+    "17"
+   ],
+   [
+    "3",
+    "Saudi Arabia (KSA)",
+    "7",
+    "1",
+    "0",
+    "8"
+   ],
+   [
+    "4",
+    "Kazakhstan (KAZ)",
+    "3",
+    "4",
+    "5",
+    "12"
+   ],
+   [
+    "5",
+    "South Korea (KOR)",
+    "3",
+    "2",
+    "1",
+    "6"
+   ],
+   [
+    "6",
+    "Japan (JPN)",
+    "2",
+    "13",
+    "8",
+    "23"
+   ],
+   [
+    "7",
+    "Bahrain (BRN)",
+    "2",
+    "1",
+    "1",
+    "4"
+   ],
+   [
+    "8",
+    "Sri Lanka (SRI)",
+    "2",
+    "0",
+    "2",
+    "4"
+   ],
+   [
+    "9",
+    "Qatar (QAT)",
+    "1",
+    "4",
+    "3",
+    "8"
+   ],
+   [
+    "10",
+    "Thailand (THA)",
+    "1",
+    "1",
+    "2",
+    "4"
+   ],
+   [
+    "11",
+    "Kyrgyzstan (KGZ)",
+    "1",
+    "1",
+    "0",
+    "2"
+   ],
+   [
+    "12",
+    "Kuwait (KUW)",
+    "1",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "12",
+    "North Korea (PRK)",
+    "1",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "14",
+    "Uzbekistan (UZB)",
+    "0",
+    "1",
+    "3",
+    "4"
+   ],
+   [
+    "15",
+    "Iran (IRI)",
+    "0",
+    "1",
+    "0",
+    "1"
+   ],
+   [
+    "Total",
+    "Total",
+    "45",
+    "49",
+    "42",
+    "136"
+   ]
+  ],
+  "tokens": [
+   383,
+   382
+  ],
+  "source_hash": "359f3aff480ad7e5924c318a1d6cb689c0ec215a761acb4ae0b5bb6553c77f8c"
+ },
+ {
+  "id": "nu-3450",
+  "table": "csv/204-csv/728.csv",
+  "question": "what is the number of operations by an united states client?",
+  "rows": [
+   [
+    "Client",
+    "Years of Operation",
+    "Area of Operation",
+    "Country",
+    "Services"
+   ],
+   [
+    "Agoco",
+    "1991-current",
+    "Sarir field",
+    "Libya",
+    "Drilling, workover"
+   ],
+   [
+    "Lasmo",
+    "1993-94",
+    "Wadi Borjuj",
+    "Libya",
+    "Drilling, workover"
+   ],
+   [
+    "Waha",
+    "1994",
+    "El Zahra",
+    "Libya",
+    "Drilling, workover"
+   ],
+   [
+    "IPC-Dublin",
+    "1997-97",
+    "Kilwa",
+    "Tanzania",
+    "Drilling"
+   ],
+   [
+    "OMV",
+    "1997",
+    "Field 103",
+    "Libya",
+    "Drilling, workover"
+   ],
+   [
+    "Fina",
+    "1997",
+    "El Hamada",
+    "Libya",
+    "Drilling, workover"
+   ],
+   [
+    "Marathon",
+    "1998",
+    "Manzala field",
+    "Egypt",
+    "Drilling"
+   ],
+   [
+    "Khalda/Repsol",
+    "1998-99",
+    "West Desert",
+    "Egypt",
+    "Drilling"
+   ],
+   [
+    "Total",
+    "1999-current",
+    "El Mabrouk",
+    "Libya",
+    "Drilling"
+   ],
+   [
+    "Agiba-Agip",
+    "1999",
+    "West Desert",
+    "Egypt",
+    "Drilling"
+   ],
+   [
+    "IPLL",
+    "1999-current",
+    "El Naka field",
+    "Libya",
+    "Drilling"
+   ],
+   [
+    "SOC",
+    "2000-current",
+    "SOC fields",
+    "Libya",
+    "Drilling"
+   ],
+   [
+    "Veba",
+    "2000",
+    "Different fields",
+    "Libya",
+    "Drilling, workover"
+   ],
+   [
+    "Perenco Oil Co.",
+    "2000-01",
+    "EchiraX Concession",
+    "Gabon",
+    "Drilling"
+   ],
+   [
+    "Zueitina",
+    "2001-current",
+    "Field 103",
+    "Libya",
+    "Drilling, workover"
+   ]
+  ],
+  "tokens": [
+   371,
+   368
+  ],
+  "source_hash": "edf3b87bdda21b8947290001f3f7e57b6a189c062e3670021fb342418bb3c469"
+ },
+ {
+  "id": "nu-2831",
+  "table": "csv/204-csv/896.csv",
+  "question": "how many match's were gl-b-?",
+  "rows": [
+   [
+    "Match",
+    "Date",
+    "Venue",
+    "Opponents",
+    "Score"
+   ],
+   [
+    "GL-B-1",
+    "2008..",
+    "[[]]",
+    "[[]]",
+    "-"
+   ],
+   [
+    "GL-B-2",
+    "2008..",
+    "[[]]",
+    "[[]]",
+    "-"
+   ],
+   [
+    "GL-B-3",
+    "2008..",
+    "[[]]",
+    "[[]]",
+    "-"
+   ],
+   [
+    "GL-B-4",
+    "2008..",
+    "[[]]",
+    "[[]]",
+    "-"
+   ],
+   [
+    "GL-B-5",
+    "2008..",
+    "[[]]",
+    "[[]]",
+    "-"
+   ],
+   [
+    "GL-B-6",
+    "2008..",
+    "[[]]",
+    "[[]]",
+    "-"
+   ],
+   [
+    "Quarterfinals-1",
+    "2008..",
+    "[[]]",
+    "[[]]",
+    "-"
+   ],
+   [
+    "Quarterfinals-2",
+    "2008..",
+    "[[]]",
+    "[[]]",
+    "-"
+   ]
+  ],
+  "tokens": [
+   189,
+   197
+  ],
+  "source_hash": "c652c27ec8e35c87d745951aa67371fa6a9a51cbb2241f732706af7d5414e687"
+ },
+ {
+  "id": "nu-3748",
+  "table": "csv/204-csv/326.csv",
+  "question": "what is the first decimal32 on the lsit?",
+  "rows": [
+   [
+    "decimal32",
+    "decimal64",
+    "decimal128",
+    "decimal(32k)",
+    "Format"
+   ],
+   [
+    "1",
+    "1",
+    "1",
+    "1",
+    "Sign field (bits)"
+   ],
+   [
+    "5",
+    "5",
+    "5",
+    "5",
+    "Combination field (bits)"
+   ],
+   [
+    "6",
+    "8",
+    "12",
+    "w = 2×k + 4",
+    "Exponent continuation field (bits)"
+   ],
+   [
+    "20",
+    "50",
+    "110",
+    "t = 30×k−10",
+    "Coefficient continuation field (bits)"
+   ],
+   [
+    "32",
+    "64",
+    "128",
+    "32×k",
+    "Total size (bits)"
+   ],
+   [
+    "7",
+    "16",
+    "34",
+    "p = 3×t/10+1 = 9×k−2",
+    "Coefficient size (decimal digits)"
+   ],
+   [
+    "192",
+    "768",
+    "12288",
+    "3×2w = 48×4k",
+    "Exponent range"
+   ],
+   [
+    "96",
+    "384",
+    "6144",
+    "Emax = 3×2w−1",
+    "Largest value is 9.99...×10Emax"
+   ],
+   [
+    "−95",
+    "−383",
+    "−6143",
+    "Emin = 1−Emax",
+    "Smallest normalized value is 1.00...×10Emin"
+   ],
+   [
+    "−101",
+    "−398",
+    "−6176",
+    "Etiny = 2−p−Emax",
+    "Smallest non-zero value is 1×10Etiny"
+   ]
+  ],
+  "tokens": [
+   350,
+   364
+  ],
+  "source_hash": "da2395c010887c0cefdc5b541707826b6488a401f4cf76def8da9c276e83896b"
+ },
+ {
+  "id": "nu-1176",
+  "table": "csv/204-csv/519.csv",
+  "question": "what other pick did the baltimore colts have in addition to pick 1?",
+  "rows": [
+   [
+    "Pick #",
+    "NFL Team",
+    "Player",
+    "Position",
+    "College"
+   ],
+   [
+    "1",
+    "Baltimore Colts (Lottery bonus pick)",
+    "George Shaw",
+    "Quarterback",
+    "Oregon"
+   ],
+   [
+    "2",
+    "Chicago Cardinals",
+    "Max Boydston",
+    "End",
+    "Oklahoma"
+   ],
+   [
+    "3",
+    "Baltimore Colts",
+    "Alan Ameche",
+    "Fullback",
+    "Wisconsin"
+   ],
+   [
+    "4",
+    "Washington Redskins",
+    "Ralph Guglielmi",
+    "Quarterback",
+    "Notre Dame"
+   ],
+   [
+    "5",
+    "Green Bay Packers",
+    "Tom Bettis",
+    "Guard",
+    "Purdue"
+   ],
+   [
+    "6",
+    "Pittsburgh Steelers",
+    "Frank Varrichione",
+    "Tackle",
+    "Notre Dame"
+   ],
+   [
+    "7",
+    "Los Angeles Rams",
+    "Larry Morris",
+    "Center",
+    "Georgia Tech"
+   ],
+   [
+    "8",
+    "New York Giants",
+    "Joe Heap",
+    "Halfback",
+    "Notre Dame"
+   ],
+   [
+    "9",
+    "Philadelphia Eagles",
+    "Dick Bielski",
+    "Fullback",
+    "Maryland"
+   ],
+   [
+    "10",
+    "San Francisco 49ers",
+    "Dickey Moegle",
+    "Halfback",
+    "Rice"
+   ],
+   [
+    "11",
+    "Chicago Bears",
+    "Ron Drzewiecki",
+    "Halfback",
+    "Marquette"
+   ],
+   [
+    "12",
+    "Detroit Lions",
+    "Dave Middleton",
+    "Halfback",
+    "Auburn"
+   ],
+   [
+    "13",
+    "Cleveland Browns",
+    "Kurt Burris",
+    "Center",
+    "Oklahoma"
+   ]
+  ],
+  "tokens": [
+   251,
+   277
+  ],
+  "source_hash": "7d4ffcf361688968ed7114ae601765578e52f2de60d029c8a0ec17eb4f5bae61"
+ },
+ {
+  "id": "nu-399",
+  "table": "csv/203-csv/448.csv",
+  "question": "how many asian countries received over 1.5 billion dollars in box office revenue in 2013?",
+  "rows": [
+   [
+    "Rank",
+    "Country",
+    "Box Office",
+    "Year",
+    "Box office\\nfrom national films"
+   ],
+   [
+    "1",
+    "Canada/United States",
+    "$10.8 billion",
+    "2012",
+    "–"
+   ],
+   [
+    "2",
+    "China",
+    "$3.6 billion",
+    "2013",
+    "59% (2013)"
+   ],
+   [
+    "3",
+    "Japan",
+    "$1.88 billion",
+    "2013",
+    "61% (2013)"
+   ],
+   [
+    "4",
+    "United Kingdom",
+    "$1.7 billion",
+    "2012",
+    "36.1% (2011)"
+   ],
+   [
+    "5",
+    "France",
+    "$1.7 billion",
+    "2012",
+    "33.3% (2013)"
+   ],
+   [
+    "6",
+    "South Korea",
+    "$1.47 billion",
+    "2013",
+    "59.7% (2013)"
+   ],
+   [
+    "7",
+    "India",
+    "$1.4 billion",
+    "2012",
+    "–"
+   ],
+   [
+    "8",
+    "Germany",
+    "$1.3 billion",
+    "2012",
+    "–"
+   ],
+   [
+    "9",
+    "Russia",
+    "$1.2 billion",
+    "2012",
+    "–"
+   ],
+   [
+    "10",
+    "Australia",
+    "$1.2 billion",
+    "2012",
+    "4.1% (2011)"
+   ],
+   [
+    "11",
+    "Italy",
+    "$0.84 billion",
+    "2013",
+    "30% (2013)"
+   ],
+   [
+    "12",
+    "Brazil",
+    "$0.72 billion",
+    "2013",
+    "17% (2013)"
+   ],
+   [
+    "-",
+    "World",
+    "$34.7 billion",
+    "2012",
+    "–"
+   ]
+  ],
+  "tokens": [
+   373,
+   384
+  ],
+  "source_hash": "96e06001fd040c9ea12a375902c0de903d657ad0b7750a1a23f5ec9a1d29bd26"
+ },
+ {
+  "id": "nu-3723",
+  "table": "csv/204-csv/594.csv",
+  "question": "how many gold medals did malaysia earn?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1",
+    "Malaysia",
+    "3",
+    "0",
+    "1",
+    "4"
+   ],
+   [
+    "2",
+    "Indonesia",
+    "1",
+    "3",
+    "2",
+    "6"
+   ],
+   [
+    "3",
+    "Korea",
+    "1",
+    "1",
+    "2",
+    "4"
+   ],
+   [
+    "4",
+    "Thailand",
+    "1",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "5",
+    "Chinese Taipei",
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   [
+    "6",
+    "Denmark",
+    "0",
+    "1",
+    "0",
+    "1"
+   ],
+   [
+    "7",
+    "Japan",
+    "0",
+    "0",
+    "2",
+    "2"
+   ],
+   [
+    "8",
+    "India",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "9",
+    "Spain",
+    "0",
+    "0",
+    "1",
+    "1"
+   ]
+  ],
+  "tokens": [
+   180,
+   180
+  ],
+  "source_hash": "e48db2b1942bb6bb4ba7f5881249c30ff928770c73e3ba0c94c08202f1a9859e"
+ },
+ {
+  "id": "nu-618",
+  "table": "csv/203-csv/483.csv",
+  "question": "what are the number of times dnipro dnipropetrovsk is listed as a team on this chart?",
+  "rows": [
+   [
+    "Season",
+    "Team",
+    "Country",
+    "Division",
+    "Apps",
+    "Goals"
+   ],
+   [
+    "2004",
+    "CSKA Moscow",
+    "Russia",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "2005",
+    "CSKA Moscow",
+    "Russia",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "2006",
+    "Spartak Nizhny Novgorod",
+    "Russia",
+    "2",
+    "36",
+    "1"
+   ],
+   [
+    "2006/07",
+    "Dnipro Dnipropetrovsk",
+    "Ukraine",
+    "1",
+    "12",
+    "0"
+   ],
+   [
+    "2007/08",
+    "Dnipro Dnipropetrovsk",
+    "Ukraine",
+    "1",
+    "24",
+    "0"
+   ],
+   [
+    "2008/09",
+    "Dnipro Dnipropetrovsk",
+    "Ukraine",
+    "1",
+    "22",
+    "1"
+   ],
+   [
+    "2009/10",
+    "Dnipro Dnipropetrovsk",
+    "Ukraine",
+    "1",
+    "28",
+    "0"
+   ],
+   [
+    "2010/11",
+    "Dnipro Dnipropetrovsk",
+    "Ukraine",
+    "1",
+    "23",
+    "0"
+   ],
+   [
+    "2011/12",
+    "Dnipro Dnipropetrovsk",
+    "Ukraine",
+    "1",
+    "16",
+    "0"
+   ],
+   [
+    "2012/13",
+    "Dnipro Dnipropetrovsk",
+    "Ukraine",
+    "1",
+    "10",
+    "1"
+   ],
+   [
+    "2012/13",
+    "Lokomotiv Moscow",
+    "Russia",
+    "1",
+    "8",
+    "0"
+   ],
+   [
+    "2013/14",
+    "Lokomotiv Moscow",
+    "Russia",
+    "1",
+    "14",
+    "1"
+   ]
+  ],
+  "tokens": [
+   378,
+   378
+  ],
+  "source_hash": "ea37acc449a4918e87269dcb976124f49f19c73056592bbc1cf6540f3071d717"
+ },
+ {
+  "id": "nu-256",
+  "table": "csv/203-csv/297.csv",
+  "question": "what are the total combined apps of seasons 2006 and season 2007?",
+  "rows": [
+   [
+    "Season",
+    "Team",
+    "Country",
+    "Division",
+    "Apps",
+    "Goals"
+   ],
+   [
+    "2003",
+    "Shandong Luneng",
+    "China",
+    "1",
+    "4",
+    "0"
+   ],
+   [
+    "2004",
+    "Shandong Luneng",
+    "China",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "2005",
+    "Shandong Luneng",
+    "China",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "2006",
+    "Chengdu Wuniu",
+    "China",
+    "2",
+    "1",
+    "0"
+   ],
+   [
+    "2007",
+    "Shandong Luneng",
+    "China",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "2008",
+    "Jiangsu Sainty",
+    "China",
+    "2",
+    "24",
+    "0"
+   ],
+   [
+    "2009",
+    "Jiangsu Sainty",
+    "China",
+    "1",
+    "15",
+    "0"
+   ],
+   [
+    "2010",
+    "Jiangsu Sainty",
+    "China",
+    "1",
+    "17",
+    "0"
+   ],
+   [
+    "2011",
+    "Jiangsu Sainty",
+    "China",
+    "1",
+    "9",
+    "0"
+   ],
+   [
+    "2012",
+    "Jiangsu Sainty",
+    "China",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "2013",
+    "Jiangsu Sainty",
+    "China",
+    "1",
+    "11",
+    "0"
+   ]
+  ],
+  "tokens": [
+   288,
+   288
+  ],
+  "source_hash": "28f3333aa101f72dafea00c75f9192f5bfbd51d1731ee82776b162986c18d30f"
+ },
+ {
+  "id": "nu-1451",
+  "table": "csv/203-csv/124.csv",
+  "question": "what number of dino's singles reached the top 10 on the billboard hot 100?",
+  "rows": [
+   [
+    "Year",
+    "Song",
+    "Album",
+    "Position",
+    "Chart"
+   ],
+   [
+    "1987",
+    "\"Summergirls\"",
+    "24/7",
+    "50",
+    "Billboard Hot 100"
+   ],
+   [
+    "1989",
+    "\"24/7\"",
+    "24/7",
+    "42",
+    "Billboard Hot 100"
+   ],
+   [
+    "1989",
+    "\"24/7\"",
+    "24/7",
+    "12",
+    "Hot R&B/Hip-Hop Songs"
+   ],
+   [
+    "1989",
+    "\"I Like It\"",
+    "24/7",
+    "7",
+    "Billboard Hot 100"
+   ],
+   [
+    "1989",
+    "\"I Like It\"",
+    "24/7",
+    "3",
+    "Hot Dance Club Play"
+   ],
+   [
+    "1989",
+    "\"Sunshine\"",
+    "24/7",
+    "23",
+    "Billboard Hot 100"
+   ],
+   [
+    "1990",
+    "\"Never 2 Much of U\"",
+    "24/7",
+    "61",
+    "Billboard Hot 100"
+   ],
+   [
+    "1990",
+    "\"Romeo\"",
+    "Swingin'",
+    "6",
+    "Billboard Hot 100"
+   ],
+   [
+    "1991",
+    "\"Gentle\"",
+    "Swingin'",
+    "31",
+    "Billboard Hot 100"
+   ],
+   [
+    "1993",
+    "\"Ooh Child\"",
+    "The Way I Am",
+    "27",
+    "Billboard Hot 100"
+   ],
+   [
+    "1993",
+    "\"Endlessly\"",
+    "The Way I Am",
+    "--",
+    "Billboard Hot 100"
+   ]
+  ],
+  "tokens": [
+   346,
+   366
+  ],
+  "source_hash": "1f5b13c04bc3bca76c9b4c0d6c5f912730fb43bf138274d2148622f950952466"
+ },
+ {
+  "id": "nu-3397",
+  "table": "csv/203-csv/380.csv",
+  "question": "what was the number of players listed for each team?",
+  "rows": [
+   [
+    "Match no.",
+    "Match Type",
+    "Team Europe",
+    "Score",
+    "Team USA",
+    "Progressive Total"
+   ],
+   [
+    "25",
+    "Singles",
+    "Mika Koivuniemi",
+    "217 - 279",
+    "Chris Barnes",
+    "14 - 11"
+   ],
+   [
+    "26",
+    "Singles",
+    "Osku Palermaa",
+    "217 - 244",
+    "Tommy Jones",
+    "14 - 12"
+   ],
+   [
+    "27",
+    "Singles",
+    "Paul Moor",
+    "210 - 199",
+    "Tim Mack",
+    "15 - 12"
+   ],
+   [
+    "28",
+    "Singles",
+    "Tore Torgersen",
+    "206 - 275",
+    "Doug Kent",
+    "15 - 13"
+   ],
+   [
+    "29",
+    "Singles",
+    "Tomas Leandersson",
+    "176 - 258",
+    "Bill Hoffman",
+    "15 - 14"
+   ],
+   [
+    "30",
+    "Baker",
+    "Team Europe",
+    "202 - 203",
+    "Team USA",
+    "15 - 15"
+   ],
+   [
+    "31",
+    "Singles",
+    "Tore Torgersen",
+    "202 - 264",
+    "Chris Barnes",
+    "15 - 16"
+   ],
+   [
+    "32",
+    "Singles",
+    "Osku Palermaa",
+    "196 - 235",
+    "Tommy Jones",
+    "15 - 17"
+   ]
+  ],
+  "tokens": [
+   296,
+   296
+  ],
+  "source_hash": "6779b0fb9c32b9b81110d71bdafcec2215e22797dac6671d66e5e34b55d10e17"
+ },
+ {
+  "id": "nu-748",
+  "table": "csv/203-csv/556.csv",
+  "question": "how many times total did jan kudli&#269;ka place 6th while competing in the olympic games?",
+  "rows": [
+   [
+    "Year",
+    "Competition",
+    "Venue",
+    "Position",
+    "Notes"
+   ],
+   [
+    "2005",
+    "World Youth Championships",
+    "Marrakech, Morocco",
+    "6th",
+    "5.05 m"
+   ],
+   [
+    "2006",
+    "World Junior Championships",
+    "Beijing, China",
+    "5th",
+    "5.30 m"
+   ],
+   [
+    "2008",
+    "Olympic Games",
+    "Beijing, China",
+    "10th",
+    "5.45 m"
+   ],
+   [
+    "2009",
+    "European U23 Championships",
+    "Kaunas, Lithuania",
+    "8th",
+    "5.15 m"
+   ],
+   [
+    "2009",
+    "World Championships",
+    "Berlin, Germany",
+    "22nd (q)",
+    "5.40 m"
+   ],
+   [
+    "2010",
+    "European Championships",
+    "Barcelona, Spain",
+    "10th",
+    "5.60 m"
+   ],
+   [
+    "2011",
+    "World Championships",
+    "Daegu, South Korea",
+    "9th",
+    "5.65 m"
+   ],
+   [
+    "2012",
+    "European Championships",
+    "Helsinki, Finland",
+    "6th",
+    "5.60 m"
+   ],
+   [
+    "2012",
+    "Olympic Games",
+    "London, United Kingdom",
+    "8th",
+    "5.65 m"
+   ],
+   [
+    "2013",
+    "European Indoor Championships",
+    "Gothenburg, Sweden",
+    "5th",
+    "5.71 m"
+   ],
+   [
+    "2014",
+    "World Indoor Championships",
+    "Sopot, Poland",
+    "3rd",
+    "5.80 m"
+   ]
+  ],
+  "tokens": [
+   329,
+   329
+  ],
+  "source_hash": "13b3774ac8974ec39a5d5bbedfb8e716be169be16a3478c3513d52de2c404bd9"
+ },
+ {
+  "id": "nu-3394",
+  "table": "csv/204-csv/744.csv",
+  "question": "what is the number of goals that todor yanchev scored this season?",
+  "rows": [
+   [
+    "Player",
+    "League",
+    "Cup",
+    "Europa\\nLeague",
+    "Total"
+   ],
+   [
+    "Spas Delev",
+    "13",
+    "7",
+    "2",
+    "22"
+   ],
+   [
+    "Marquinhos",
+    "9",
+    "1",
+    "3",
+    "13"
+   ],
+   [
+    "Michel Platini",
+    "10",
+    "0",
+    "0",
+    "10"
+   ],
+   [
+    "Cillian Sheridan",
+    "4",
+    "2",
+    "1",
+    "7"
+   ],
+   [
+    "Giuseppe Aquaro",
+    "3",
+    "0",
+    "2",
+    "5"
+   ],
+   [
+    "Gregory Nelson",
+    "3",
+    "0",
+    "1",
+    "4"
+   ],
+   [
+    "Rumen Trifonov",
+    "2",
+    "0",
+    "1",
+    "3"
+   ],
+   [
+    "Aleksandar Tonev",
+    "2",
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "Apostol Popov",
+    "2",
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "Emil Gargorov",
+    "2",
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "Todor Yanchev",
+    "0",
+    "1",
+    "1",
+    "2"
+   ],
+   [
+    "Stanislav Kostov",
+    "1",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "Kostadin Stoyanov",
+    "1",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "Boris Galchev",
+    "1",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "Pavel Vidanov",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "Tomislav Kostadinov",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "Christian Tiboni",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "Total",
+    "53",
+    "11",
+    "14",
+    "78"
+   ]
+  ],
+  "tokens": [
+   370,
+   345
+  ],
+  "source_hash": "259bb40c72525c9ed57a055420b16818816fef667962814adef68fe729541cda"
+ },
+ {
+  "id": "nu-1384",
+  "table": "csv/203-csv/511.csv",
+  "question": "how many players are listed in the t7 bracket?",
+  "rows": [
+   [
+    "Place",
+    "Player",
+    "Country",
+    "Score",
+    "To par"
+   ],
+   [
+    "1",
+    "Retief Goosen",
+    "South Africa",
+    "68-70-69=207",
+    "–3"
+   ],
+   [
+    "T2",
+    "Olin Browne",
+    "United States",
+    "67-71-72=210",
+    "E"
+   ],
+   [
+    "T2",
+    "Jason Gore",
+    "United States",
+    "71-67-72=210",
+    "E"
+   ],
+   [
+    "T4",
+    "Michael Campbell",
+    "New Zealand",
+    "71-69-71=211",
+    "+1"
+   ],
+   [
+    "T4",
+    "Mark Hensby",
+    "Australia",
+    "71-68-72=211",
+    "+1"
+   ],
+   [
+    "6",
+    "David Toms",
+    "United States",
+    "70-72-70=212",
+    "+2"
+   ],
+   [
+    "T7",
+    "K. J. Choi",
+    "South Korea",
+    "69-70-74=213",
+    "+3"
+   ],
+   [
+    "T7",
+    "Peter Hedblom",
+    "Sweden",
+    "77-66-70=213",
+    "+3"
+   ],
+   [
+    "T7",
+    "Lee Westwood",
+    "England",
+    "68-72-73=213",
+    "+3"
+   ],
+   [
+    "T7",
+    "Tiger Woods",
+    "United States",
+    "70-71-72=213",
+    "+3"
+   ]
+  ],
+  "tokens": [
+   303,
+   305
+  ],
+  "source_hash": "d7e341c6fba4c72dcc6d721d06dd896386963f3c07fbcc561821ee99d776c1ee"
+ },
+ {
+  "id": "nu-3834",
+  "table": "csv/203-csv/103.csv",
+  "question": "what is the total amount of aircrafts that were in service?",
+  "rows": [
+   [
+    "Aircraft",
+    "Origin",
+    "Type",
+    "In service",
+    "Notes"
+   ],
+   [
+    "Aero Commander 500",
+    "USA",
+    "Light utility transport",
+    "0",
+    "3 in service with the Air Wing from 1976 to 1990"
+   ],
+   [
+    "Beechcraft Super King Air 350",
+    "USA",
+    "Light transport",
+    "1",
+    "in service since 2004"
+   ],
+   [
+    "Cessna 208 Caravan",
+    "USA",
+    "Light transport",
+    "1",
+    "in service since 2007"
+   ],
+   [
+    "Cessna 404 Titan",
+    "USA",
+    "Light transport",
+    "0",
+    "1 in service with the Air Wing from 1991 to 2008"
+   ],
+   [
+    "Cessna 421C Golden Eagle",
+    "USA",
+    "Light transport",
+    "0",
+    "1 in service with the Air Wing from 1988 to 2002"
+   ],
+   [
+    "Partenvia P.68 Observer",
+    "Italy",
+    "Light transport aircraft",
+    "1",
+    "in service since 2009"
+   ],
+   [
+    "Piper PA-31 Navajo",
+    "USA",
+    "Light transport",
+    "0",
+    "in service since 1993"
+   ]
+  ],
+  "tokens": [
+   265,
+   258
+  ],
+  "source_hash": "c325c7e5178bdf569e8599ba1b7e100d38f59a792b396c650c826b2d40657f6b"
+ },
+ {
+  "id": "nu-3000",
+  "table": "csv/200-csv/18.csv",
+  "question": "if you wanted to listen to country music how many choices to you have?",
+  "rows": [
+   [
+    "Frequency",
+    "Call sign",
+    "Name",
+    "Format",
+    "Owner",
+    "Target city/market",
+    "City of license"
+   ],
+   [
+    "89.7 FM",
+    "KUSD",
+    "South Dakota Public Broadcasting",
+    "NPR",
+    "SD Board of Directors for Educational Telecommunications",
+    "Yankton/Vermillion",
+    "Vermillion"
+   ],
+   [
+    "93.1 FM",
+    "KKYA",
+    "KK93",
+    "Country",
+    "Riverfront Broadcasting LLC",
+    "Yankton/Vermillion",
+    "Yankton"
+   ],
+   [
+    "94.3 FM",
+    "KDAM",
+    "The Dam",
+    "Mainstream Rock",
+    "Riverfront Broadcasting LLC",
+    "Yankton/Vermillion",
+    "Hartington"
+   ],
+   [
+    "104.1 FM",
+    "WNAX-FM",
+    "The Wolf 104.1",
+    "Country",
+    "Saga Communications",
+    "Yankton/Vermillion",
+    "Yankton"
+   ],
+   [
+    "106.3 FM",
+    "KVHT",
+    "Classic Hits 106.3",
+    "Classic Hits",
+    "Cullhane Communications, Inc.",
+    "Yankton/Vermillion",
+    "Vermillion"
+   ]
+  ],
+  "tokens": [
+   226,
+   234
+  ],
+  "source_hash": "441cc7280f09edc5689f092accf9029ac4d742a54b954bbe6234f8ea85377958"
+ },
+ {
+  "id": "nu-1556",
+  "table": "csv/203-csv/351.csv",
+  "question": "what is the difference in total medals between australia and the united states?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1",
+    "Australia (AUS)",
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   [
+    "2",
+    "Italy (ITA)",
+    "1",
+    "1",
+    "1",
+    "3"
+   ],
+   [
+    "3",
+    "Germany (EUA)",
+    "1",
+    "0",
+    "1",
+    "2"
+   ],
+   [
+    "4",
+    "Soviet Union (URS)",
+    "1",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "5",
+    "Switzerland (SUI)",
+    "0",
+    "2",
+    "1",
+    "3"
+   ],
+   [
+    "6",
+    "United States (USA)",
+    "0",
+    "1",
+    "0",
+    "1"
+   ],
+   [
+    "7",
+    "Great Britain (GBR)",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "7",
+    "France (FRA)",
+    "0",
+    "0",
+    "1",
+    "1"
+   ]
+  ],
+  "tokens": [
+   206,
+   206
+  ],
+  "source_hash": "5cae373c0a3f79ea07c6a7649faca39f675774939d8ee93e1ae53167d28d2493"
+ },
+ {
+  "id": "nu-2840",
+  "table": "csv/204-csv/118.csv",
+  "question": "how many seasons did the team only have 5 wins?",
+  "rows": [
+   [
+    "Year",
+    "Team Record\\nW",
+    "Team Record\\nL",
+    "Playoffs"
+   ],
+   [
+    "2001",
+    "7",
+    "2",
+    "3rd Qualifier, Region 2"
+   ],
+   [
+    "2002",
+    "8",
+    "1",
+    "2nd Qualifier, Region 2"
+   ],
+   [
+    "2003",
+    "8",
+    "1",
+    "2nd Qualifier, Region 2"
+   ],
+   [
+    "2004",
+    "7",
+    "2",
+    "2nd Qualifier, Region 2"
+   ],
+   [
+    "2005",
+    "3",
+    "5",
+    "Did Not Make Playoffs"
+   ],
+   [
+    "2006",
+    "5",
+    "4",
+    "4th Qualifier, Region 2"
+   ],
+   [
+    "2007",
+    "13",
+    "1",
+    "1st Qualifier, Region 2"
+   ],
+   [
+    "2008",
+    "7",
+    "4",
+    "2nd Qualifier, Region 2"
+   ],
+   [
+    "2009",
+    "5",
+    "5",
+    "Did Not Make Playoffs"
+   ],
+   [
+    "2010",
+    "5",
+    "5",
+    "Did Not Make Playoffs"
+   ]
+  ],
+  "tokens": [
+   241,
+   244
+  ],
+  "source_hash": "51e70237d27acf8b4c157a942f03d84ef587e5067fbcc76c2c1b98374935bd0f"
+ },
+ {
+  "id": "nu-2356",
+  "table": "csv/203-csv/415.csv",
+  "question": "troy bayliss after 2000 had how many victories?",
+  "rows": [
+   [
+    "Year",
+    "Rider",
+    "Victories",
+    "Bike",
+    "Manufacturer's Championship"
+   ],
+   [
+    "1994",
+    "Carl Fogarty",
+    "11",
+    "Ducati 916",
+    "Ducati"
+   ],
+   [
+    "1995",
+    "Carl Fogarty",
+    "13",
+    "Ducati 916",
+    "Ducati"
+   ],
+   [
+    "1996",
+    "Troy Corser",
+    "7",
+    "Ducati 916",
+    "Ducati"
+   ],
+   [
+    "1998",
+    "Carl Fogarty",
+    "3",
+    "Ducati 916",
+    "Ducati"
+   ],
+   [
+    "1999",
+    "Carl Fogarty",
+    "11",
+    "Ducati 996",
+    "Ducati"
+   ],
+   [
+    "2000",
+    "(Colin Edwards)",
+    "(7)",
+    "(Honda RC51)",
+    "Ducati"
+   ],
+   [
+    "2001",
+    "Troy Bayliss",
+    "6",
+    "Ducati 996",
+    "Ducati"
+   ]
+  ],
+  "tokens": [
+   205,
+   219
+  ],
+  "source_hash": "1a68b8d37b7f1712bd18fe57c65263ba9e951db7fa3c95fcad6a0ba4e935e31c"
+ },
+ {
+  "id": "nu-318",
+  "table": "csv/200-csv/8.csv",
+  "question": "how many of the schools are montessori schools?",
+  "rows": [
+   [
+    "District",
+    "Location",
+    "Communities served"
+   ],
+   [
+    "Agape Christian Academy",
+    "Burton Township, Ohio and Troy Township, Ohio",
+    "Accepts applications prior to the start of each school year"
+   ],
+   [
+    "Hawken School",
+    "Gates Mills, Ohio",
+    "College preparatory day school: online application, site visit and testing"
+   ],
+   [
+    "Hershey Montessori Farm School",
+    "Huntsburg Township, Ohio",
+    "parent-owned, and chartered by Ohio Department of Education: application deadline January each year"
+   ],
+   [
+    "Notre Dame-Cathedral Latin",
+    "Munson Township, Ohio",
+    "Roman Catholic Diocese of Cleveland: open to 8th grade students who have attended a Catholic elementary school and others who have not"
+   ],
+   [
+    "Solon/Bainbridge Montessori School of Languages",
+    "Bainbridge Township, Ohio",
+    "nonsectarian Montessori School: quarterly enrollment periods"
+   ],
+   [
+    "Saint Anselm School",
+    "Chester Township, Ohio",
+    "Roman Catholic Diocese of Cleveland K - 8th grade; preschool"
+   ],
+   [
+    "Saint Helen's School",
+    "Newbury, Ohio",
+    "Roman Catholic Diocese of Cleveland K - 8th grade; parishioners and non-parishioners"
+   ],
+   [
+    "Saint Mary's School",
+    "Chardon, Ohio",
+    "Roman Catholic Diocese of Cleveland preschool - 8th grade; parishioners and non-parishioners"
+   ]
+  ],
+  "tokens": [
+   280,
+   278
+  ],
+  "source_hash": "4343ef24b8045aaceced9e80f3ad02aebe0eec4922dcede3a0e5b8de6a1a7b00"
+ },
+ {
+  "id": "nu-2472",
+  "table": "csv/204-csv/714.csv",
+  "question": "how many consecutive races did webb win?",
+  "rows": [
+   [
+    "Rd.",
+    "Event",
+    "Circuit",
+    "Location",
+    "Date",
+    "Winner"
+   ],
+   [
+    "1",
+    "Clipsal 500",
+    "Adelaide Street Circuit",
+    "Adelaide, South Australia",
+    "19-22 Mar",
+    "David Russell"
+   ],
+   [
+    "2",
+    "Winton",
+    "Winton Motor Raceway",
+    "Benalla, Victoria",
+    "1-3 May",
+    "Jonathon Webb"
+   ],
+   [
+    "3",
+    "Dunlop Townsville 400",
+    "Townsville Street Circuit",
+    "Townsville, Queensland",
+    "10-12 Jul",
+    "James Moffat"
+   ],
+   [
+    "4",
+    "Norton 360 Sandown Challenge",
+    "Sandown Raceway",
+    "Melbourne, Victoria",
+    "31 Jul-Aug 2",
+    "David Russell"
+   ],
+   [
+    "5",
+    "Queensland House & Land 300",
+    "Queensland Raceway",
+    "Ipswich, Queensland",
+    "21-23 Aug",
+    "Jonathon Webb"
+   ],
+   [
+    "6",
+    "Supercheap Auto Bathurst 1000",
+    "Mount Panorama Circuit",
+    "Bathurst, New South Wales",
+    "8-11 Oct",
+    "Jonathon Webb"
+   ],
+   [
+    "7",
+    "Sydney Telstra 500",
+    "Homebush Street Circuit",
+    "Sydney, New South Wales",
+    "4-6 Dec",
+    "Jonathon Webb"
+   ]
+  ],
+  "tokens": [
+   257,
+   262
+  ],
+  "source_hash": "f2a2e8878176bd23f63dd7e45c7466927d6d2aed9269b8bc748e215734215331"
+ },
+ {
+  "id": "nu-381",
+  "table": "csv/203-csv/432.csv",
+  "question": "how many incumbents are on the table",
+  "rows": [
+   [
+    "District",
+    "Incumbent",
+    "2008 Status",
+    "Democratic",
+    "Republican"
+   ],
+   [
+    "1",
+    "Diana DeGette",
+    "Re-election",
+    "Diana DeGette",
+    "George Lilly"
+   ],
+   [
+    "2",
+    "Mark Udall",
+    "Open",
+    "Jared Polis",
+    "Scott Starin"
+   ],
+   [
+    "3",
+    "John Salazar",
+    "Re-election",
+    "John Salazar",
+    "Wayne Wolf"
+   ],
+   [
+    "4",
+    "Marilyn Musgrave",
+    "Re-election",
+    "Betsy Markey",
+    "Marilyn Musgrave"
+   ],
+   [
+    "5",
+    "Doug Lamborn",
+    "Re-election",
+    "Hal Bidlack",
+    "Doug Lamborn"
+   ],
+   [
+    "6",
+    "Tom Tancredo",
+    "Open",
+    "Hank Eng",
+    "Mike Coffman"
+   ],
+   [
+    "7",
+    "Ed Perlmutter",
+    "Re-election",
+    "Ed Perlmutter",
+    "John W. Lerew"
+   ]
+  ],
+  "tokens": [
+   164,
+   174
+  ],
+  "source_hash": "e817559c165ac87acb20b03391384d218d7341a45fc6bc57a0fbfe9a31525f78"
+ },
+ {
+  "id": "nu-2999",
+  "table": "csv/203-csv/585.csv",
+  "question": "how many countries had more than ten medals?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1",
+    "Soviet Union",
+    "*7*",
+    "3",
+    "6",
+    "16"
+   ],
+   [
+    "2",
+    "Austria",
+    "4",
+    "3",
+    "4",
+    "11"
+   ],
+   [
+    "3",
+    "Finland",
+    "3",
+    "3",
+    "1",
+    "7"
+   ],
+   [
+    "4",
+    "Switzerland",
+    "3",
+    "2",
+    "1",
+    "6"
+   ],
+   [
+    "5",
+    "Sweden",
+    "2",
+    "4",
+    "4",
+    "10"
+   ],
+   [
+    "6",
+    "United States",
+    "2",
+    "3",
+    "2",
+    "7"
+   ],
+   [
+    "7",
+    "Norway",
+    "2",
+    "1",
+    "1",
+    "4"
+   ],
+   [
+    "8",
+    "Italy",
+    "1",
+    "2",
+    "0",
+    "3"
+   ],
+   [
+    "9",
+    "Germany",
+    "1",
+    "0",
+    "1",
+    "2"
+   ],
+   [
+    "10",
+    "Canada",
+    "0",
+    "1",
+    "2",
+    "3"
+   ]
+  ],
+  "tokens": [
+   203,
+   203
+  ],
+  "source_hash": "4cfff1384761c95b158805cc759aecbd203cb44dc61088d018db2f098f19aadb"
+ },
+ {
+  "id": "nu-2556",
+  "table": "csv/202-csv/79.csv",
+  "question": "how many craters are larger than 50 km?",
+  "rows": [
+   [
+    "Al-Khwarizmi",
+    "Latitude",
+    "Longitude",
+    "Diameter"
+   ],
+   [
+    "B",
+    "9.0° N",
+    "107.4° E",
+    "62 km"
+   ],
+   [
+    "G",
+    "6.9° N",
+    "107.1° E",
+    "95 km"
+   ],
+   [
+    "H",
+    "6.0° N",
+    "109.2° E",
+    "50 km"
+   ],
+   [
+    "J",
+    "6.2° N",
+    "107.6° E",
+    "47 km"
+   ],
+   [
+    "K",
+    "4.6° N",
+    "107.6° E",
+    "26 km"
+   ],
+   [
+    "L",
+    "3.9° N",
+    "107.4° E",
+    "35 km"
+   ],
+   [
+    "M",
+    "3.1° N",
+    "107.0° E",
+    "18 km"
+   ],
+   [
+    "T",
+    "7.0° N",
+    "104.5° E",
+    "15 km"
+   ]
+  ],
+  "tokens": [
+   232,
+   225
+  ],
+  "source_hash": "a8f58362ff1be0582afc9fe6f75872dc8ca69fef36682aa686579481ef6398ef"
+ },
+ {
+  "id": "nu-3201",
+  "table": "csv/203-csv/73.csv",
+  "question": "what is the total number of wins between 2012 and 2014?",
+  "rows": [
+   [
+    "Tournament",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "W–L"
+   ],
+   [
+    "Australian Open",
+    "1R",
+    "1R",
+    "A",
+    "2R",
+    "1R",
+    "3R",
+    "2R",
+    "1R",
+    "4–7"
+   ],
+   [
+    "French Open",
+    "Q1",
+    "Q1",
+    "A",
+    "2R",
+    "Q1",
+    "1R",
+    "1R",
+    "",
+    "1–3"
+   ],
+   [
+    "Wimbledon",
+    "Q1",
+    "A",
+    "1R",
+    "2R",
+    "1R",
+    "3R",
+    "1R",
+    "",
+    "3–5"
+   ],
+   [
+    "US Open",
+    "Q3",
+    "Q2",
+    "Q3",
+    "1R",
+    "1R",
+    "1R",
+    "1R",
+    "",
+    "0–4"
+   ],
+   [
+    "Win–Loss",
+    "0–1",
+    "0–1",
+    "0–1",
+    "3–4",
+    "0–3",
+    "4–4",
+    "1–4",
+    "0–1",
+    "8–19"
+   ],
+   [
+    "Titles–Finals",
+    "0–0",
+    "0–0",
+    "0–0",
+    "0–0",
+    "0–0",
+    "0–1",
+    "0–0",
+    "",
+    "0–1"
+   ],
+   [
+    "Year-End Ranking",
+    "139",
+    "325",
+    "82",
+    "89",
+    "112",
+    "51",
+    "81",
+    "",
+    ""
+   ]
+  ],
+  "tokens": [
+   367,
+   359
+  ],
+  "source_hash": "6a4046cf608aa3bb8f530e2ca19ccb12e957c49c395d9b5ed49204044e860976"
+ },
+ {
+  "id": "nu-1588",
+  "table": "csv/204-csv/304.csv",
+  "question": "how many countries received at least 10 points from the event?",
+  "rows": [
+   [
+    "Rank",
+    "Name",
+    "Nationality",
+    "Time",
+    "Notes",
+    "Points"
+   ],
+   [
+    "1",
+    "Adam Kszczot",
+    "Poland",
+    "1:46.50",
+    "",
+    "12"
+   ],
+   [
+    "2",
+    "Jeff Lastennet",
+    "France",
+    "1:46.70",
+    "",
+    "11"
+   ],
+   [
+    "3",
+    "Gareth Warburton",
+    "Great Britain",
+    "1:46.95",
+    "SB",
+    "10"
+   ],
+   [
+    "4",
+    "Mario Scapini",
+    "Italy",
+    "1:47.20",
+    "PB",
+    "9"
+   ],
+   [
+    "5",
+    "Anis Ananenka",
+    "Belarus",
+    "1:47.29",
+    "",
+    "8"
+   ],
+   [
+    "6",
+    "Oleh Kayafa",
+    "Ukraine",
+    "1:47.42",
+    "",
+    "7"
+   ],
+   [
+    "7",
+    "Joni Jaako",
+    "Sweden",
+    "1:47.61",
+    "SB",
+    "6"
+   ],
+   [
+    "8",
+    "Robin Schembera",
+    "Germany",
+    "1:47.79",
+    "",
+    "5"
+   ],
+   [
+    "9",
+    "Ivan Tukhtachev",
+    "Russia",
+    "1:48.27",
+    "SB",
+    "4"
+   ],
+   [
+    "10",
+    "Antonio Manuel Reina",
+    "Spain",
+    "1:48.56",
+    "",
+    "3"
+   ],
+   [
+    "11",
+    "António Rodrigues",
+    "Portugal",
+    "1:50.45",
+    "",
+    "2"
+   ],
+   [
+    "12",
+    "Milan Kocourek",
+    "Czech Republic",
+    "1:59.28",
+    "",
+    "1"
+   ]
+  ],
+  "tokens": [
+   333,
+   333
+  ],
+  "source_hash": "41317881b414ffb88b88e3a4879066ac8dec7a68f6966201b119054c8b7c9bb7"
+ },
+ {
+  "id": "nu-280",
+  "table": "csv/204-csv/890.csv",
+  "question": "how many places in this municipality have more than 10,000 people living there?",
+  "rows": [
+   [
+    "Place",
+    "Code",
+    "Area (km2)",
+    "Population",
+    "Most spoken language"
+   ],
+   [
+    "Backer",
+    "91101",
+    "0.34",
+    "1,217",
+    "Northern Sotho"
+   ],
+   [
+    "Bochum",
+    "91102",
+    "11.64",
+    "4,142",
+    "Northern Sotho"
+   ],
+   [
+    "Dendron",
+    "91103",
+    "2.98",
+    "1,885",
+    "Northern Sotho"
+   ],
+   [
+    "Ga-Ramokgopha",
+    "91104",
+    "11.22",
+    "15,806",
+    "Northern Sotho"
+   ],
+   [
+    "Manthata",
+    "91105",
+    "12.24",
+    "22,121",
+    "Northern Sotho"
+   ],
+   [
+    "Moletji",
+    "91107",
+    "11.66",
+    "4,989",
+    "Northern Sotho"
+   ],
+   [
+    "Sekgosese",
+    "91108",
+    "349.99",
+    "46,749",
+    "Northern Sotho"
+   ],
+   [
+    "Sekhokho",
+    "91109",
+    "1.24",
+    "1,852",
+    "Northern Sotho"
+   ],
+   [
+    "Soekmekaar",
+    "91110",
+    "1.06",
+    "217",
+    "Northern Sotho"
+   ],
+   [
+    "Remainder of the municipality",
+    "91106",
+    "2,944.04",
+    "10,463",
+    "Northern Sotho"
+   ]
+  ],
+  "tokens": [
+   364,
+   361
+  ],
+  "source_hash": "6286f9f6af00614f552ec9ce4b2961fbc96a2b731dab408d6aaa75b92b99206d"
+ },
+ {
+  "id": "nu-1855",
+  "table": "csv/204-csv/264.csv",
+  "question": "how many total goals were scored in the korea-india under-17 game on october 4, 2008?",
+  "rows": [
+   [
+    "Date",
+    "Venue",
+    "Opponents",
+    "Score",
+    "Competition"
+   ],
+   [
+    "20 March",
+    "Fukuoka (A)",
+    "Japan",
+    "2–0",
+    "Sanix Cup"
+   ],
+   [
+    "20 March",
+    "Fukuoka (A)",
+    "China PR",
+    "1–0",
+    "Sanix Cup"
+   ],
+   [
+    "8 August",
+    "Toyota (N)",
+    "Brazil",
+    "0–0",
+    "Toyota Cup"
+   ],
+   [
+    "9 August",
+    "Toyota (A)",
+    "Japan",
+    "2–2",
+    "Toyota Cup"
+   ],
+   [
+    "10 August",
+    "Toyota (N)",
+    "United Arab Emirates",
+    "6–0",
+    "Toyota Cup"
+   ],
+   [
+    "4 October",
+    "Tashkent (N)",
+    "India",
+    "5–2",
+    "AFC U-16 Championship (Group B)"
+   ],
+   [
+    "6 October",
+    "Tashkent (N)",
+    "Indonesia",
+    "9–0",
+    "AFC U-16 Championship (Group B)"
+   ],
+   [
+    "8 October",
+    "Tashkent (N)",
+    "Syria",
+    "1–1",
+    "AFC U-16 Championship (Group B)"
+   ],
+   [
+    "12 October",
+    "Tashkent (A)",
+    "Uzbekistan",
+    "3–0",
+    "AFC U-16 Championship (Quarterfinal)"
+   ],
+   [
+    "15 October",
+    "Tashkent (N)",
+    "Japan",
+    "2–1",
+    "AFC U-16 Championship (Semifinal)"
+   ],
+   [
+    "18 October",
+    "Tashkent (N)",
+    "Iran",
+    "1–2",
+    "AFC U-16 Championship (Final)"
+   ]
+  ],
+  "tokens": [
+   329,
+   353
+  ],
+  "source_hash": "c5688ce071a21698aae231adb6f862fcebc4b836e027e193c715fdb3e4695db0"
+ },
+ {
+  "id": "nu-1513",
+  "table": "csv/204-csv/165.csv",
+  "question": "how many countries have at least 5 silver medals?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1",
+    "France",
+    "11",
+    "5",
+    "3",
+    "19"
+   ],
+   [
+    "2",
+    "Greece",
+    "6",
+    "7",
+    "6",
+    "19"
+   ],
+   [
+    "3",
+    "Yugoslavia",
+    "3",
+    "2",
+    "1",
+    "6"
+   ],
+   [
+    "4",
+    "Spain",
+    "1",
+    "5",
+    "5",
+    "11"
+   ],
+   [
+    "5",
+    "Morocco",
+    "1",
+    "1",
+    "0",
+    "2"
+   ],
+   [
+    "5",
+    "Turkey",
+    "1",
+    "1",
+    "0",
+    "2"
+   ],
+   [
+    "7",
+    "Egypt",
+    "0",
+    "1",
+    "7",
+    "8"
+   ],
+   [
+    "8",
+    "Tunisia",
+    "0",
+    "1",
+    "0",
+    "1"
+   ],
+   [
+    "Totaal",
+    "Totaal",
+    "23",
+    "23",
+    "22",
+    "68"
+   ]
+  ],
+  "tokens": [
+   194,
+   193
+  ],
+  "source_hash": "da3082de79361ac3b726dcc0a555cd0d4038aefbc9f86a9b3640709c84cd6ef0"
+ },
+ {
+  "id": "nu-3032",
+  "table": "csv/204-csv/224.csv",
+  "question": "how many friendly matches has china played in the us?",
+  "rows": [
+   [
+    "Date",
+    "Venue",
+    "Opponent",
+    "Result",
+    "Scoreline",
+    "China scorers"
+   ],
+   [
+    "January 10",
+    "Dubai",
+    "United Arab Emirates",
+    "Drawn",
+    "0-0",
+    "—"
+   ],
+   [
+    "January 20",
+    "Zhongshan",
+    "Lebanon",
+    "Drawn",
+    "0-0",
+    "—"
+   ],
+   [
+    "January 27",
+    "Zhongshan",
+    "Syria",
+    "Won",
+    "2-1",
+    "Qu Bo 64'\\nZhu Ting 90'"
+   ],
+   [
+    "March 15",
+    "Kunming",
+    "Thailand",
+    "Drawn",
+    "3-3",
+    "Qu Bo 34'\\nHan Peng 67'\\nZhu Ting 90'"
+   ],
+   [
+    "April 16",
+    "Seattle",
+    "Mexico",
+    "Lost",
+    "0-1",
+    "—"
+   ],
+   [
+    "April 23",
+    "Los Angeles",
+    "El Salvador",
+    "Drawn",
+    "2-2",
+    "Xiao Zhanbo 62' pen\\nQu Bo 63'"
+   ],
+   [
+    "May 25",
+    "Kunshan",
+    "Jordan",
+    "Won",
+    "2-0",
+    "Hao Junmin 23' pen\\nLi Weifeng 48'"
+   ],
+   [
+    "Dec 17",
+    "Muscat",
+    "Oman",
+    "Lost",
+    "1-3",
+    "Qu Bo 58'"
+   ],
+   [
+    "Dec 19",
+    "Muscat",
+    "Iran",
+    "Lost",
+    "0-2",
+    ""
+   ],
+   [
+    "Dec 21",
+    "Amman",
+    "Jordan",
+    "Won",
+    "1-0",
+    "Cao Yang 77'"
+   ]
+  ],
+  "tokens": [
+   307,
+   315
+  ],
+  "source_hash": "1103e95addf9485a1a6e8ac33e0e152c93d807e2f39ca51e3409cf2f58a8610b"
+ },
+ {
+  "id": "nu-2920",
+  "table": "csv/204-csv/66.csv",
+  "question": "how many games were played in america ?",
+  "rows": [
+   [
+    "Games",
+    "Athletes",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total",
+    "Rank"
+   ],
+   [
+    "1988 Seoul",
+    "14",
+    "0",
+    "0",
+    "1",
+    "1",
+    "48"
+   ],
+   [
+    "1992 Barcelona",
+    "5",
+    "0",
+    "0",
+    "0",
+    "0",
+    "–"
+   ],
+   [
+    "1996 Atlanta",
+    "4",
+    "0",
+    "0",
+    "0",
+    "0",
+    "–"
+   ],
+   [
+    "2000 Sydney",
+    "7",
+    "0",
+    "0",
+    "0",
+    "0",
+    "–"
+   ],
+   [
+    "2004 Athens",
+    "10",
+    "2",
+    "4",
+    "0",
+    "6",
+    "42"
+   ],
+   [
+    "2008 Beijing",
+    "18",
+    "4",
+    "1",
+    "2",
+    "7",
+    "32"
+   ],
+   [
+    "2012 London",
+    "31",
+    "3",
+    "0",
+    "3",
+    "6",
+    "37"
+   ],
+   [
+    "Total",
+    "Total",
+    "9",
+    "5",
+    "6",
+    "20",
+    "54"
+   ]
+  ],
+  "tokens": [
+   232,
+   234
+  ],
+  "source_hash": "e036a1efcdef99db5ae0ecf6eb1abfe9eb5c15a4837f8b31e6723ee610b9aba5"
+ },
+ {
+  "id": "nu-2948",
+  "table": "csv/204-csv/478.csv",
+  "question": "how many races did bryan field call?",
+  "rows": [
+   [
+    "Year",
+    "Network",
+    "Race caller",
+    "Color commentator",
+    "Reporters",
+    "Trophy Presentation"
+   ],
+   [
+    "1959",
+    "CBS",
+    "Fred Capossela",
+    "Bryan Field and Chris Schenkel",
+    "",
+    "Chris Schenkel"
+   ],
+   [
+    "1958",
+    "CBS",
+    "Fred Capossela",
+    "Bryan Field",
+    "",
+    ""
+   ],
+   [
+    "1957",
+    "CBS",
+    "Fred Capossela",
+    "Bryan Field",
+    "",
+    ""
+   ],
+   [
+    "1956",
+    "CBS",
+    "Fred Capossela",
+    "Bryan Field",
+    "",
+    ""
+   ],
+   [
+    "1955",
+    "CBS",
+    "Fred Capossela",
+    "Phil Sutterfield and Win Elliot",
+    "",
+    ""
+   ],
+   [
+    "1954",
+    "CBS",
+    "Bryan Field",
+    "Mel Allen",
+    "",
+    "Bill Corum"
+   ],
+   [
+    "1953",
+    "CBS",
+    "Bryan Field",
+    "Mel Allen",
+    "Phil Sutterfield",
+    "Phil Sutterfield"
+   ],
+   [
+    "1952",
+    "CBS",
+    "Bryan Field",
+    "Sam Renick",
+    "",
+    ""
+   ]
+  ],
+  "tokens": [
+   203,
+   212
+  ],
+  "source_hash": "f1be90d95bf2b726cc44d9747b506e3b4cfe0ce309658a0b8d3b922f6b3cd537"
+ },
+ {
+  "id": "nu-550",
+  "table": "csv/204-csv/989.csv",
+  "question": "what is the number of schools with a number higher than 600 in 2008?",
+  "rows": [
+   [
+    "School",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011"
+   ],
+   [
+    "Francisco Bravo Medical Magnet High School",
+    "807",
+    "818",
+    "815",
+    "820",
+    "832"
+   ],
+   [
+    "Marc and Eva Stern Math and Science School",
+    "718",
+    "792",
+    "788",
+    "788",
+    "809"
+   ],
+   [
+    "Oscar De La Hoya Animo Charter High School",
+    "662",
+    "726",
+    "709",
+    "710",
+    "744"
+   ],
+   [
+    "James A. Garfield High School",
+    "553",
+    "597",
+    "593",
+    "632",
+    "705"
+   ],
+   [
+    "Abraham Lincoln High School",
+    "594",
+    "609",
+    "588",
+    "616",
+    "643"
+   ],
+   [
+    "Woodrow Wilson High School",
+    "582",
+    "585",
+    "600",
+    "615",
+    "636"
+   ],
+   [
+    "Theodore Roosevelt High School",
+    "557",
+    "551",
+    "576",
+    "608",
+    ""
+   ],
+   [
+    "Thomas Jefferson High School",
+    "457",
+    "516",
+    "514",
+    "546",
+    "546"
+   ],
+   [
+    "Santee Education Complex",
+    "",
+    "502",
+    "521",
+    "552",
+    "565"
+   ]
+  ],
+  "tokens": [
+   352,
+   339
+  ],
+  "source_hash": "0257538bfc92588fbb898a0666953c143ef487eb3b083fe58d667c53b18847b7"
+ },
+ {
+  "id": "nu-2732",
+  "table": "csv/204-csv/92.csv",
+  "question": "how many times did salvatore bettiol finish in first position?",
+  "rows": [
+   [
+    "Year",
+    "Competition",
+    "Venue",
+    "Position",
+    "Event",
+    "Notes"
+   ],
+   [
+    "1986",
+    "Venice Marathon",
+    "Venice, Italy",
+    "1st",
+    "Marathon",
+    "2:18:44"
+   ],
+   [
+    "1987",
+    "World Championships",
+    "Rome, Italy",
+    "13th",
+    "Marathon",
+    "2:17:45"
+   ],
+   [
+    "1987",
+    "Venice Marathon",
+    "Venice, Italy",
+    "1st",
+    "Marathon",
+    "2:10:01"
+   ],
+   [
+    "1990",
+    "European Championships",
+    "Split, FR Yugoslavia",
+    "4th",
+    "Marathon",
+    "2:17:45"
+   ],
+   [
+    "1991",
+    "World Championships",
+    "Tokyo, Japan",
+    "6th",
+    "Marathon",
+    "2:15:58"
+   ],
+   [
+    "1992",
+    "Olympic Games",
+    "Barcelona, Spain",
+    "5th",
+    "Marathon",
+    "2:14:15"
+   ],
+   [
+    "1993",
+    "World Championships",
+    "Stuttgart, Germany",
+    "—",
+    "Marathon",
+    "DNF"
+   ],
+   [
+    "1996",
+    "Olympic Games",
+    "Atlanta, United States",
+    "20th",
+    "Marathon",
+    "2:17:27"
+   ]
+  ],
+  "tokens": [
+   253,
+   254
+  ],
+  "source_hash": "b5051b7bb11e1792889c350c2e37bece8f8c639ba284bd1dd1124232693217fb"
+ },
+ {
+  "id": "nu-2538",
+  "table": "csv/203-csv/199.csv",
+  "question": "how many had an average match attendance greater than 15,000?",
+  "rows": [
+   [
+    "Competition",
+    "Total spectatorship",
+    "Average match attendance",
+    "Year"
+   ],
+   [
+    "A-League",
+    "1,772,133",
+    "12,707",
+    "2012/2013"
+   ],
+   [
+    "Australian Football League",
+    "6,931,085",
+    "33,484",
+    "2013"
+   ],
+   [
+    "Big Bash League",
+    "550,262",
+    "17,750",
+    "2011/2012"
+   ],
+   [
+    "National Basketball League",
+    "547,021",
+    "4,031",
+    "2010/2011"
+   ],
+   [
+    "National Rugby League",
+    "3,345,248",
+    "16,643",
+    "2013"
+   ],
+   [
+    "Super Rugby",
+    "773,940",
+    "19,348",
+    "2012"
+   ],
+   [
+    "Rugby Championship",
+    "133,532",
+    "44,511",
+    "2012"
+   ],
+   [
+    "State of Origin series",
+    "186,607",
+    "62,202",
+    "2011"
+   ],
+   [
+    "Women's National Basketball League",
+    "77,944",
+    "",
+    "2010/2011"
+   ]
+  ],
+  "tokens": [
+   308,
+   296
+  ],
+  "source_hash": "fa762d5aa95eee3f22ac2565f8f68bdca186b0d54ab76680220d605f97bdaacd"
+ },
+ {
+  "id": "nu-3335",
+  "table": "csv/204-csv/216.csv",
+  "question": "how many countries won at least 4 medals in speed skating in the 1972 olympic games?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1",
+    "Netherlands (NED)",
+    "4",
+    "3",
+    "2",
+    "9"
+   ],
+   [
+    "2",
+    "United States (USA)",
+    "2",
+    "1",
+    "1",
+    "4"
+   ],
+   [
+    "3",
+    "West Germany (FRG)",
+    "2",
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "4",
+    "Norway (NOR)",
+    "0",
+    "2",
+    "2",
+    "4"
+   ],
+   [
+    "5",
+    "Soviet Union (URS)",
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   [
+    "6",
+    "Sweden (SWE)",
+    "0",
+    "1",
+    "1",
+    "2"
+   ],
+   [
+    "",
+    "Total",
+    "8",
+    "8",
+    "8",
+    "24"
+   ]
+  ],
+  "tokens": [
+   191,
+   190
+  ],
+  "source_hash": "c762f564a145e95602d86f62b36d941159b85fd6425878f80b3f223ff7560754"
+ },
+ {
+  "id": "nu-4042",
+  "table": "csv/203-csv/492.csv",
+  "question": "how many times has przemys&#322;aw czerwi&#324;ski placed in the top ten?",
+  "rows": [
+   [
+    "Year",
+    "Competition",
+    "Venue",
+    "Position",
+    "Notes"
+   ],
+   [
+    "1999",
+    "World Youth Championships",
+    "Bydgoszcz, Poland",
+    "13th (q)",
+    "4.60 m"
+   ],
+   [
+    "2001",
+    "European Junior Championships",
+    "Grosseto, Italy",
+    "7th",
+    "5.15 m"
+   ],
+   [
+    "2002",
+    "World Junior Championships",
+    "Kingston, Jamaica",
+    "8th",
+    "5.30 m"
+   ],
+   [
+    "2003",
+    "European U23 Championships",
+    "Bydgoszcz, Poland",
+    "13th (q)",
+    "5.20 m"
+   ],
+   [
+    "2005",
+    "European U23 Championships",
+    "Erfurt, Germany",
+    "7th",
+    "5.50 m"
+   ],
+   [
+    "2005",
+    "Universiade",
+    "Izmir, Turkey",
+    "5th",
+    "5.50 m"
+   ],
+   [
+    "2006",
+    "World Indoor Championships",
+    "Moscow, Russia",
+    "10th (q)",
+    "5.65 m"
+   ],
+   [
+    "2006",
+    "European Championships",
+    "Gothenburg, Sweden",
+    "5th",
+    "5.65 m"
+   ],
+   [
+    "2007",
+    "European Indoor Championships",
+    "Birmingham, United Kingdom",
+    "16th (q)",
+    "5.40 m"
+   ],
+   [
+    "2008",
+    "Olympic Games",
+    "Beijing, China",
+    "11th",
+    "5.45 m"
+   ],
+   [
+    "2010",
+    "European Championships",
+    "Barcelona, Spain",
+    "3rd",
+    "5.75 m"
+   ],
+   [
+    "2012",
+    "European Championships",
+    "Helsinki, Finland",
+    "–",
+    "NM"
+   ]
+  ],
+  "tokens": [
+   366,
+   367
+  ],
+  "source_hash": "25d363d3cd004efada04b4fce890b759854bcf0eddd89a4eb65c6e4321a62f8a"
+ },
+ {
+  "id": "nu-3861",
+  "table": "csv/203-csv/768.csv",
+  "question": "how long did this series run in years?",
+  "rows": [
+   [
+    "Series Number",
+    "Season Number",
+    "Episode Title",
+    "Premiere Date",
+    "Production Code"
+   ],
+   [
+    "1",
+    "1",
+    "Going Up!",
+    "October 25, 1998",
+    "101"
+   ],
+   [
+    "2",
+    "2",
+    "Who's The Man",
+    "November 1, 1998",
+    "102"
+   ],
+   [
+    "3",
+    "3",
+    "Vootle-Muck-A-Heev",
+    "November 8, 1998",
+    "103"
+   ],
+   [
+    "4",
+    "4",
+    "Close Encounters",
+    "November 15, 1998",
+    "104"
+   ],
+   [
+    "5",
+    "5",
+    "Hurricane Jules",
+    "November 22, 1998",
+    "105"
+   ],
+   [
+    "6",
+    "6",
+    "Switcheroo",
+    "November 29, 1998",
+    "106"
+   ],
+   [
+    "7",
+    "7",
+    "Front Page",
+    "January 17, 1999",
+    "107"
+   ],
+   [
+    "8",
+    "8",
+    "Special FX-Ation",
+    "January 24, 1999",
+    "108"
+   ],
+   [
+    "9",
+    "9",
+    "The Famous Stone Gold",
+    "January 31, 1999",
+    "109"
+   ],
+   [
+    "10",
+    "10",
+    "Kiss And Tell",
+    "February 7, 1999",
+    "110"
+   ],
+   [
+    "11",
+    "11",
+    "JB's Big Break",
+    "February 21, 1999",
+    "111"
+   ],
+   [
+    "12",
+    "12",
+    "Bottom's Up",
+    "March 7, 1999",
+    "112"
+   ],
+   [
+    "13",
+    "13",
+    "Hot Dog",
+    "March 14, 1999",
+    "113"
+   ]
+  ],
+  "tokens": [
+   377,
+   377
+  ],
+  "source_hash": "358bea0c135b025660602220c92c6b257573a5222030aec66fb818b5a3c0d6d9"
+ },
+ {
+  "id": "nu-544",
+  "table": "csv/204-csv/925.csv",
+  "question": "how many jp trophies does each person have?",
+  "rows": [
+   [
+    "Name",
+    "League",
+    "FA Cup",
+    "League Cup",
+    "JP Trophy",
+    "Total"
+   ],
+   [
+    "Scot Bennett",
+    "5",
+    "0",
+    "0",
+    "0",
+    "5"
+   ],
+   [
+    "Danny Coles",
+    "3",
+    "0",
+    "0",
+    "0",
+    "3"
+   ],
+   [
+    "Liam Sercombe",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "Alan Gow",
+    "4",
+    "0",
+    "0",
+    "0",
+    "4"
+   ],
+   [
+    "John O'Flynn",
+    "11",
+    "0",
+    "1",
+    "0",
+    "12"
+   ],
+   [
+    "Guillem Bauza",
+    "2",
+    "0",
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "Jimmy Keohane",
+    "3",
+    "0",
+    "0",
+    "0",
+    "3"
+   ],
+   [
+    "Pat Baldwin",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "Jamie Cureton",
+    "20",
+    "0",
+    "0",
+    "0",
+    "20"
+   ],
+   [
+    "Arron Davies",
+    "3",
+    "0",
+    "0",
+    "0",
+    "3"
+   ],
+   [
+    "Jake Gosling",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "OWN GOALS",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Total",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  ],
+  "tokens": [
+   292,
+   276
+  ],
+  "source_hash": "715326cdac3b526c355392664476897ff0a373b42e6fda975f83e01507d2ecb4"
+ },
+ {
+  "id": "nu-629",
+  "table": "csv/203-csv/714.csv",
+  "question": "how many seasons had less than 40 episodes?",
+  "rows": [
+   [
+    "Season",
+    "Episodes",
+    "Season Premiere",
+    "Season Finale"
+   ],
+   [
+    "1",
+    "20",
+    "March 4, 2006",
+    "May 13, 2006"
+   ],
+   [
+    "2",
+    "52",
+    "October 7, 2006",
+    "July 16, 2007"
+   ],
+   [
+    "3",
+    "44",
+    "October 15, 2007",
+    "June 2, 2008"
+   ],
+   [
+    "4",
+    "48",
+    "October 13, 2008",
+    "May 11, 2009"
+   ],
+   [
+    "5",
+    "40",
+    "October 12, 2009",
+    "June 14, 2010"
+   ],
+   [
+    "6",
+    "20",
+    "September 6, 2010",
+    "December 6, 2010"
+   ],
+   [
+    "7",
+    "8",
+    "October 29, 2013",
+    "December 17, 2013"
+   ]
+  ],
+  "tokens": [
+   227,
+   234
+  ],
+  "source_hash": "904d33b8e2685ef03c327cbb67bbb3bb29b0203976d06769a727c235c887fbbf"
+ },
+ {
+  "id": "nu-1136",
+  "table": "csv/204-csv/382.csv",
+  "question": "what rank was france in?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1",
+    "France",
+    "14",
+    "7",
+    "7",
+    "28"
+   ],
+   [
+    "2",
+    "Italy",
+    "12",
+    "8",
+    "10",
+    "30"
+   ],
+   [
+    "3",
+    "Slovenia",
+    "5",
+    "4",
+    "3",
+    "12"
+   ],
+   [
+    "4",
+    "Spain",
+    "4",
+    "14",
+    "6",
+    "24"
+   ],
+   [
+    "5",
+    "Greece",
+    "3",
+    "4",
+    "9",
+    "16"
+   ],
+   [
+    "6",
+    "Tunisia",
+    "3",
+    "0",
+    "0",
+    "3"
+   ],
+   [
+    "7",
+    "Algeria",
+    "2",
+    "0",
+    "2",
+    "4"
+   ],
+   [
+    "8",
+    "Croatia",
+    "0",
+    "3",
+    "3",
+    "6"
+   ],
+   [
+    "9",
+    "Egypt",
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   [
+    "Total",
+    "Total",
+    "43",
+    "41",
+    "42",
+    "126"
+   ]
+  ],
+  "tokens": [
+   207,
+   206
+  ],
+  "source_hash": "cde43a7cf15674e5e0e59c9b7e0aa77774e98403b50f307569814f340240e5e9"
+ },
+ {
+  "id": "nu-816",
+  "table": "csv/203-csv/96.csv",
+  "question": "how many coins are valued at more than 10 seniti?",
+  "rows": [
+   [
+    "Value",
+    "Diameter",
+    "Composition",
+    "1975–1979\\nObverse",
+    "1975–1979\\nReverse",
+    "1981-\\nObverse",
+    "1981-\\nReverse"
+   ],
+   [
+    "1 seniti",
+    "18 mm",
+    "Bronze",
+    "Maize",
+    "Pig",
+    "Maize",
+    "Vanilla"
+   ],
+   [
+    "2 seniti",
+    "21 mm",
+    "Bronze",
+    "Marrows",
+    "PLANNED FAMILIES FOOD FOR ALL, six people holding hands",
+    "Taro",
+    "PLANNED FAMILIES FOOD FOR ALL, six people holding hands"
+   ],
+   [
+    "5 seniti",
+    "19 mm",
+    "Cupronickel",
+    "Chicken with chicks",
+    "Bananas",
+    "Chicken with chicks",
+    "Coconuts"
+   ],
+   [
+    "10 seniti",
+    "24 mm",
+    "Cupronickel",
+    "King",
+    "Grazing cattle",
+    "King",
+    "Bananas on tree"
+   ],
+   [
+    "20 seniti",
+    "29 mm",
+    "Cupronickel",
+    "King",
+    "Bees and hive",
+    "King",
+    "Yams"
+   ],
+   [
+    "50 seniti",
+    "32–33 mm",
+    "Cupronickel",
+    "King",
+    "Fishes around a vortex",
+    "King",
+    "Tomatoes"
+   ]
+  ],
+  "tokens": [
+   270,
+   276
+  ],
+  "source_hash": "78e44c0aae560cec8a2a0be303bd6756d32952014da35f2c12d716318f3c7620"
+ },
+ {
+  "id": "nu-4220",
+  "table": "csv/204-csv/505.csv",
+  "question": "how many players are from the country of limerick?",
+  "rows": [
+   [
+    "Rank",
+    "Player",
+    "County",
+    "Tally",
+    "Total",
+    "Opposition"
+   ],
+   [
+    "1",
+    "Francis Forde",
+    "Galway",
+    "2–8",
+    "14",
+    "Roscommon"
+   ],
+   [
+    "2",
+    "Niall English",
+    "Carlow",
+    "1–9",
+    "12",
+    "Westmeath"
+   ],
+   [
+    "3",
+    "Kevin Broderick",
+    "Galway",
+    "3–1",
+    "10",
+    "New York"
+   ],
+   [
+    "3",
+    "Gary Kirby",
+    "Limerick",
+    "1–7",
+    "10",
+    "Tipperary"
+   ],
+   [
+    "3",
+    "Gary Kirby",
+    "Limerick",
+    "0–10",
+    "10",
+    "Tipperary"
+   ],
+   [
+    "6",
+    "Seán McLoughlin",
+    "Westmeath",
+    "1–6",
+    "9",
+    "Carlow"
+   ],
+   [
+    "6",
+    "David Martin",
+    "Meath",
+    "1–6",
+    "9",
+    "Offaly"
+   ],
+   [
+    "6",
+    "Gary Kirby",
+    "Limerick",
+    "0–9",
+    "9",
+    "Antrim"
+   ],
+   [
+    "9",
+    "John Byrne",
+    "Carlow",
+    "2–2",
+    "8",
+    "Westmeath"
+   ],
+   [
+    "9",
+    "John Troy",
+    "Offaly",
+    "2–2",
+    "8",
+    "Laois"
+   ],
+   [
+    "9",
+    "John Leahy",
+    "Tipperary",
+    "2–2",
+    "8",
+    "Kerry"
+   ],
+   [
+    "9",
+    "Tom Dempsey",
+    "Wexford",
+    "1–5",
+    "8",
+    "Offaly"
+   ],
+   [
+    "9",
+    "Paul Flynn",
+    "Waterford",
+    "1–5",
+    "8",
+    "Tipperary"
+   ],
+   [
+    "9",
+    "Francis Forde",
+    "Galway",
+    "1–5",
+    "8",
+    "New York"
+   ]
+  ],
+  "tokens": [
+   334,
+   350
+  ],
+  "source_hash": "5637309b9c674c18a81818757959cec78556623a9312b3ecbc78bc369eb52cfe"
+ },
+ {
+  "id": "nu-652",
+  "table": "csv/203-csv/811.csv",
+  "question": "how many nations earned zero silver medals?",
+  "rows": [
+   [
+    "Rank",
+    "Nation",
+    "Gold",
+    "Silver",
+    "Bronze",
+    "Total"
+   ],
+   [
+    "1",
+    "China (CHN)",
+    "127",
+    "63",
+    "33",
+    "223"
+   ],
+   [
+    "2",
+    "Japan (JPN)",
+    "46",
+    "56",
+    "77",
+    "179"
+   ],
+   [
+    "3",
+    "South Korea (KOR)",
+    "32",
+    "48",
+    "65",
+    "145"
+   ],
+   [
+    "4",
+    "Chinese Taipei (TPE)",
+    "12",
+    "34",
+    "26",
+    "72"
+   ],
+   [
+    "5",
+    "Macau (MAC)",
+    "11",
+    "16",
+    "17",
+    "44"
+   ],
+   [
+    "6",
+    "North Korea (PRK)",
+    "6",
+    "10",
+    "20",
+    "36"
+   ],
+   [
+    "7",
+    "Hong Kong (HKG)",
+    "2",
+    "2",
+    "9",
+    "13"
+   ],
+   [
+    "8",
+    "Mongolia (MGL)",
+    "1",
+    "1",
+    "6",
+    "8"
+   ],
+   [
+    "9",
+    "Guam (GUM)",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "Total",
+    "Total",
+    "237",
+    "230",
+    "254",
+    "721"
+   ]
+  ],
+  "tokens": [
+   272,
+   271
+  ],
+  "source_hash": "f257a7e2b50163b63533ea1c4b18b65fae774539c1bbbfd38382e204a4bdcf07"
+ },
+ {
+  "id": "nu-761",
+  "table": "csv/203-csv/748.csv",
+  "question": "how many players are in the table?",
+  "rows": [
+   [
+    "Rank",
+    "Player",
+    "From",
+    "Transfer Fee\\n(€ millions)",
+    "Year"
+   ],
+   [
+    "1.",
+    "Neymar",
+    "Santos FC",
+    "86.0",
+    "2013"
+   ],
+   [
+    "2.",
+    "Cesc Fàbregas",
+    "Arsenal",
+    "29+5(variables)",
+    "2011"
+   ],
+   [
+    "3.",
+    "Alexis Sánchez",
+    "Udinese",
+    "26+11(add ons)",
+    "2011"
+   ],
+   [
+    "4.",
+    "Javier Mascherano",
+    "Liverpool",
+    "26.8",
+    "2010"
+   ],
+   [
+    "5.",
+    "Alex Song",
+    "Arsenal",
+    "19.0",
+    "2012"
+   ],
+   [
+    "6.",
+    "Jordi Alba",
+    "Valencia",
+    "14.0",
+    "2012"
+   ],
+   [
+    "7.",
+    "Adriano",
+    "Sevilla",
+    "13.5",
+    "2010"
+   ]
+  ],
+  "tokens": [
+   198,
+   191
+  ],
+  "source_hash": "c75775b74298a1aaace56b79af0215e478188df53f765ffb6c6682a2db186521"
+ },
+ {
+  "id": "nu-2593",
+  "table": "csv/204-csv/369.csv",
+  "question": "tell me the number of wins els had.",
+  "rows": [
+   [
+    "Golfer",
+    "Country",
+    "Wins",
+    "Match Play",
+    "Championship",
+    "Invitational",
+    "Champions"
+   ],
+   [
+    "Tiger Woods",
+    "United States",
+    "18",
+    "3: 2003, 2004, 2008",
+    "7: 1999, 2002, 2003,\\n2005, 2006, 2007, 2013",
+    "8: 1999, 2000, 2001, 2005,\\n2006, 2007, 2009, 2013",
+    "—"
+   ],
+   [
+    "Geoff Ogilvy",
+    "Australia",
+    "3",
+    "2: 2006, 2009",
+    "1: 2008",
+    "—",
+    "—"
+   ],
+   [
+    "Darren Clarke",
+    "Northern Ireland",
+    "2",
+    "1: 2000",
+    "—",
+    "1: 2003",
+    "—"
+   ],
+   [
+    "Ernie Els",
+    "South Africa",
+    "2",
+    "—",
+    "2: 2004, 2010",
+    "—",
+    "—"
+   ],
+   [
+    "Hunter Mahan",
+    "United States",
+    "2",
+    "1: 2012",
+    "—",
+    "1: 2010",
+    "—"
+   ],
+   [
+    "Phil Mickelson",
+    "United States",
+    "2",
+    "—",
+    "1: 2009",
+    "—",
+    "1: 2009"
+   ],
+   [
+    "Ian Poulter",
+    "England",
+    "2",
+    "1: 2010",
+    "—",
+    "—",
+    "1: 2012"
+   ]
+  ],
+  "tokens": [
+   371,
+   366
+  ],
+  "source_hash": "9d2e88e988e35c95d7b68a13c532a3afce736e07ddd6432882455a119d26708f"
+ },
+ {
+  "id": "nu-3546",
+  "table": "csv/202-csv/268.csv",
+  "question": "how many years does it take to read the same verses again?",
+  "rows": [
+   [
+    "\\nReading",
+    "Year 1\\n2013, 2016, 2019, 2022 . . .\\n6:2–7:7",
+    "Year 2\\n2014, 2017, 2020, 2023 . . .\\n7:8–8:15",
+    "Year 3\\n2015, 2018, 2021, 2024 . . .\\n8:16–9:35"
+   ],
+   [
+    "1",
+    "6:2–5",
+    "7:8–13",
+    "8:16–23"
+   ],
+   [
+    "2",
+    "6:6–9",
+    "7:14–18",
+    "8:24–28"
+   ],
+   [
+    "3",
+    "6:10–13",
+    "7:19–25",
+    "9:1–7"
+   ],
+   [
+    "4",
+    "6:14–19",
+    "7:26–29",
+    "9:8–16"
+   ],
+   [
+    "5",
+    "6:20–25",
+    "8:1–6",
+    "9:17–21"
+   ],
+   [
+    "6",
+    "6:26–28",
+    "8:7–11",
+    "9:22–26"
+   ],
+   [
+    "7",
+    "6:29–7:7",
+    "8:12–15",
+    "9:27–35"
+   ],
+   [
+    "Maftir",
+    "7:5–7",
+    "8:12–15",
+    "9:33–35"
+   ]
+  ],
+  "tokens": [
+   373,
+   373
+  ],
+  "source_hash": "8eca86c5229e7277093f7f27c40947e8fd36462d42ca1997ca07475819960252"
+ },
+ {
+  "id": "nu-993",
+  "table": "csv/204-csv/460.csv",
+  "question": "how many cities are listed that contain the word \"panama\"?",
+  "rows": [
+   [
+    "Represents",
+    "Contestant",
+    "Age",
+    "Height",
+    "Hometown"
+   ],
+   [
+    "Bocas del Toro",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Chiriquí",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Chiriquí Occidente",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Coclé",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Colón",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Darién",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Comarcas",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Herrera",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Los Santos",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Panamá Centro",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Panamá Este",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Panamá Oeste",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ],
+   [
+    "Veraguas",
+    "TBD",
+    "TBD",
+    "0.0 m (0 in)",
+    "TBD"
+   ]
+  ],
+  "tokens": [
+   336,
+   346
+  ],
+  "source_hash": "9acc0893294a910f648e6fd979b3bd9a4200037adc789d9aa5c6487ebae266b0"
+ },
+ {
+  "id": "nu-1787",
+  "table": "csv/204-csv/797.csv",
+  "question": "how many ships were wrecked in lake superior?",
+  "rows": [
+   [
+    "Ship",
+    "Type of Vessel",
+    "Lake",
+    "Location",
+    "Lives lost"
+   ],
+   [
+    "Argus",
+    "Steamer",
+    "Lake Huron",
+    "25 miles off Kincardine, Ontario",
+    "25 lost"
+   ],
+   [
+    "James Carruthers",
+    "Steamer",
+    "Lake Huron",
+    "near Kincardine",
+    "18 lost"
+   ],
+   [
+    "Hydrus",
+    "Steamer",
+    "Lake Huron",
+    "near Lexington, Michigan",
+    "28 lost"
+   ],
+   [
+    "Leafield",
+    "Steamer",
+    "Lake Superior",
+    "",
+    "all hands"
+   ],
+   [
+    "John A. McGean",
+    "Steamer",
+    "Lake Huron",
+    "near Goderich, Ontario",
+    "28 lost"
+   ],
+   [
+    "Plymouth",
+    "Barge",
+    "Lake Michigan",
+    "",
+    "7 lost"
+   ],
+   [
+    "Charles S. Price",
+    "Steamer",
+    "Lake Huron",
+    "near Port Huron, Michigan",
+    "28 lost"
+   ],
+   [
+    "Regina",
+    "Steamer",
+    "Lake Huron",
+    "near Harbor Beach, Michigan",
+    ""
+   ],
+   [
+    "Issac M. Scott",
+    "Steamer",
+    "Lake Huron",
+    "near Port Elgin, Ontario",
+    "28 lost"
+   ],
+   [
+    "Henry B. Smith",
+    "Steamer",
+    "Lake Superior",
+    "",
+    "all hands"
+   ],
+   [
+    "Wexford",
+    "Steamer",
+    "Lake Huron",
+    "north of Grand Bend, Ontario",
+    "all hands"
+   ],
+   [
+    "Lightship No. 82",
+    "Lightship",
+    "Lake Erie",
+    "Point Albino (near Buffalo)",
+    "6 lost"
+   ]
+  ],
+  "tokens": [
+   295,
+   285
+  ],
+  "source_hash": "e847b34123c2dd5850dea9899f7f49ff159ebc6518c1a1c780028794dcbb4d1d"
+ },
+ {
+  "id": "nu-1476",
+  "table": "csv/203-csv/85.csv",
+  "question": "how many disney movies are featured in this list?",
+  "rows": [
+   [
+    "#",
+    "Title",
+    "Performer(s)",
+    "Film",
+    "Length"
+   ],
+   [
+    "1",
+    "\"Once Upon a Dream\"",
+    "Emily Osment",
+    "Sleeping Beauty",
+    "3:32"
+   ],
+   [
+    "2",
+    "\"That's How You Know\"",
+    "Demi Lovato",
+    "Enchanted",
+    "3:12"
+   ],
+   [
+    "3",
+    "\"Some Day My Prince Will Come\"",
+    "Ashley Tisdale",
+    "Snow White and the Seven Dwarfs",
+    "3:30"
+   ],
+   [
+    "4",
+    "\"Colors of the Wind\"",
+    "Vanessa Hudgens",
+    "Pocahontas",
+    "3:58"
+   ],
+   [
+    "5",
+    "\"Reflection\"",
+    "Christina Aguilera",
+    "Mulan",
+    "3:33"
+   ],
+   [
+    "6",
+    "\"So This Is Love\"",
+    "The Cheetah Girls",
+    "Cinderella",
+    "3:40"
+   ],
+   [
+    "7",
+    "\"Kiss the Girl\"",
+    "Colbie Caillat",
+    "The Little Mermaid",
+    "3:16"
+   ],
+   [
+    "8",
+    "\"It's Not Just Make Believe\"",
+    "Kari Kimmel",
+    "Ella Enchanted",
+    "3:06"
+   ],
+   [
+    "9",
+    "\"Under the Sea\"",
+    "Raven-Symoné",
+    "The Little Mermaid",
+    "3:15"
+   ],
+   [
+    "10",
+    "\"Ever Ever After\"",
+    "Jordan Pruitt",
+    "Enchanted",
+    "3:12"
+   ],
+   [
+    "11",
+    "\"True to Your Heart\"",
+    "Keke Palmer",
+    "Mulan",
+    "3:22"
+   ],
+   [
+    "12",
+    "\"Happy Working Song\"",
+    "Amy Adams",
+    "Enchanted",
+    "2:09"
+   ],
+   [
+    "13",
+    "\"Part of Your World\"",
+    "Original Broadway Cast",
+    "The Little Mermaid",
+    "3:23"
+   ],
+   [
+    "14",
+    "\"A Dream Is a Wish Your Heart Makes\"",
+    "Disney Channel Stars",
+    "Cinderella",
+    "3:46"
+   ]
+  ],
+  "tokens": [
+   383,
+   382
+  ],
+  "source_hash": "cd91d6f21f62dd6e6cf2001305bcc8f18b7e7e714a4ca0bfd74fa20293d268a6"
+ },
+ {
+  "id": "nu-4066",
+  "table": "csv/204-csv/182.csv",
+  "question": "how many solar eclipses occurred previous to 2014?",
+  "rows": [
+   [
+    "May 20-21\\n118",
+    "March 9\\n120",
+    "December 25-26\\n122",
+    "October 13-14\\n124",
+    "August 1-2\\n126"
+   ],
+   [
+    "May 21, 1993",
+    "March 9, 1997",
+    "December 25, 2000",
+    "October 14, 2004",
+    "August 1, 2008"
+   ],
+   [
+    "128",
+    "130",
+    "132",
+    "134",
+    "136"
+   ],
+   [
+    "May 20, 2012",
+    "March 9, 2016",
+    "December 26, 2019",
+    "October 14, 2023",
+    "August 2, 2027"
+   ],
+   [
+    "138",
+    "140",
+    "142",
+    "144",
+    "146"
+   ],
+   [
+    "May 21, 2031",
+    "March 9, 2035",
+    "December 26, 2038",
+    "October 14, 2042",
+    "August 2, 2046"
+   ],
+   [
+    "148",
+    "150",
+    "152",
+    "154",
+    "156"
+   ],
+   [
+    "May 20, 2050",
+    "March 9, 2054",
+    "December 26, 2057",
+    "October 13, 2061",
+    "August 2, 2065"
+   ]
+  ],
+  "tokens": [
+   367,
+   367
+  ],
+  "source_hash": "26d25cbafea5ad79489bd7eefd7f8d472a945c961cc83886a3b58104c98edd83"
+ },
+ {
+  "id": "nu-3868",
+  "table": "csv/203-csv/571.csv",
+  "question": "how many games did c.d. motagua participate in total?",
+  "rows": [
+   [
+    "Team 1",
+    "Agg.",
+    "Team 2",
+    "1st leg",
+    "2nd leg"
+   ],
+   [
+    "Tauro F.C.",
+    "5 - 0",
+    "América Managua",
+    "5 - 0",
+    "0 - 0"
+   ],
+   [
+    "Deportivo Saprissa",
+    "8 - 2",
+    "Real Estelí",
+    "4 - 1",
+    "4 - 1"
+   ],
+   [
+    "L.D. Alajuelense",
+    "11 - 1",
+    "C.D. Plaza Amador",
+    "4 - 1",
+    "7 - 0"
+   ],
+   [
+    "Duurly's",
+    "0 - 8",
+    "C.D. Luis Ángel Firpo",
+    "0 - 4",
+    "0 - 4"
+   ],
+   [
+    "Real C.D. España",
+    "6 - 0",
+    "Acros Real Verdes",
+    "5 - 0",
+    "1 - 0"
+   ],
+   [
+    "CSD Municipal",
+    "3 - 6",
+    "Alianza F.C.",
+    "2 - 5",
+    "1 - 1"
+   ],
+   [
+    "C.D. Motagua",
+    "2 - 2",
+    "CSD Comunicaciones",
+    "1 - 1",
+    "1 - 1"
+   ],
+   [
+    "C.D. Motagua",
+    "0 - 1 (Replay)",
+    "CSD Comunicaciones",
+    "",
+    ""
+   ]
+  ],
+  "tokens": [
+   288,
+   279
+  ],
+  "source_hash": "0d9666ff0d821cf204e6526297784d6ce179054a64055fc2332a8930c59b0e25"
+ },
+ {
+  "id": "nu-3501",
+  "table": "csv/200-csv/36.csv",
+  "question": "how many of the films won an award?",
+  "rows": [
+   [
+    "Year",
+    "Award",
+    "Film",
+    "Result"
+   ],
+   [
+    "1976",
+    "Best Actress",
+    "Le Sauvage",
+    "Nominated"
+   ],
+   [
+    "1981",
+    "Best Actress",
+    "Le Dernier métro",
+    "Won"
+   ],
+   [
+    "1982",
+    "Best Actress",
+    "Hôtel des Amériques",
+    "Nominated"
+   ],
+   [
+    "1988",
+    "Best Actress",
+    "Agent trouble",
+    "Nominated"
+   ],
+   [
+    "1989",
+    "Best Actress",
+    "Drôle d'endroit pour une rencontre",
+    "Nominated"
+   ],
+   [
+    "1993",
+    "Best Actress",
+    "Indochine",
+    "Won"
+   ],
+   [
+    "1994",
+    "Best Actress",
+    "Ma saison préférée",
+    "Nominated"
+   ],
+   [
+    "1997",
+    "Best Actress",
+    "Les Voleurs",
+    "Nominated"
+   ],
+   [
+    "1999",
+    "Best Actress",
+    "Place Vendôme",
+    "Nominated"
+   ],
+   [
+    "2006",
+    "Best Supporting Actress",
+    "Palais Royal!",
+    "Nominated"
+   ],
+   [
+    "2011",
+    "Best Actress",
+    "Potiche",
+    "Nominated"
+   ],
+   [
+    "2014",
+    "Best Actress",
+    "On My Way",
+    "Pending"
+   ]
+  ],
+  "tokens": [
+   226,
+   238
+  ],
+  "source_hash": "6f8dc208f57c9a420a42ce903ebf1847cc5252bfc18504295c09f7897a34de5e"
+ }
+]

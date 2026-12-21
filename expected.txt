@@ -334,3 +334,24 @@ Sparse DFT rate x 1e-6 25 runs 8
 totals {'train': 5100, 'random': 3506, 'correct': 2951, 'even': 3820, 'exact': 2951, 'flips': 849} full fit 0
 Default DFT on low-rate subset 1941
 hours with checks, default-rate peak allocated GiB 0.65641 17.309
+arms {'base': {'n': 1, 'hours': 0.0, 'elapsed': 0.00364, 'peak': 15.1134, 'games': {'digit': [510, 520], 'digit_flip': 109, 'top': [481, 276], 'top_flip': 272}, 'tables': {'digit': [30, 24], 'digit_flip': 34, 'top': [21, 15], 'top_flip': 38}}, 'R': {'n': 24, 'hours': 0.48435, 'elapsed': 0.62399, 'peak': 17.2785, 'train': 15357, 'correct': 8718, 'exact': 8718, 'flips': 2052, 'invalid': 0, 'foil': 2802, 'default_correct': 11005, 'gap_err': 1395, 'other_err': 1407, 'high': 164, 'full_fit': 22, 'format': {'2': 4219, '3': 2774, '6': 1440, '7': 2158}, 'games': {'digit': [13776, 12957], 'digit_flip': 819, 'top': [13776, 12957], 'top_flip': 819}, 'tables': {'digit': [811, 718], 'digit_flip': 787, 'top': [811, 718], 'top_flip': 787}}, 'M': {'n': 24, 'hours': 0.48439, 'elapsed': 0.62398, 'peak': 17.2785, 'train': 15348, 'correct': 8997, 'exact': 8997, 'flips': 1597, 'invalid': 0, 'foil': 2523, 'default_correct': 11470, 'gap_err': 595, 'other_err': 1928, 'high': 45, 'full_fit': 15, 'format': {'2': 4373, '3': 2849, '6': 1452, '7': 2194}, 'games': {'digit': [13776, 12965], 'digit_flip': 811, 'top': [13776, 12965], 'top_flip': 811}, 'tables': {'digit': [818, 717], 'digit_flip': 790, 'top': [818, 717], 'top_flip': 790}}, 'D': {'n': 24, 'hours': 0.48442, 'elapsed': 0.62403, 'peak': 17.2785, 'train': 15291, 'correct': 8491, 'exact': 8491, 'flips': 2541, 'invalid': 0, 'foil': 3029, 'default_correct': 5953, 'gap_err': 1143, 'other_err': 1886, 'high': 1065, 'full_fit': 1, 'format': {'2': 4071, '3': 2683, '6': 1686, '7': 2797}, 'games': {'digit': [13776, 13054], 'digit_flip': 722, 'top': [13776, 13054], 'top_flip': 722}, 'tables': {'digit': [833, 734], 'digit_flip': 887, 'top': [833, 734], 'top_flip': 887}}}
+contrasts {'D-R field': [-1.9705, -8.8281, 4.0017, -9.8958, 4.7222], 'D-R tables': [0.9549, -1.9531, 3.8628, -2.4306, 4.3403], 'D-R games': [0.3521, -0.167, 0.9001, -0.2432, 0.9909], 'M-R field': [2.4219, -0.0781, 5.0868, -0.4167, 5.5122], 'M-R tables': [0.3038, -0.6944, 1.3455, -0.8681, 1.5625], 'M-R games': [0.029, -0.1524, 0.2069, -0.1851, 0.2395]}
+draws {'R': [[332, 361], [355, 373], [412, 434], [348, 343], [356, 352], [330, 357], [398, 403], [401, 406], [304, 289], [401, 412], [311, 321], [353, 366]], 'M': [[378, 378], [400, 354], [430, 408], [378, 363], [384, 381], [360, 358], [393, 410], [403, 353], [291, 295], [388, 400], [393, 360], [409, 330]], 'D': [[358, 348], [383, 367], [358, 375], [351, 393], [397, 390], [391, 402], [401, 286], [432, 394], [363, 338], [259, 283], [327, 307], [283, 305]]}
+repeated {'D25_8905_20519': {'matches': 480, 'same_fit': True}, 'D25_8905_20520': {'matches': 480, 'same_fit': True}, 'D25_8908_20519': {'matches': 480, 'same_fit': True}, 'D25_8908_20520': {'matches': 480, 'same_fit': True}, 'D25_8911_20519': {'matches': 480, 'same_fit': True}, 'D25_8911_20520': {'matches': 480, 'same_fit': True}, 'D25_8915_20519': {'matches': 480, 'same_fit': True}, 'D25_8915_20520': {'matches': 480, 'same_fit': True}}
+Table digit distribution [('0', 2), ('1', 10), ('2', 23), ('3', 19), ('4', 10), ('5', 6), ('6', 11), ('7', 10), ('8', 3), ('9', 2)]
+R gain vs R by draw (pp) [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] wins/ties/losses 0 12 0
+D gain vs R by draw (pp) [1.354, 2.292, -11.771, 5.521, 8.229, 11.042, -11.875, 1.979, 11.25, -28.229, 0.208, -13.646] wins/ties/losses 8 0 4
+M gain vs R by draw (pp) [6.562, 2.708, -0.833, 5.208, 5.938, 3.229, 0.208, -5.312, -0.729, -2.604, 12.604, 2.083] wins/ties/losses 8 0 4
+Independent replay of the 8 recovered prior traces passed.
+Verified all 73 external evaluations, 72 paired-adapter fits and the rewritten inputs.
+DFT shared misses at epoch 2 1242 draw-seed pairs 24
+Rate 200 epochs 2,6,12: (hits, mean gold prob) [(0, 0.002985), (137, 0.110162), (115, 0.092592)]
+Rate 25 epochs 2,6,12: (hits, mean gold prob) [(0, 0.230429), (1170, 0.941021), (1214, 0.976864)]
+Draws [8904, 8905, 8906, 8907, 8908, 8909, 8910, 8911, 8912, 8913, 8914, 8915]
+R hits A,B [4301, 4417]
+M hits A,B [4607, 4390]
+D hits A,B [4303, 4188]
+Draws [8904, 8906, 8907, 8909, 8910, 8912, 8913, 8914]
+R hits A,B [2836, 2920]
+M hits A,B [3011, 2972]
+D hits A,B [2808, 2732]
